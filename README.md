@@ -1,3 +1,3 @@
-#### hkmpa
-Preliminary data: https://jwongcyy.github.io/hkmpa/
-Expert review: https://jwongcyy.github.io/hkmpa/expert-review/
+#### Management effectiveness assessment of Hong Kong Marine Protected Areas (HKMPAs)
+- Preliminary data: https://jwongcyy.github.io/hkmpa/<br/>
+- Expert review: https://jwongcyy.github.io/hkmpa/expert-review/
