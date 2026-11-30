@@ -37,7 +37,8 @@ function renderComparison(){const content=$('#compareContent'),sitePeers=peerRev
 let toastTimer;function toast(s){$('#toast').textContent=s;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2600)}
 $('#questionList').addEventListener('change',e=>{const t=e.target;if(t.dataset.id&&t.dataset.key)update(t.dataset.id,t.dataset.key,t.dataset.key==='issue'?{checked:t.checked,value:t.value}:t.value)});
 $('#questionList').addEventListener('input',e=>{const t=e.target;if(t.dataset.id&&['comment','suggestion','evidence'].includes(t.dataset.key)){const y=window.scrollY;const r=getReview(t.dataset.id);r[t.dataset.key]=t.value;r.touched=true;reviews[t.dataset.id]=r;localStorage.setItem(reviewStorageKey(),JSON.stringify(reviews));$('#saveState').textContent='Saved in this browser';summary();const statusline=t.closest('.inputs').querySelector('.statusline');if(statusline)statusline.textContent='Your review is saved.'}});
-const siteDataFiles={MPNR:'data/mpnr.json',CDMR:'data/cdmr.json',SCLKC:'data/sclkc.json'};
+const siteDataFiles={MPNR:'data/mpnr.json',CDMR:'data/cdmr.json',SCLKCMP:'data/sclkc.json'};
+const siteReferenceFiles={MPNR:'data/mpnr-references.json',CDMR:'data/cdmr-references.json',SCLKCMP:'data/sclkc-references.json'};
 function updateSiteTabLabels(selectedButton){document.querySelectorAll('.site-tab').forEach(tab=>{const selected=tab===selectedButton;tab.classList.toggle('active',selected);tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;tab.replaceChildren();if(selected){const code=document.createElement('span');code.className='site-code';code.textContent=tab.dataset.site;const name=document.createElement('span');name.className='site-name';name.textContent=tab.dataset.name;tab.append(code,name)}else tab.textContent=tab.dataset.site})}
 async function selectSite(button){
   activeSite=button.dataset.site;
@@ -50,7 +51,7 @@ async function selectSite(button){
   try{
     const [data,refs]=await Promise.all([
       fetch(file).then(r=>{if(!r.ok)throw Error();return r.json()}),
-      fetch(`data/${activeSite.toLowerCase()}-references.json`).then(r=>r.ok?r.json():{}).catch(()=>({}))
+      fetch(siteReferenceFiles[activeSite]).then(r=>r.ok?r.json():{}).catch(()=>({}))
     ]);
     if(token!==siteLoadToken)return;
     questions=data;referenceCatalog=refs;$('#referenceCount').textContent=Object.keys(referenceCatalog).length;reviews=loadReviews(activeSite);group='All';searchText='';status='all';
