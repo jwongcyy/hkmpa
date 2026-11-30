@@ -19,7 +19,7 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "AFCD marine parks fisheries management strategy, fishing permit system.",
-    "references": "27"
+    "references": "4"
   },
   {
     "id": "HK-01",
@@ -30,7 +30,7 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "AFCD states that SCLKCMP was designated to protect important Chinese White Dolphin habitat, and identifies conservation of dolphins and their habitat.",
-    "references": "27"
+    "references": "4"
   },
   {
     "id": "3",
@@ -41,7 +41,7 @@
     "draftScore": 2,
     "confidence": "H",
     "evidence": "Marine-park vessels are limited to 10 knots, with reported patrols (site-level); activities are regulated through zoning, signs and permits; AFCD no longer grants new fishing permits for SCLKC, and permits were not renewed beyond 31 March 2022. Commercial fishing is banned.",
-    "references": "32"
+    "references": "9"
   },
   {
     "id": "4",
@@ -52,7 +52,7 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "In 2018 the Marine Parks Committee suggested studying whether stringent land-use zoning for the terrestrial area is justified.",
-    "references": "25"
+    "references": "2"
   },
   {
     "id": "5",
@@ -74,7 +74,7 @@
     "draftScore": 0,
     "confidence": "L",
     "evidence": "The parks are identified as important dolphin habitat and as part of a connected North Lantau marine-park matrix. No public assessment located demonstrates that each park covers the priority species' full life-cycle habitats and any necessary buffers or connections. WWF-HK published an \"Emergency Action Plan\", a CWD habitat map with buffer zones.",
-    "references": "27,29"
+    "references": "4,6"
   },
   {
     "id": "6",
@@ -96,7 +96,7 @@
     "draftScore": 0,
     "confidence": "L",
     "evidence": "AFCD attached PDF files as Marine Park and Marine Reserve Management Plan, which gives the impression a plan exists. It has no objectives, targets, actions, resources or review provisions.",
-    "references": "27"
+    "references": "4"
   },
   {
     "id": "HK-03",
@@ -151,7 +151,7 @@
     "draftScore": 1,
     "confidence": "L",
     "evidence": "Reported patrol numbers in annual reports, no published work plan.",
-    "references": "28"
+    "references": "5"
   },
   {
     "id": "HK-04",
@@ -162,7 +162,7 @@
     "draftScore": 0,
     "confidence": "M",
     "evidence": "No public site-level annual work plan with a report against completed actions was located. AFCD's progress report gives broader authority activity data.",
-    "references": "25,26,28"
+    "references": "2,3,5"
   },
   {
     "id": "9",
@@ -182,9 +182,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "M",
-    "evidence": "AFCD publishes repeatable Chinese White Dolphin monitoring using vessel surveys and passive acoustics; marine-park water quality is sampled quarterly. Evidence supports monitoring protocols for these key values.",
-    "references": "23,27,28"
+    "confidence": "H",
+    "evidence": "AFCD-commissioned reports document repeatable vessel surveys with stated survey areas, effort and methods in 2022–23 and 2024–25. The 2024–25 report also describes F-POD passive acoustic monitoring at Sha Chau SE and Lung Kwu Chau N from January 2024 to January 2025, including logged effort and analysis methods. This supports a defined monitoring protocol for Chinese White Dolphin occurrence.",
+    "references": "1,4,5,10"
   },
   {
     "id": "HK-06",
@@ -193,9 +193,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "M",
-    "evidence": "AFCD publishes marine-mammal monitoring reports and quarterly marine-park water-quality results. This item covers public reports (PDFs on AFCD website). ",
-    "references": "23,27,28"
+    "confidence": "H",
+    "evidence": "AFCD makes the 2022–23 and 2024–25 marine mammal monitoring reports publicly available. Both provide survey findings; the 2024–25 report includes vessel-survey and passive-acoustic results for North Lantau, including SCLKCMP.",
+    "references": "1,4,5,10"
   },
   {
     "id": "HK-07",
@@ -205,8 +205,8 @@
     "max": 1,
     "draftScore": 0,
     "confidence": "L",
-    "evidence": "Public reports are available, but no public archive of underlying, site-level machine-readable monitoring datasets was located. ",
-    "references": "23,27,28"
+    "evidence": "The 2022–23 and 2024–25 reports publish results and appendices in PDF, but do not provide the underlying site-level monitoring data as a machine-readable dataset or identify a public data archive. No retrievable SCLKCMP monitoring-data archive was located.",
+    "references": "1,4,5,10"
   },
   {
     "id": "10",
@@ -228,7 +228,7 @@
     "draftScore": 0,
     "confidence": "M",
     "evidence": "No public evidence was located that volunteers collect site monitoring data under documented quality-control procedures. ",
-    "references": "25,26,28"
+    "references": "2,3,5"
   },
   {
     "id": "11",
@@ -248,9 +248,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "L",
-    "evidence": "AFCD commissions marine-mammal monitoring and uses the results to refine its monitoring approach, including passive acoustic monitoring in North Lantau. ",
-    "references": "23"
+    "confidence": "M",
+    "evidence": "AFCD commissions the Hong Kong Cetacean Research Project for long-term marine mammal monitoring. The 2024–25 report says passive acoustic monitoring was added as a complementary approach because vessel surveys were increasingly ineffective for detecting North Lantau dolphins. This demonstrates monitoring design informed by findings; the reports do not document a specific management decision based on the results.",
+    "references": "1,10"
   },
   {
     "id": "HK-10",
@@ -261,7 +261,7 @@
     "draftScore": 0,
     "confidence": "L",
     "evidence": "No public evidence was located of regular management-staff training tied to assessed skill needs. ",
-    "references": "26,28"
+    "references": "3,5"
   },
   {
     "id": "12",
@@ -303,9 +303,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "M",
-    "evidence": "AFCD commissions dolphin monitoring and reports quarterly water-quality monitoring surveys.",
-    "references": "23,27"
+    "confidence": "H",
+    "evidence": "AFCD assigns the Hong Kong Cetacean Research Project to conduct recurring marine mammal monitoring. The 2022–23 report records 198 vessel surveys across ten areas; the 2024–25 report records 119 surveys across six areas and F-POD deployments at Sha Chau SE and Lung Kwu Chau N, with methods and effort reported.",
+    "references": "1,4,10"
   },
   {
     "id": "14",
@@ -369,9 +369,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "M",
-    "evidence": "MPA fishery project reports (provided by Prof. Meng Yan)",
-    "references": "30,31"
+    "confidence": "H",
+    "evidence": "AFCD funds a long-running programme of management-oriented marine research. The 2022–23 and 2024–25 reports document recurring vessel surveys, photo-identification and, in 2024–25, passive acoustic monitoring at North Lantau marine parks. Fisheries project reports also provide site-related research evidence.",
+    "references": "1,7,8,10"
   },
   {
     "id": "20",
@@ -448,7 +448,7 @@
     "draftScore": 0,
     "confidence": "L",
     "evidence": "AFCD tracks attendance and visitor figures, but its latest North Lantau visitor total combines SCLKCMP, BMP and NLMP. ",
-    "references": "25,26"
+    "references": "2,3"
   },
   {
     "id": "26",
@@ -503,7 +503,7 @@
     "draftScore": 0,
     "confidence": "L",
     "evidence": "The 10-knot rule and activity permits regulate some uses, but no site-specific ecological carrying-capacity threshold with monitoring against that threshold was located.",
-    "references": "25,26"
+    "references": "2,3"
   },
   {
     "id": "30",
@@ -601,8 +601,8 @@
     "max": 3,
     "draftScore": 1,
     "confidence": "M",
-    "evidence": "A long-term synthesis reports declining passive-acoustic dolphin detections from 2017 to 2025; detections measure occurrence, not population abundance.",
-    "references": ""
+    "evidence": "Long-term vessel-survey results show dolphin use of SCLKCMP declining since 2013, reaching zero recorded dolphin density in 2023 before rare occurrence in 2024. Passive acoustic monitoring recorded 717 dolphin-positive minutes across four North Lantau sites in 2024–25; SCLKCMP sites had detections on 17.5% of 701.29 logged days, and the report describes an overall decline in detections from 2017 to 2024. Detection measures occurrence, not population abundance, and the reports do not provide a comparison back to the 1996 designation.",
+    "references": "1,10"
   },
   {
     "id": "35a",
@@ -612,8 +612,8 @@
     "max": 1,
     "draftScore": 1,
     "confidence": "H",
-    "evidence": "^",
-    "references": ""
+    "evidence": "The 2022–23 and 2024–25 reports provide repeat survey monitoring; the 2024–25 report adds year-round passive acoustic monitoring at Sha Chau SE and Lung Kwu Chau N. The combined methods document a sustained monitoring approach for dolphin occurrence in SCLKCMP.",
+    "references": "1,10"
   },
   {
     "id": "35b",
@@ -688,9 +688,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 1,
-    "confidence": "M",
-    "evidence": "SCLKC has clearer evidence of deterioration in dolphin occurrence. At The Brothers, the evidence supports very low use, but doesn’t establish a significant five-year change.",
-    "references": ""
+    "confidence": "H",
+    "evidence": "The reports document deterioration in Chinese White Dolphin occurrence in SCLKCMP: vessel-survey use declined from 2013, was at an extremely low level in 2019–22, reached zero recorded density in 2023, and remained rare in 2024. Passive-acoustic detections also declined overall across the North Lantau sites from 2017 to 2024. These are occurrence and habitat-use indicators, not direct abundance estimates for SCLKCMP.",
+    "references": "1,10"
   },
   {
     "id": "38",
@@ -700,7 +700,7 @@
     "max": 3,
     "draftScore": 1,
     "confidence": "L",
-    "evidence": "A fisheries survey summary reported SCLKC fish biomass 63.2% higher than its reference sites. Not a habitat-condition trend.",
-    "references": ""
+    "evidence": "A fisheries survey summary reported SCLKCMP fish biomass 63.2% higher than its reference sites. The 2022–23 and 2024–25 mammal reports measure dolphin occurrence and habitat use, but do not assess physical habitat condition or a habitat trend; they do not change this score.",
+    "references": "1,7,8,10"
   }
 ]
