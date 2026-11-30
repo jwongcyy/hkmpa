@@ -29,7 +29,7 @@
     "max": 1,
     "draftScore": 1,
     "confidence": "M",
-    "evidence": "AFCD states that SCLKCMP was designated to protect important Chinese White Dolphin habitat; AFCD identifies conservation of dolphins and their habitat, and enhancement of marine and fisheries resources, as objectives for The Brothers Marine Park.",
+    "evidence": "AFCD states that SCLKCMP was designated to protect important Chinese White Dolphin habitat, and identifies conservation of dolphins and their habitat.",
     "references": "27"
   },
   {
@@ -41,7 +41,7 @@
     "draftScore": 2,
     "confidence": "H",
     "evidence": "Marine-park vessels are limited to 10 knots, with reported patrols (site-level); activities are regulated through zoning, signs and permits; AFCD no longer grants new fishing permits for SCLKC, and permits were not renewed beyond 31 March 2022. Commercial fishing is banned.",
-    "references": ""
+    "references": "32"
   },
   {
     "id": "4",
@@ -151,7 +151,7 @@
     "draftScore": 1,
     "confidence": "L",
     "evidence": "Reported patrol numbers in annual reports, no published work plan.",
-    "references": ""
+    "references": "28"
   },
   {
     "id": "HK-04",
