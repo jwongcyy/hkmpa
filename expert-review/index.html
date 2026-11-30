@@ -6,10 +6,15 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="topbar"><div class="brand"><span class="brand-mark">MP</span><div><strong>Mai Po METT4-HK</strong><small>External scoring review</small></div></div><div class="top-actions"><button id="compareBtn" class="button button-light">Compare reviews <span id="peerCount">0</span></button><button id="exportTop" class="button button-light">Export review</button></div></header>
+<header class="topbar"><div class="brand"><span class="brand-mark">MPA</span><div><strong>Hong Kong Marine Protected Areas Management Effectiveness Assessment</strong><small>External scoring review</small></div></div><div class="top-actions"><button id="compareBtn" class="button button-light">Compare reviews <span id="peerCount">0</span></button><button id="exportTop" class="button button-light">Export review</button></div></header>
 <main>
-<section class="intro"><p class="eyebrow">REVIEW WORKSPACE</p><h1>Review the questions.<br><em>Compare the evidence.</em></h1><p class="lede">Record an independent score, flag wording or scoring concerns, and suggest changes. The draft score and evidence are available for comparison inside each question.</p>
-<div class="reviewer-card"><label>Reviewer name <input id="reviewerName" placeholder="Optional"></label><label>Affiliation <input id="reviewerAffiliation" placeholder="Optional"></label><span class="save-state" id="saveState">Saved in this browser</span></div>
+<section class="intro"><p class="eyebrow">REVIEW WORKSPACE</p><h1>Review each question.<br><em>Compare the evidence.</em></h1><ul class="lede">
+<li>Record an independent score, flag wording or scoring concerns, and suggest changes.</li>
+<li>The draft score and evidence are available for comparison inside each question.</li>
+<li>You can track your progress by switching between “Reviewed” and “Not Reviewed” statuses.</li>
+<li>When you finish, click “Export review” and email the file to <a href="mailto:jcywong11@hku.hk">jcywong11@hku.hk</a>.</li>
+</ul>
+<div class="reviewer-card"><label><span>Reviewer name <span class="required-mark" aria-hidden="true">*</span></span><input id="reviewerName" placeholder=" " required aria-required="true"></label><label>Affiliation <input id="reviewerAffiliation" placeholder=" "></label><span class="save-state" id="saveState">Saved in this browser</span></div>
 <div class="summary-strip"><div><b id="reviewedCount">0</b><span>reviewed</span></div><div><b>64</b><span>questions</span></div><div><b id="flaggedCount">0</b><span>flagged</span></div><div><b id="changedCount">0</b><span>score differences</span></div></div>
 </section>
 <section class="toolbar"><div class="filters" role="tablist" aria-label="Question group"><button class="filter active" data-group="All">All <span>64</span></button><button class="filter" data-group="Core">Core <span>38</span></button><button class="filter" data-group="Additional point">Additional <span>12</span></button><button class="filter" data-group="Hong Kong add-on">HK add-ons <span>14</span></button></div>
