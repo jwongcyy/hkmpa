@@ -6,7 +6,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="topbar"><div class="brand"><span class="brand-mark">MPA</span><div><strong>Hong Kong Marine Protected Areas Management Effectiveness Assessment</strong><small>External scoring review</small></div></div><div class="top-actions"><button id="compareBtn" class="button button-light">Compare reviews <span id="peerCount">0</span></button><button id="exportTop" class="button button-light">Export review</button></div></header>
+<header class="topbar"><div class="header-main"><div class="brand"><span class="brand-mark">MPA</span><div><strong>Hong Kong Marine Protected Areas Management Effectiveness Assessment</strong><small>External scoring review</small></div></div><div class="top-actions"><button id="compareBtn" class="button button-light">Compare reviews <span id="peerCount">0</span></button><button id="exportTop" class="button button-light">Export review</button></div></div></header>
 <main>
 <section class="intro"><p class="eyebrow">REVIEW WORKSPACE</p><h1>Review each question.<br><em>Compare the evidence.</em></h1><ul class="lede">
 <li>Record an independent score, flag wording or scoring concerns, and suggest changes.</li>
@@ -15,14 +15,29 @@
 <li>When you finish, click “Export review” and email the file to <a href="mailto:jcywong11@hku.hk">jcywong11@hku.hk</a>.</li>
 </ul>
 <div class="reviewer-card"><label><span>Reviewer name <span class="required-mark" aria-hidden="true">*</span></span><input id="reviewerName" placeholder=" " required aria-required="true"></label><label>Affiliation <input id="reviewerAffiliation" placeholder=" "></label><span class="save-state" id="saveState">Saved in this browser</span></div>
-<div class="summary-strip"><div><b id="reviewedCount">0</b><span>reviewed</span></div><div><b>64</b><span>questions</span></div><div><b id="flaggedCount">0</b><span>flagged</span></div><div><b id="changedCount">0</b><span>score differences</span></div></div>
 </section>
+<div class="site-tab-strip"><nav class="site-tabs" role="tablist" aria-label="Protected area review sites">
+<button class="site-tab active" type="button" role="tab" data-site="MPNR" data-name="Mai Po Nature Reserve" aria-label="Mai Po Nature Reserve" aria-selected="true" aria-controls="siteContent"><span class="site-code">MPNR</span><span class="site-name">Mai Po Nature Reserve</span></button>
+<button class="site-tab" type="button" role="tab" data-site="CDMR" data-name="Cape d'Aguilar Marine Reserve" aria-label="Cape d'Aguilar Marine Reserve" aria-selected="false" aria-controls="siteContent">CDMR</button>
+<button class="site-tab" type="button" role="tab" data-site="HHWMP" data-name="Hoi Hai Wan Marine Park" aria-label="Hoi Hai Wan Marine Park" aria-selected="false" aria-controls="siteContent">HHWMP</button>
+<button class="site-tab" type="button" role="tab" data-site="YCTMP" data-name="Yan Chau Tong Marine Park" aria-label="Yan Chau Tong Marine Park" aria-selected="false" aria-controls="siteContent">YCTMP</button>
+<button class="site-tab" type="button" role="tab" data-site="TPCMP" data-name="Tung Ping Chau Marine Park" aria-label="Tung Ping Chau Marine Park" aria-selected="false" aria-controls="siteContent">TPCMP</button>
+<button class="site-tab" type="button" role="tab" data-site="SCLKCMP" data-name="Sha Chau &amp; Lung Kwu Chau Marine Park" aria-label="Sha Chau and Lung Kwu Chau Marine Park" aria-selected="false" aria-controls="siteContent">SCLKCMP</button>
+<button class="site-tab" type="button" role="tab" data-site="BMP" data-name="The Brothers Marine Park" aria-label="The Brothers Marine Park" aria-selected="false" aria-controls="siteContent">BMP</button>
+<button class="site-tab" type="button" role="tab" data-site="SWLMP" data-name="Southwest Lantau Marine Park" aria-label="Southwest Lantau Marine Park" aria-selected="false" aria-controls="siteContent">SWLMP</button>
+<button class="site-tab" type="button" role="tab" data-site="SLMP" data-name="South Lantau Marine Park" aria-label="South Lantau Marine Park" aria-selected="false" aria-controls="siteContent">SLMP</button>
+<button class="site-tab" type="button" role="tab" data-site="NLMP" data-name="North Lantau Marine Park" aria-label="North Lantau Marine Park" aria-selected="false" aria-controls="siteContent">NLMP</button>
+ </nav></div>
+<section id="sitePlaceholder" class="site-placeholder hidden" role="status" aria-live="polite"></section>
+<div id="siteContent">
+<div class="summary-strip"><div><b id="reviewedCount">0</b><span>reviewed</span></div><div><b>64</b><span>questions</span></div><div><b id="flaggedCount">0</b><span>flagged</span></div><div><b id="changedCount">0</b><span>score differences</span></div></div>
 <section class="toolbar"><div class="filters" role="tablist" aria-label="Question group"><button class="filter active" data-group="All">All <span>64</span></button><button class="filter" data-group="Core">Core <span>38</span></button><button class="filter" data-group="Additional point">Additional <span>12</span></button><button class="filter" data-group="Hong Kong add-on">HK add-ons <span>14</span></button></div>
 <div class="search-row"><input id="search" type="search" placeholder="Search question, evidence or ID…" aria-label="Search"><select id="statusFilter" aria-label="Filter by review status"><option value="all">All review statuses</option><option value="unreviewed">Not reviewed</option><option value="flagged">Flagged</option><option value="changed">Score differs</option><option value="reviewed">Reviewed</option></select></div></section>
 <section id="comparePanel" class="compare-panel hidden"><div class="compare-heading"><div><p class="eyebrow">FACILITATOR VIEW</p><h2>Compare imported reviews</h2><p>Review score differences, issue flags, and comments across the files you imported into this browser.</p></div><button id="closeCompare" class="button button-outline">Close</button></div><div id="compareContent"></div></section>
 <section id="questionList" class="question-list" aria-live="polite"></section>
 <div id="empty" class="empty hidden">No questions match. Clear the search or choose another group.</div>
 <footer><span>Reviewer responses are saved in this browser only.</span><div><button id="importBtn" class="button button-outline">Import review file</button><button id="exportBottom" class="button button-primary">Download review</button><input id="importFile" type="file" accept=".json,application/json" hidden></div></footer>
+</div>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="app.js"></script>
