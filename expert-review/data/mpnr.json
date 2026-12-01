@@ -8,7 +8,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "MPNR sites within Mai Po Marshes SSSI (1976), Ramsar site (1995) [Site code: 750], and Restricted Area under Cap. 170.",
-    "references": "4,15,19"
+    "references": "4,15,19",
+    "draftAnswer": "The protected area has been formally gazetted."
   },
   {
     "id": "2",
@@ -19,7 +20,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "Yes, WWF set clear habitat and species management goals tied to the Ramsar zone’s purpose.",
-    "references": "1,3,5,19"
+    "references": "1,3,5,19",
+    "draftAnswer": "The protected area has agreed objectives and is managed to achieve these objectives."
   },
   {
     "id": "HK-01",
@@ -30,7 +32,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "^",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "3",
@@ -41,7 +44,8 @@
     "draftScore": 3,
     "confidence": "M",
     "evidence": "Mai Po Marshes Entry Permit, Frontier Closed Area (FCA) permit - AFCD controls access to the Reserve; WWF-HK Code of Entry; Gaps go under 16-17.",
-    "references": "1,15,18"
+    "references": "1,15,18",
+    "draftAnswer": "Regulations/controlling for managing inappropriate land/sea use and activities in the protected area exist and provide an excellent basis for management."
   },
   {
     "id": "4",
@@ -52,7 +56,8 @@
     "draftScore": 2,
     "confidence": "H",
     "evidence": "Despite stringent controls under the EIA, Town Planning and Country Parks Ordinances (Caps. 499, 131 and 208) and a “no-net-loss” principle for the Ramsar Site’s surrounding Wetland Conservation and Buffer Areas (TPB PG-No. 12C; TPB, 2014), land-demand pressure persists, and unauthorized developments have been recorded in Inner Deep Bay (WWF-HK, 2016).",
-    "references": "2,16,17"
+    "references": "2,16,17",
+    "draftAnswer": "Adjacent land/sea use planning has some regard to the existence of the protected area and partially supports protected area objectives."
   },
   {
     "id": "5",
@@ -63,7 +68,8 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "Only a sub-unit of Deep Bay. Small compared with other coastal wetland sites in the region.",
-    "references": "4"
+    "references": "4",
+    "draftAnswer": "Protected area design is not significantly constraining achievement of objectives, but could be improved (e.g. with respect to larger scale ecological processes)."
   },
   {
     "id": "HK-02",
@@ -74,7 +80,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "The Ramsar Site includes breeding egretries, and statutory buffer zoning exists.",
-    "references": "4,6"
+    "references": "4,6",
+    "draftAnswer": "Yes"
   },
   {
     "id": "6",
@@ -85,7 +92,8 @@
     "draftScore": 3,
     "confidence": "M",
     "evidence": "Legally known, warden at gate, broadwalk on the edge of the inter-tidal mangal.",
-    "references": "1"
+    "references": "1",
+    "draftAnswer": "The boundary of the protected area is known by the management authority and local residents/neighbouring land/sea users and is appropriately demarcated"
   },
   {
     "id": "7",
@@ -96,7 +104,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "WWF-HK has successive 5-year habitat management plans; AFCD has management plan for the overarching Ramsar site.",
-    "references": "1,2,3,4,5"
+    "references": "1,2,3,4,5",
+    "draftAnswer": "A management plan/equivalent exists and is being implemented"
   },
   {
     "id": "HK-03",
@@ -107,7 +116,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "Yes, published on WWF-HK website.",
-    "references": "1,3,5"
+    "references": "1,3,5",
+    "draftAnswer": "Yes"
   },
   {
     "id": "7a",
@@ -118,7 +128,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "Plan drafted with a working group and a Management Committee of academics, NGOs and government. While targeted partnership initiatives like the \"Green Fish Farm Project\" establish external operational agreements with local fishpond operators, future management actions should focus on formalizing direct representation for villagers and operators within the decision-making committee.",
-    "references": "5"
+    "references": "5",
+    "draftAnswer": "Yes"
   },
   {
     "id": "7b",
@@ -129,7 +140,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "Formal management plans cover 5-10-year periods.",
-    "references": "3,5"
+    "references": "3,5",
+    "draftAnswer": "Yes"
   },
   {
     "id": "7c",
@@ -140,7 +152,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "Cases where results changed decisions (2024–2029 plan, Appendix 10)",
-    "references": "5"
+    "references": "5",
+    "draftAnswer": "Yes"
   },
   {
     "id": "8",
@@ -151,7 +164,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "Five-year and annual work schedules.",
-    "references": "5"
+    "references": "5",
+    "draftAnswer": "A regular work plan exists, and all activities are implemented"
   },
   {
     "id": "HK-04",
@@ -162,7 +176,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "Yes, published on WWF-HK website.",
-    "references": "9"
+    "references": "9",
+    "draftAnswer": "Yes"
   },
   {
     "id": "9",
@@ -173,7 +188,8 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "Waterbird monitoring since 1998 and AFCD baseline monitoring since 2001, but flora, fish and benthos surveys were still needed.",
-    "references": "1"
+    "references": "1",
+    "draftAnswer": "Information on the critical habitats, species, ecological processes and cultural values of the protected area is sufficient for most key areas of planning and decision making"
   },
   {
     "id": "HK-05",
@@ -184,7 +200,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "^",
-    "references": "8"
+    "references": "8",
+    "draftAnswer": "Yes"
   },
   {
     "id": "HK-06",
@@ -195,7 +212,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "Field observations and biodiversity tracking on iNaturalist; waterbird monitoring data through HKBWS and the GBIF; AFCD reports",
-    "references": "14"
+    "references": "14",
+    "draftAnswer": "Yes"
   },
   {
     "id": "HK-07",
@@ -206,7 +224,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "WWF-HK website.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "10",
@@ -217,7 +236,8 @@
     "draftScore": 2,
     "confidence": "L",
     "evidence": "No needs assessment found.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "The number of people managing the protected area is below what is required to fully meet management needs"
   },
   {
     "id": "HK-08",
@@ -228,7 +248,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "Peter Scott Field Study Center; structured briefings and hands-on training.",
-    "references": "7"
+    "references": "7",
+    "draftAnswer": "Yes"
   },
   {
     "id": "11",
@@ -239,7 +260,8 @@
     "draftScore": 3,
     "confidence": "M",
     "evidence": "Regional training hub: a \"living case study\" for conservationists, Mai Po Wetland Management Training Programme 2024",
-    "references": "7"
+    "references": "7",
+    "draftAnswer": "Knowledge and skills are aligned with the management needs of the protected area"
   },
   {
     "id": "HK-09",
@@ -250,7 +272,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "WWF-HK, NGO, universities.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "HK-10",
@@ -261,7 +284,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "12",
@@ -272,7 +296,8 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "Historically, the government covered roughly 20–30% of the reserve's core operating costs. Additional subvention and service contracts were issued specifically for routine habitat and infrastructure management; Major capital developments, such as habitat upgrades and smart monitoring technology deployments, are budgeted separately through dedicated institutional funding from AFCD, the Hong Kong Jockey Club, HSBC, the WWF Network, and corporate partners.",
-    "references": "9"
+    "references": "9",
+    "draftAnswer": "The available budget is acceptable but could be increased to fully meet management needs"
   },
   {
     "id": "13",
@@ -283,7 +308,8 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "WWF-HK has managed the site since 1983. AFCD has funded it since 1996 through an annual subvention; A general management fund capitalised from multiple sources; BUT, nothing is long-term or guaranteed: annual land licence renewal, annual contracts from AFCD, reliance on fundraising.",
-    "references": "9"
+    "references": "9",
+    "draftAnswer": "There is a reasonably secure core budget for the management needs of the protected area, but many innovations and initiatives are reliant on outside funding"
   },
   {
     "id": "HK-11",
@@ -294,7 +320,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "^",
-    "references": "1,3,5"
+    "references": "1,3,5",
+    "draftAnswer": "Yes"
   },
   {
     "id": "HK-12",
@@ -305,7 +332,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "^",
-    "references": "8"
+    "references": "8",
+    "draftAnswer": "Yes"
   },
   {
     "id": "14",
@@ -316,7 +344,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "WWF-HK publishes financial accounts annually. They are independently audited by a Certified Public Accountant firm and are prepared in accordance with the Hong Kong Financial Reporting Standards.",
-    "references": "9"
+    "references": "9",
+    "draftAnswer": "Budget management is excellent"
   },
   {
     "id": "15",
@@ -327,7 +356,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "High-standard of core facilities, field equipment, and infrastructure; e.g. administrative offices, observation hides & access, site wardens, smart monitoring technology integration.",
-    "references": "5,11"
+    "references": "5,11",
+    "draftAnswer": "There are adequate equipment and facilities"
   },
   {
     "id": "16",
@@ -338,7 +368,8 @@
     "draftScore": 2,
     "confidence": "H",
     "evidence": "Hybrid model: WWF-HK handles operational compliance and access monitoring; Only AFCD Nature Wardens can issue warnings, inspect permits, intercept illegal entrants, confiscate unlawful equipment, and make arrests or initiate formal prosecutions for offenses such as unauthorized entry into restricted zones, poaching, habitat destruction, or unauthorized drone operations.",
-    "references": "1"
+    "references": "1",
+    "draftAnswer": "The staff have acceptable capacity/resources/ authority to enforce protected area legislation and regulations, but some deficiencies remain"
   },
   {
     "id": "17",
@@ -349,7 +380,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "Gate warden checks permits, regular ground patrols, Hong Kong Marine Police and Police Boundary District maintain security patrols along the border fence and mudflats.",
-    "references": "18"
+    "references": "18",
+    "draftAnswer": "Protection systems are largely or wholly effective in controlling access/resource use"
   },
   {
     "id": "18",
@@ -360,7 +392,8 @@
     "draftScore": 2,
     "confidence": "L",
     "evidence": "No public evidence, but WWF-HK operates in strict accordance with the Occupational Safety and Health Ordinance (Cap. 509) and the Occupational Safety and Health Regulation governed by the HK Labour Department.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Staff safety is an important consideration for protected area managers and steps are taken to mitigate threats and provide a safe working environment, but improvements could be made"
   },
   {
     "id": "19",
@@ -371,7 +404,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "WWF-HK issued research plans and monitoring programmes on habitat intervention, ecological management needs knowledge base for weltland biodiversity conservation.",
-    "references": "1,8"
+    "references": "1,8",
+    "draftAnswer": "There is a comprehensive, integrated programme of survey and research work, which is relevant to management needs"
   },
   {
     "id": "20",
@@ -382,7 +416,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "Targets and indicators since 2006, plan reviews and adaptive management.",
-    "references": "3,5"
+    "references": "3,5",
+    "draftAnswer": "A good monitoring and evaluation system exists of the performance of management activities, is well implemented, and results are regularly used to adapt and improve management activities"
   },
   {
     "id": "21",
@@ -393,7 +428,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "Water-level control, desilting, grazing and invasive control; rice paddies being restored.",
-    "references": "1,9"
+    "references": "1,9",
+    "draftAnswer": "Requirements for active management of critical habitats, species, ecological processes and cultural values are being substantially or fully implemented"
   },
   {
     "id": "22",
@@ -404,7 +440,8 @@
     "draftScore": 2,
     "confidence": "H",
     "evidence": "Proactive, science-based planning designed to build ecosystem resilience against sea-level rise, increased storm surges, and temperature shifts (e.g. Gei Wai system, East Asian-Australasian Flyway (EAAF), Black-winged Stilt Floating Breeding Platform). Interventions may be constrained by surrounding land-use barriers.",
-    "references": "10,11,12"
+    "references": "10,11,12",
+    "draftAnswer": "Limited plans have been drawn up about how to adapt management to predicted climate change, which may or may not be implemented"
   },
   {
     "id": "23",
@@ -415,7 +452,8 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "Active habitat management explicitly maintains soil carbon and enhances carbon sequestration, no site-wide carbon plan found.",
-    "references": "10,12"
+    "references": "10,12",
+    "draftAnswer": "There are active measures in place to reduce carbon loss from the protected area, but no conscious measures to increase carbon dioxide capture"
   },
   {
     "id": "24",
@@ -426,7 +464,8 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "Ecosystem services are well understood, recognized in management planning, and actively managed, but management actions prioritize waterbird and habitat conservation; regulating and provisioning services are managed primarily as ecological co-benefits.",
-    "references": "1,3,4,5"
+    "references": "1,3,4,5",
+    "draftAnswer": "The ecosystem services delivered by the protected area are understood and some management actions required to ensure their continued delivery have been taken"
   },
   {
     "id": "25",
@@ -437,7 +476,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "School and public programmes plus a new visitor centre.",
-    "references": "9"
+    "references": "9",
+    "draftAnswer": "There is an appropriate and effective education and awareness programme"
   },
   {
     "id": "HK-13",
@@ -448,7 +488,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "Visitor numbers are reported.",
-    "references": "9"
+    "references": "9",
+    "draftAnswer": "Yes"
   },
   {
     "id": "26",
@@ -459,7 +500,8 @@
     "draftScore": 3,
     "confidence": "M",
     "evidence": "2023 Shenzhen sister-wetland framework, joint pollution control and fishpond agreements.",
-    "references": "13"
+    "references": "13",
+    "draftAnswer": "There is regular contact between managers and neighbouring State and commercial land/sea users, and substantial co-operation on management"
   },
   {
     "id": "27",
@@ -470,7 +512,8 @@
     "draftScore": 1,
     "confidence": "L",
     "evidence": "Tours are mainly WWF-run, with some per-head arrangements with private guides.",
-    "references": "5"
+    "references": "5",
+    "draftAnswer": "There is contact between managers and tourism operators, but this is largely confined to administrative or regulatory matters"
   },
   {
     "id": "28",
@@ -481,7 +524,8 @@
     "draftScore": 2,
     "confidence": "L",
     "evidence": "Entry and activity fees retained by WWF-Hong Kong directly offset the operational costs of visitor management, education, and public access infrastructure.",
-    "references": "9"
+    "references": "9",
+    "draftAnswer": "Fees are collected, and make some contribution to the protected area and its environs"
   },
   {
     "id": "29",
@@ -492,7 +536,8 @@
     "draftScore": 3,
     "confidence": "H",
     "evidence": "New accessible boardwalk, tower hides and visitor centre; about 32,000 visitors a year.",
-    "references": "5,11"
+    "references": "5,11",
+    "draftAnswer": "Visitor facilities and services are excellent for current levels of visitation"
   },
   {
     "id": "HK-14",
@@ -503,7 +548,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "Boardwalk tours have a quota of 20, self-guided visits are limited to three hours, and sensors cover visitor facilities and access points.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "30",
@@ -514,7 +560,8 @@
     "draftScore": 0,
     "confidence": "-",
     "evidence": "No Indigenous people under the definition of International Labour Organization (ILO).",
-    "references": "4"
+    "references": "4",
+    "draftAnswer": "Indigenous people are not involved in management decisions?"
   },
   {
     "id": "31",
@@ -525,7 +572,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "Community events and villager involvement in gei wai restoration, no villager seat on the committee.",
-    "references": "5,21"
+    "references": "5,21",
+    "draftAnswer": "Local communities have some input into discussions relating to management but no direct role in management"
   },
   {
     "id": "31a",
@@ -536,7 +584,8 @@
     "draftScore": 0,
     "confidence": "L",
     "evidence": "No evidence of trust-building beyond events.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "No"
   },
   {
     "id": "31b",
@@ -547,7 +596,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "Community eco-tour and fishpond day.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "31c",
@@ -558,7 +608,8 @@
     "draftScore": 1,
     "confidence": "M",
     "evidence": "Villagers joined mangrove planting in restored gei wai.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "32",
@@ -569,7 +620,8 @@
     "draftScore": 1,
     "confidence": "L",
     "evidence": "Jobs and eco-fishpond demonstration, but no evidence of substantial local livelihood benefit.",
-    "references": "21"
+    "references": "21",
+    "draftAnswer": "Benefits to local communties/Indigenous people from the protected area exist but are not significant contributors to livelihoods"
   },
   {
     "id": "33",
@@ -580,7 +632,8 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "EPD data shows fluctuations in Deep Bay’s Water Quality Objective (WQO) compliance. Macro-threats (e.g. Pearl River estuarine runoff, regional mudflat reclamation, and cross-boundary migratory habitat loss) require inter-governmental, diplomatic coordination that local site management can only buffer, not resolve.",
-    "references": "13"
+    "references": "13",
+    "draftAnswer": "Most of the significant threats to the main values are being substantially addressed by management"
   },
   {
     "id": "34",
@@ -591,7 +644,8 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "MPNR sits within Ramsar site, with formal Sister Site partnerships under the East Asian-Australasian Flyway Partnership (EAAFP) framework. No connectivity assessment found.",
-    "references": "20"
+    "references": "20",
+    "draftAnswer": "The requirements for functional connectivity have been assessed and some actions have been taken but not sufficient to achieve functional connectivity"
   },
   {
     "id": "35",
@@ -602,7 +656,8 @@
     "draftScore": 2,
     "confidence": "H",
     "evidence": "The core natural values of Mai Po remain substantially intact, with several target species populations and habitat structures exhibiting significant recovery due to active management, but key intertidal benthic habitats and specific species groups face ongoing macro-environmental degradation.",
-    "references": "2,13"
+    "references": "2,13",
+    "draftAnswer": "Some natural values are being partially degraded, but the most important values have not been significantly impacted"
   },
   {
     "id": "35a",
@@ -613,7 +668,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "Monitoring programmes and routine and project habitat management exist.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "35b",
@@ -624,7 +680,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "35c",
@@ -635,7 +692,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "36",
@@ -646,7 +704,8 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "Mai Po’s cultural heritage is actively preserved and integrated into management by maintaining traditional gei wai aquaculture, codifying traditional ecological knowledge of tidal water regimes into operational plans, and collaborating with local fishpond operators to align traditional farming with conservation goals.",
-    "references": "3,21,22"
+    "references": "3,21,22",
+    "draftAnswer": "Some cultural values are being partially degraded, but the most important values have not been significantly impacted"
   },
   {
     "id": "36a",
@@ -657,7 +716,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "Physical maintenance of the traditional operation of the gei wai system.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "36b",
@@ -668,7 +728,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "\"Green Fish Farm Project\"; \"Growing Mai Po\"",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "36c",
@@ -679,7 +740,8 @@
     "draftScore": 1,
     "confidence": "H",
     "evidence": "Routine management incorporates traditional tidal exchange, channel desilting, and sluice gate repair into daily site operations.",
-    "references": ""
+    "references": "",
+    "draftAnswer": "Yes"
   },
   {
     "id": "37",
@@ -690,7 +752,8 @@
     "draftScore": 2,
     "confidence": "H",
     "evidence": "Black-faced Spoonbill (Platalea minor) population is stable to slightly increasing; wintering waterbird guild and eurasian Otter (Lutra lutra) populations are stable; mudflat specialist shorebirds showed declining trend",
-    "references": "2,14"
+    "references": "2,14",
+    "draftAnswer": "The conservation status of key indicator species is undesirable but has improved over the last five years"
   },
   {
     "id": "38",
@@ -701,6 +764,7 @@
     "draftScore": 2,
     "confidence": "M",
     "evidence": "Gei Wai, freshwater ponds, marshes are enhanced and diversified; mangrove coverage remains structurally intact, but requires continuous management to stop non-native Sonneratia species from expanding; intertidal mudflats experiences long-term siltation, sediment accretion, and persistent Total Inorganic Nitrogen (TIN) enrichment from estuarine inputs, reducing benthic macroinvertebrate productivity.",
-    "references": "3,5,13"
+    "references": "3,5,13",
+    "draftAnswer": "The conservation status of habitats is undesirable but has improved over the last five years"
   }
 ]
