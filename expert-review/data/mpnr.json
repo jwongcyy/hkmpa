@@ -26,7 +26,7 @@
   {
     "id": "HK-01",
     "group": "Hong Kong add-on",
-    "question": "Does the site have its own published objectives that state what it aims to protect or achieve?",
+    "question": "Does public documentation identify at least one ecological value or conservation feature for the site?",
     "element": "Planning",
     "max": 1,
     "draftScore": 1,
