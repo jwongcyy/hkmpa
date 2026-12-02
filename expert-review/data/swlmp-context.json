@@ -1,0 +1,53 @@
+{
+  "attributes": [
+    {
+      "field": "Name of protected area",
+      "value": "Southwest Lantau Marine Park",
+      "notes": "",
+      "references": "1"
+    },
+    {
+      "field": "Designation",
+      "value": "Marine park",
+      "notes": "",
+      "references": "1"
+    },
+    {
+      "field": "Date of designation",
+      "value": "April 2020",
+      "notes": "As stated on the AFCD site.",
+      "references": "1"
+    },
+    {
+      "field": "Area",
+      "value": "About 650 hectares in two portions",
+      "notes": "Approximate area; check the gazette map and explanatory material for the legal boundary.",
+      "references": "1"
+    },
+    {
+      "field": "Management authority",
+      "value": "Agriculture, Fisheries and Conservation Department (AFCD)",
+      "notes": "The Director of Agriculture, Fisheries and Conservation is the statutory Country and Marine Parks Authority.",
+      "references": "2"
+    },
+    {
+      "field": "Ecological setting and conservation values",
+      "value": "Important Chinese white dolphin habitat. AFCD describes the waters from Kai Kung Shan and Peaked Hill to Fan Lau as having frequent dolphin occurrence in all seasons and as a feeding ground.",
+      "notes": "Official summary; values do not imply a quantified condition trend.",
+      "references": "4"
+    },
+    {
+      "field": "Fisheries / activity controls",
+      "value": "Eligible registered local fishing vessels may apply for permits under the western marine-park fisheries strategy.",
+      "notes": "Summarizes the general fisheries system and site-specific zoning available in AFCD sources.",
+      "references": "2,3"
+    },
+    {
+      "field": "Spatial context",
+      "value": "Adjacent to South Lantau Marine Park. The legal boundary is shown in the gazette map and explanatory statement.",
+      "notes": "Site context only; not an effectiveness score or threat rating.",
+      "references": "1,2"
+    }
+  ],
+  "threats": []
+}

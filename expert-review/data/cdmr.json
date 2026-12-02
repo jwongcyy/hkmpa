@@ -18,8 +18,8 @@
     "max": 3,
     "draftScore": 0,
     "confidence": "M",
-    "evidence": "Stated purposes are conservation of marine resources, scientific studies and education, but no site-level targets found.",
-    "references": "Morton, ..."
+    "evidence": "AFCD states the reserve’s general purposes and describes the site’s exposed rocky-shore habitats, but the reviewed public materials do not establish firm, agreed site-specific management objectives with measurable targets.",
+    "references": "1,2"
   },
   {
     "id": "HK-01",
@@ -28,9 +28,10 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 1,
-    "confidence": "M",
-    "evidence": "",
-    "references": ""
+    "confidence": "H",
+    "evidence": "AFCD describes the reserve’s rocky-shore habitats and its nature-conservation and scientific value.",
+    "references": "1",
+    "draftAnswer": "Yes. At least one ecological value or conservation feature is identified."
   },
   {
     "id": "3",

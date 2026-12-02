@@ -1,0 +1,53 @@
+{
+  "attributes": [
+    {
+      "field": "Name of protected area",
+      "value": "Yan Chau Tong Marine Park",
+      "notes": "",
+      "references": "1"
+    },
+    {
+      "field": "Designation",
+      "value": "Marine park",
+      "notes": "",
+      "references": "1"
+    },
+    {
+      "field": "Date of designation",
+      "value": "July 1996",
+      "notes": "As stated on the AFCD site.",
+      "references": "1"
+    },
+    {
+      "field": "Area",
+      "value": "About 680 hectares in two portions",
+      "notes": "Approximate area; check the gazette map and explanatory material for the legal boundary.",
+      "references": "1"
+    },
+    {
+      "field": "Management authority",
+      "value": "Agriculture, Fisheries and Conservation Department (AFCD)",
+      "notes": "The Director of Agriculture, Fisheries and Conservation is the statutory Country and Marine Parks Authority.",
+      "references": "2"
+    },
+    {
+      "field": "Ecological setting and conservation values",
+      "value": "Rich fisheries resources; mangrove and seagrass habitats provide nursery areas. AFCD reports Japanese eelgrass at Lai Chi Wo and mangrove sites at Lai Chi Wo and Sam A.",
+      "notes": "Official summary; values do not imply a quantified condition trend.",
+      "references": "4"
+    },
+    {
+      "field": "Fisheries / activity controls",
+      "value": "Commercial fishing is banned.",
+      "notes": "Summarizes the general fisheries system and site-specific zoning available in AFCD sources.",
+      "references": "2,3"
+    },
+    {
+      "field": "Spatial context",
+      "value": "The boundary includes two separate marine portions; use the gazette map for the legal boundary.",
+      "notes": "Site context only; not an effectiveness score or threat rating.",
+      "references": "1,2"
+    }
+  ],
+  "threats": []
+}
