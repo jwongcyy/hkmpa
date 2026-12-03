@@ -97,7 +97,39 @@ async function importReview(file){
   renderComparison();
   toast(additions.length?'Imported reviews for '+additions.map(p=>p.site).join(', ')+'.':'This review has already been imported.');
 }
-function renderComparison(){$('#compareSite').textContent=activeSite;const content=$('#compareContent'),sitePeers=peerReviews.filter(p=>(p.site?.code||p.site||'MPNR')===activeSite);if(!sitePeers.length){content.innerHTML=`<div class="compare-empty">No reviewer files for ${esc(activeSite)} have been imported yet. Download reviewer JSON files and use “Import review file” below to compare them here.</div>`;return}const rows=questions.map(q=>({q,entries:sitePeers.map(p=>({name:p.reviewer?.name||'Reviewer',affiliation:p.reviewer?.affiliation||'',r:p.responses?.[q.id]})).filter(x=>x.r&&((x.r.score!=null&&x.r.score!=='')||x.r.touched||x.r.issues?.length||x.r.comment||x.r.suggestion||x.r.evidence))})).filter(x=>x.entries.length);content.innerHTML=rows.length?`<p class="compare-meta">${sitePeers.length} ${activeSite} reviewer file${sitePeers.length===1?'':'s'} · ${rows.length} question${rows.length===1?'':'s'} with a response</p><div class="compare-grid">${rows.map(({q,entries})=>`<article class="compare-card"><h3><span class="tag ${q.group==='Core'?'core':q.group==='Additional point'?'additional':'hk'}">${esc(q.id)}</span> ${esc(q.question)}</h3><div class="compare-columns">${entries.map(x=>`<div><span class="peer-score">${esc(x.r.score==null||x.r.score===''?'—':x.r.score==='NA'?'Can’t assess':x.r.score+' / '+q.max)}</span>${hasDifference(q,x.r)?'<span class="changed">Score differs from draft ('+esc(q.draftScore)+')</span>':''}<div class="peer-reviewer">${esc(x.name)}${x.affiliation?' · '+esc(x.affiliation):''}</div>${x.r.issues?.length?`<div class="compare-meta">Flags: ${x.r.issues.map(i=>esc(issueOptions.find(a=>a[0]===i)?.[1]||i)).join(', ')}</div>`:''}${x.r.comment?`<p class="peer-comment">${esc(x.r.comment)}</p>`:''}${x.r.suggestion?`<p class="peer-comment"><strong>Suggestion:</strong> ${esc(x.r.suggestion)}</p>`:''}${x.r.evidence?`<p class="peer-comment"><strong>Evidence:</strong> ${esc(x.r.evidence)}</p>`:''}</div>`).join('')}</div></article>`).join('')}</div>`:'<div class="compare-empty">Imported files contain no completed responses.</div>'}
+function peerSite(peer){return peer.site?.code||peer.site||'MPNR'}
+function renderReviewControls(peers){
+  const controls=$('#reviewControls');
+  controls.hidden=!peers.length;
+  controls.dataset.site=activeSite;
+  $('#clearSelected').disabled=true;
+  $('#reviewChoices').innerHTML=peers.map((peer,index)=>{
+    const date=new Date(peer.exportedAt);
+    const label=[peer.reviewer?.name||'Reviewer',peer.reviewer?.affiliation,
+      Number.isFinite(date.getTime())?date.toLocaleString():null].filter(Boolean).join(' · ');
+    return `<label class="check"><input type="checkbox" value="${index}"><span>${esc(label)}</span></label>`;
+  }).join('');
+}
+function selectedImports(){return [...document.querySelectorAll('#reviewChoices input:checked')]}
+$('#reviewChoices').addEventListener('change',()=>{$('#clearSelected').disabled=!selectedImports().length});
+$('#selectImports').addEventListener('click',()=>{
+  document.querySelectorAll('#reviewChoices input').forEach(box=>{box.checked=true});
+  $('#clearSelected').disabled=!selectedImports().length;
+});
+$('#clearSelected').addEventListener('click',()=>{
+  if($('#reviewControls').dataset.site!==activeSite)return;
+  const peers=peerReviews.filter(peer=>peerSite(peer)===activeSite);
+  const selected=new Set(selectedImports().map(box=>JSON.stringify(peers[Number(box.value)])));
+  if(!selected.size||!window.confirm(`Clear ${selected.size} imported review(s) for ${activeSite} from this browser?`))return;
+  const next=loadPeers().filter(peer=>peerSite(peer)!==activeSite||!selected.has(JSON.stringify(peer)));
+  try{localStorage.setItem(STORAGE+'-peers',JSON.stringify(next))}
+  catch{toast('Could not clear the selected reviews.');return}
+  peerReviews=next;
+  summary();
+  renderComparison();
+  toast('Selected imports cleared for '+activeSite+'.');
+});
+function renderComparison(){$('#compareSite').textContent=activeSite;const content=$('#compareContent'),sitePeers=peerReviews.filter(p=>(p.site?.code||p.site||'MPNR')===activeSite);renderReviewControls(sitePeers);if(!sitePeers.length){content.innerHTML=`<div class="compare-empty">No reviewer files for ${esc(activeSite)} have been imported yet. Download reviewer JSON files and use “Import review file” below to compare them here.</div>`;return}const rows=questions.map(q=>({q,entries:sitePeers.map(p=>({name:p.reviewer?.name||'Reviewer',affiliation:p.reviewer?.affiliation||'',r:p.responses?.[q.id]})).filter(x=>x.r&&((x.r.score!=null&&x.r.score!=='')||x.r.touched||x.r.issues?.length||x.r.comment||x.r.suggestion||x.r.evidence))})).filter(x=>x.entries.length);content.innerHTML=rows.length?`<p class="compare-meta">${sitePeers.length} ${activeSite} reviewer file${sitePeers.length===1?'':'s'} · ${rows.length} question${rows.length===1?'':'s'} with a response</p><div class="compare-grid">${rows.map(({q,entries})=>`<article class="compare-card"><h3><span class="tag ${q.group==='Core'?'core':q.group==='Additional point'?'additional':'hk'}">${esc(q.id)}</span> ${esc(q.question)}</h3><div class="compare-columns">${entries.map(x=>`<div><span class="peer-score">${esc(x.r.score==null||x.r.score===''?'—':x.r.score==='NA'?'Can’t assess':x.r.score+' / '+q.max)}</span>${hasDifference(q,x.r)?'<span class="changed">Score differs from draft ('+esc(q.draftScore)+')</span>':''}<div class="peer-reviewer">${esc(x.name)}${x.affiliation?' · '+esc(x.affiliation):''}</div>${x.r.issues?.length?`<div class="compare-meta">Flags: ${x.r.issues.map(i=>esc(issueOptions.find(a=>a[0]===i)?.[1]||i)).join(', ')}</div>`:''}${x.r.comment?`<p class="peer-comment">${esc(x.r.comment)}</p>`:''}${x.r.suggestion?`<p class="peer-comment"><strong>Suggestion:</strong> ${esc(x.r.suggestion)}</p>`:''}${x.r.evidence?`<p class="peer-comment"><strong>Evidence:</strong> ${esc(x.r.evidence)}</p>`:''}</div>`).join('')}</div></article>`).join('')}</div>`:'<div class="compare-empty">Imported files contain no completed responses.</div>'}
 let toastTimer;function toast(s){$('#toast').textContent=s;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2600)}
 $('#questionList').addEventListener('change',e=>{const t=e.target;if(t.dataset.id&&t.dataset.key)update(t.dataset.id,t.dataset.key,t.dataset.key==='issue'?{checked:t.checked,value:t.value}:t.value)});
 $('#questionList').addEventListener('input',e=>{const t=e.target;if(t.dataset.id&&['comment','suggestion','evidence'].includes(t.dataset.key)){const y=window.scrollY;const r=getReview(t.dataset.id);r[t.dataset.key]=t.value;r.touched=true;reviews[t.dataset.id]=r;localStorage.setItem(reviewStorageKey(),JSON.stringify(reviews));$('#saveState').textContent='Saved in this browser';summary();const statusline=t.closest('.inputs').querySelector('.statusline');if(statusline)statusline.textContent='Your review is saved.'}});
