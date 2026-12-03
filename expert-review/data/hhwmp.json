@@ -7,9 +7,8 @@
     "max": 3,
     "draftScore": 3,
     "confidence": "H",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The protected area has been formally gazetted."
+    "evidence": "Hoi Ha Wan Marine Park was designated in 1996 under the Marine Parks Ordinance. AFCD identifies its boundaries and maintains official designation information.",
+    "references": "1"
   },
   {
     "id": "2",
@@ -17,23 +16,22 @@
     "question": "Is management undertaken to achieve the objectives of the protected area?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 0,
+    "draftScore": 2,
     "confidence": "M",
-    "evidence": "AFCD identifies the park’s coral, mangrove and other marine values, but no firm objectives have been agreed for the protected area.",
-    "references": "1,2",
-    "draftAnswer": "The protected area has agreed objectives and is managed to achieve these objectives."
+    "evidence": "AFCD identifies coral communities and other marine life as key values. Park measures include mooring sites to avoid anchoring damage and vessel-exclusion zones to protect shallow coral areas. These measures partly support conservation, but public information does not show site-level objectives or routine assessment against them.",
+    "references": "1,2,4"
   },
   {
     "id": "HK-01",
     "group": "Hong Kong add-on",
-    "question": "Does public documentation identify at least one ecological value or conservation feature for the site?",
+    "question": "Are objectives well-defined with measurable targets?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 1,
-    "confidence": "H",
-    "evidence": "AFCD identifies rich coral communities, mangroves and other marine organisms in the park.",
-    "references": "1",
-    "draftAnswer": "Yes. At least one ecological value or conservation feature is identified."
+    "draftScore": 0,
+    "confidence": "M",
+    "evidence": "AFCD documents Hoi Ha Wan’s coral and mangrove values, zoning and measures to reduce anchoring and vessel impacts. The available site and management materials do not specify measurable conservation targets with indicators and timeframes.",
+    "references": "1,2,4",
+    "draftAnswer": "No. Ecological values and management controls are documented, but measurable site-level targets are not."
   },
   {
     "id": "3",
@@ -42,10 +40,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Regulations/controlling for managing inappropriate land/sea use and activities in the protected area exist and provide an excellent basis for management."
+    "confidence": "H",
+    "evidence": "Regulations govern fishing, collection of marine life and vessel use. Commercial fishing has been prohibited since the end of the transition period in 2022, while permitted local resident fishing remains possible.",
+    "references": "1,3"
   },
   {
     "id": "4",
@@ -54,10 +51,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Adjacent land/sea use planning has some regard to the existence of the protected area and partially supports protected area objectives."
+    "confidence": "L",
+    "evidence": "The park is within a broader coastal landscape with adjoining villages and country park land. The sources reviewed do not show how adjacent land-use plans systematically account for YCTMP management objectives.",
+    "references": "1,2"
   },
   {
     "id": "5",
@@ -66,10 +62,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Protected area design is not significantly constraining achievement of objectives, but could be improved (e.g. with respect to larger scale ecological processes)."
+    "confidence": "L",
+    "evidence": "The park includes coral, mangrove and seagrass habitats, but the reviewed sources do not provide a site-specific assessment of whether its size and configuration maintain ecological processes or connectivity.",
+    "references": "1,4"
   },
   {
     "id": "HK-02",
@@ -78,10 +73,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "The designation encompasses diverse marine habitats, including coral communities and mangrove-associated areas. The material reviewed does not establish a formal buffer-zone design assessment.",
+    "references": "1,4"
   },
   {
     "id": "6",
@@ -90,10 +84,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The boundary of the protected area is known by the management authority and local residents/neighbouring land/sea users and is appropriately demarcated"
+    "confidence": "H",
+    "evidence": "AFCD publishes the gazetted boundary map and describes boundary markers and information signs used to demarcate marine parks.",
+    "references": "1,7"
   },
   {
     "id": "7",
@@ -102,10 +95,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A management plan/equivalent exists and is being implemented"
+    "confidence": "M",
+    "evidence": "AFCD publishes a site management plan and maintains zoning and facilities. Ongoing water-quality monitoring and coral-restoration activities show implementation, while a recent review and action-by-action implementation report were not located.",
+    "references": "2,7,13,16"
   },
   {
     "id": "HK-03",
@@ -114,10 +106,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD provides a site-specific management plan, but the material reviewed does not show a current publicly stated plan with measurable targets and a review date.",
+    "references": "2"
   },
   {
     "id": "7a",
@@ -126,10 +117,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "The plan is public, but the reviewed version does not establish a documented stakeholder consultation process for setting the plan’s objectives.",
+    "references": "2"
   },
   {
     "id": "7b",
@@ -138,10 +128,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No scheduled review date or public record of periodic review of the current Hoi Ha plan was located.",
+    "references": "2"
   },
   {
     "id": "7c",
@@ -150,10 +139,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD publishes monitoring and study results, but the reviewed plan and committee material do not demonstrate a formal process for integrating results into periodic plan revisions.",
+    "references": "2,16,18"
   },
   {
     "id": "8",
@@ -161,23 +149,21 @@
     "question": "Is there a regular work plan and is it being implemented?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A regular work plan exists, and all activities are implemented"
+    "draftScore": 0,
+    "confidence": "M",
+    "evidence": "No public annual site work plan or report of completed actions was located. Publicly documented monitoring and restoration do not establish that an annual work plan exists.",
+    "references": "2,13,16"
   },
   {
     "id": "HK-04",
     "group": "Hong Kong add-on",
-    "question": "Does management report progress deliver against its work plan?",
+    "question": "Do site records show that managers carry out recurring management work?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-level annual work plan with a report against completed actions was located. AFCD's progress report gives broader authority activity data. Provisional 0. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "draftScore": 1,
+    "confidence": "M",
+    "evidence": "Quarterly water-quality sampling and recurring coral-restoration projects are documented at Hoi Ha Wan. These records show repeated management work, though no public annual site work plan was found under Q8.",
+    "references": "13,16,18,25"
   },
   {
     "id": "9",
@@ -186,10 +172,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Information on the critical habitats, species, ecological processes and cultural values of the protected area is sufficient for most key areas of planning and decision making"
+    "confidence": "M",
+    "evidence": "AFCD maintains site information, quarterly water-quality results, coral restoration studies and citizen-science survey results. The available information supports planning for several key values, but the reviewed sources do not establish a complete ecological baseline for all management decisions.",
+    "references": "4,13,17,18"
   },
   {
     "id": "HK-05",
@@ -198,10 +183,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes repeatable Chinese White Dolphin monitoring using vessel surveys and passive acoustics; marine-park water quality is sampled quarterly. Evidence supports monitoring protocols for these key values. (refs 22, 28, 29)",
-    "references": "22, 28, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "Water quality is monitored quarterly. The Hoi Ha citizen-science programme specifies the Gruff Head site, fixed coral transects and supervised fish surveys. Evidence for seasonal repetition and written protocols across all key values is incomplete.",
+    "references": "13,17"
   },
   {
     "id": "HK-06",
@@ -210,10 +194,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes marine-mammal monitoring reports and quarterly marine-park water-quality results. This item covers public reports; underlying datasets are assessed separately below. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "H",
+    "evidence": "AFCD makes Hoi Ha Wan water-quality results and site research summaries publicly available, including coral restoration and citizen-science reports.",
+    "references": "13,17,18,27"
   },
   {
     "id": "HK-07",
@@ -222,10 +205,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Public reports are available, but no public archive of underlying, site-level machine-readable monitoring datasets was located. Provisional 0 with low confidence; confirm with AFCD. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "Public reports are available, but the reviewed sources do not provide a public archive of the underlying site-level monitoring datasets in retrievable machine-readable form.",
+    "references": "13,17"
   },
   {
     "id": "10",
@@ -234,10 +216,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The number of people managing the protected area is below what is required to fully meet management needs"
+    "confidence": "L",
+    "evidence": "Public reports identify AFCD patrols, monitoring and restoration responsibilities, but do not disclose site-dedicated staffing or workload sufficient to assess whether staffing meets management needs.",
+    "references": "9,16"
   },
   {
     "id": "HK-08",
@@ -246,10 +227,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD reports the Marine Parks Ambassador Scheme and training activities, but no public evidence was located that volunteers collect site monitoring data under documented quality-control procedures. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "confidence": "H",
+    "evidence": "AFCD’s subtidal citizen-science programme involved volunteer divers working under trained team leaders, using specified coral and fish-survey methods. This supports volunteer training and supervised data collection.",
+    "references": "17"
   },
   {
     "id": "11",
@@ -258,22 +238,20 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Knowledge and skills are aligned with the management needs of the protected area"
+    "confidence": "M",
+    "evidence": "The park uses AFCD personnel and specialist academic and NGO partners for monitoring, restoration and education. Public evidence does not assess staff skills against a site-specific competency plan.",
+    "references": "16,17"
   },
   {
     "id": "HK-09",
     "group": "Hong Kong add-on",
-    "question": "Are formal scientific partnerships in place, and are findings used in management decisions?",
+    "question": "Do site managers use scientific advice from tendered studies, expert groups or research partnerships to inform management decisions?",
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD supported Archireef and CUHK coral-restoration projects and reviewed their methods through the Marine Parks Committee. These records show scientific input being considered in management-related decisions.",
+    "references": "16"
   },
   {
     "id": "HK-10",
@@ -282,10 +260,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD reports ambassador learning and training activities, but no public evidence was located of regular management-staff training tied to assessed skill needs. Provisional 0. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD provides education activities for students and public visitors at Hoi Ha, but no evidence was located of regular training for site managers tied to identified staff skill needs.",
+    "references": "24"
   },
   {
     "id": "12",
@@ -294,10 +271,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The available budget is acceptable but could be increased to fully meet management needs"
+    "confidence": "L",
+    "evidence": "The marine park is government managed, but no public site-level budget or costed work plan was located to judge whether funding meets management needs.",
+    "references": "9"
   },
   {
     "id": "13",
@@ -306,10 +282,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is a reasonably secure core budget for the management needs of the protected area, but many innovations and initiatives are reliant on outside funding"
+    "confidence": "L",
+    "evidence": "AFCD has an ongoing statutory role and recurring programmes at the site. No public site-specific budget commitment or multi-year operating allocation was found.",
+    "references": "9,13"
   },
   {
     "id": "HK-11",
@@ -318,10 +293,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-specific supplementary funding partner or mechanism for ongoing management or monitoring was located. Provisional 0 pending budget or partner evidence.",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No public site-specific mechanism securing supplementary funding for routine park management or monitoring was identified.",
+    "references": "9"
   },
   {
     "id": "HK-12",
@@ -330,10 +304,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD and its research partners carry out recurring marine-mammal monitoring, and AFCD reports quarterly marine-park water-quality monitoring. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD reports quarterly water-quality monitoring and assigned survey work for coral restoration and citizen-science monitoring. Methods and frequencies are documented for selected activities, not for all key values.",
+    "references": "13,17,18"
   },
   {
     "id": "14",
@@ -342,10 +315,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Budget management is excellent"
+    "confidence": "L",
+    "evidence": "No site-level financial statements or public reporting on how expenditure is managed for Hoi Ha Wan were located.",
+    "references": "9"
   },
   {
     "id": "15",
@@ -354,10 +326,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There are adequate equipment and facilities"
+    "confidence": "M",
+    "evidence": "AFCD provides boundary markers, information boards and mooring buoys, while the visitor centre and WWF Marine Life Centre offer education facilities. Public assessments of whether these meet operational needs are not available.",
+    "references": "7,20,22,24"
   },
   {
     "id": "16",
@@ -366,10 +337,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The staff have acceptable capacity/resources/ authority to enforce protected area legislation and regulations, but some deficiencies remain"
+    "confidence": "M",
+    "evidence": "AFCD has statutory enforcement authority and patrol responsibilities in marine parks. Site-specific staffing, equipment and enforcement outcomes for Hoi Ha Wan were not found in the sources reviewed.",
+    "references": "3,7,9"
   },
   {
     "id": "17",
@@ -378,10 +348,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Protection systems are largely or wholly effective in controlling access/resource use"
+    "confidence": "M",
+    "evidence": "Controls include permits, vessel restrictions, protected zones, signage and patrols. These measures provide a substantial access-control framework, but public site-specific compliance and violation trends are limited.",
+    "references": "3,7,9"
   },
   {
     "id": "18",
@@ -390,10 +359,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Staff safety is an important consideration for protected area managers and steps are taken to mitigate threats and provide a safe working environment, but improvements could be made"
+    "confidence": "L",
+    "evidence": "No public site-specific occupational-safety assessment or record of staff safety procedures for Hoi Ha Wan management activities was located.",
+    "references": "9"
   },
   {
     "id": "19",
@@ -402,10 +370,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is a comprehensive, integrated programme of survey and research work, which is relevant to management needs"
+    "confidence": "H",
+    "evidence": "Research includes long-running coral-restoration studies, fisheries surveys, quarterly water-quality monitoring and a supervised citizen-science survey of subtidal habitats. This is a substantial body of management-relevant work, though integration into a single programme is unclear.",
+    "references": "13,16,17,18"
   },
   {
     "id": "20",
@@ -414,10 +381,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A good monitoring and evaluation system exists of the performance of management activities, is well implemented, and results are regularly used to adapt and improve management activities"
+    "confidence": "M",
+    "evidence": "Monitoring of coral restoration includes growth and survival outcomes on reef tiles. The available material evaluates specific interventions but does not demonstrate a park-wide system regularly evaluating and adapting all management activities.",
+    "references": "16,18"
   },
   {
     "id": "21",
@@ -425,11 +391,10 @@
     "question": "Is active resource management being undertaken?",
     "element": "Process",
     "max": 3,
-    "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Requirements for active management of critical habitats, species, ecological processes and cultural values are being substantially or fully implemented"
+    "draftScore": 2,
+    "confidence": "M",
+    "evidence": "Active actions include coral-restoration projects and mooring or zoning measures to reduce anchoring impacts. These address important values, though evidence does not show substantial active management of every critical habitat and ecological process.",
+    "references": "7,16,18"
   },
   {
     "id": "22",
@@ -438,10 +403,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Limited plans have been drawn up about how to adapt management to predicted climate change, which may or may not be implemented"
+    "confidence": "M",
+    "evidence": "AFCD’s 2025 coral-bleaching response plan includes early detection, surveys, communication and post-bleaching monitoring. Reef Check 2025 recorded localised bleaching at Coral Beach in Hoi Ha Wan. Site-specific implementation of adaptation measures is not fully documented.",
+    "references": "18,25"
   },
   {
     "id": "23",
@@ -450,10 +414,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There are active measures in place to reduce carbon loss from the protected area, but no conscious measures to increase carbon dioxide capture"
+    "confidence": "L",
+    "evidence": "The sources reviewed do not identify carbon-storage or carbon-capture management measures specific to this marine park.",
+    "references": "2"
   },
   {
     "id": "24",
@@ -462,10 +425,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The ecosystem services delivered by the protected area are understood and some management actions required to ensure their continued delivery have been taken"
+    "confidence": "M",
+    "evidence": "The site’s mangroves and seagrass support nursery and shoreline functions, but the reviewed sources do not show these ecosystem services explicitly integrated into management actions.",
+    "references": "4"
   },
   {
     "id": "25",
@@ -474,10 +436,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is an appropriate and effective education and awareness programme"
+    "confidence": "M",
+    "evidence": "AFCD runs school education and public guided tours about marine park ecology and management. WWF-Hong Kong separately manages the Hoi Ha Marine Life Centre and runs school, community and corporate education, including coral observation and conservation activities. Public evaluation of learning outcomes was not located.",
+    "references": "20,21,22,24"
   },
   {
     "id": "HK-13",
@@ -485,11 +446,10 @@
     "question": "Reach: Does management track participation by activity, site and target audience?",
     "element": "Process",
     "max": 1,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "draftScore": 0,
+    "confidence": "L",
+    "evidence": "AFCD and WWF provide education activities at the site, but public material reviewed does not show AFCD tracking participation by activity and target audience across the park.",
+    "references": "20,21"
   },
   {
     "id": "26",
@@ -498,10 +458,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is regular contact between managers and neighbouring State and commercial land/sea users, and substantial co-operation on management"
+    "confidence": "L",
+    "evidence": "AFCD works with fishermen and local residents through permits and regulatory arrangements. Evidence of regular joint management with neighbouring land or sea users was not located.",
+    "references": "3,9"
   },
   {
     "id": "27",
@@ -509,11 +468,10 @@
     "question": "Do commercial tour operators contribute to protected area management?",
     "element": "Process",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is contact between managers and tourism operators, but this is largely confined to administrative or regulatory matters"
+    "draftScore": 0,
+    "confidence": "L",
+    "evidence": "WWF provides education visits through its Marine Life Centre, but the sources reviewed do not document AFCD cooperation with commercial tour operators on management or visitor services. WWF is an NGO education partner, not identified as a commercial tour operator.",
+    "references": "20,21,22"
   },
   {
     "id": "28",
@@ -522,10 +480,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Fees are collected, and make some contribution to the protected area and its environs"
+    "confidence": "M",
+    "evidence": "The park is freely accessible and no entry fee or site-specific revenue contribution to management was identified.",
+    "references": "7"
   },
   {
     "id": "29",
@@ -534,10 +491,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Visitor facilities and services are excellent for current levels of visitation"
+    "confidence": "M",
+    "evidence": "AFCD provides visitor information, guided tours and school education, with signs and moorings. WWF operates an additional education centre and glass-bottom boat visits. These services are substantial, although formal assessment against visitation demand was not found.",
+    "references": "7,20,21,22,24"
   },
   {
     "id": "HK-14",
@@ -546,10 +502,9 @@
     "element": "Outputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Visitor counts and activity regulations are reported, but no site-specific ecological carrying-capacity threshold with monitoring against that threshold was located. (refs 23, 25)",
-    "references": "23, 25",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "Visitor activities are regulated, and mooring sites are designated to reduce anchoring impacts. No site-specific visitor capacity threshold and monitoring against it were located.",
+    "references": "7"
   },
   {
     "id": "30",
@@ -558,10 +513,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Indigenous people are not involved in management decisions?"
+    "confidence": "L",
+    "evidence": "No evidence of Indigenous community participation in management decisions was identified in the reviewed site material.",
+    "references": "2,9"
   },
   {
     "id": "31",
@@ -570,10 +524,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Local communities have some input into discussions relating to management but no direct role in management"
+    "confidence": "L",
+    "evidence": "AFCD has consulted local stakeholders on fisheries measures, but the reviewed sources do not establish a continuing formal role for nearby communities in park decisions.",
+    "references": "3,9"
   },
   {
     "id": "31a",
@@ -582,10 +535,9 @@
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "No"
+    "confidence": "L",
+    "evidence": "No site-specific public evidence was located on structured communication and trust-building with local communities.",
+    "references": "9"
   },
   {
     "id": "31b",
@@ -594,10 +546,9 @@
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD offers public education and activities, but no ongoing community programme linked to co-management was identified.",
+    "references": "20,24"
   },
   {
     "id": "31c",
@@ -606,10 +557,9 @@
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No representative or systematic measure of local community support for park management was located.",
+    "references": "9"
   },
   {
     "id": "32",
@@ -618,10 +568,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Benefits to local communties/Indigenous people from the protected area exist but are not significant contributors to livelihoods"
+    "confidence": "L",
+    "evidence": "Education and tourism may provide incidental benefits to nearby communities, but no evidence of sustained livelihood income or employment attributable to park management was located.",
+    "references": "21,22"
   },
   {
     "id": "33",
@@ -630,10 +579,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Most of the significant threats to the main values are being substantially addressed by management"
+    "confidence": "M",
+    "evidence": "Fishing restrictions, patrols, mooring controls and coral restoration address fishing pressure and anchor damage. Coral bleaching was recorded at Coral Beach in 2025, and the evidence does not show a complete response to all external pressures.",
+    "references": "3,7,18,25"
   },
   {
     "id": "34",
@@ -641,11 +589,10 @@
     "question": "Have the requirements for functional connectivity have been assessed and implemented?",
     "element": "Outputs",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The requirements for functional connectivity have been assessed and some actions have been taken but not sufficient to achieve functional connectivity"
+    "draftScore": 0,
+    "confidence": "L",
+    "evidence": "The reviewed sources do not identify a site-specific assessment of functional connectivity for Hoi Ha Wan or resulting management actions.",
+    "references": "2,4"
   },
   {
     "id": "35",
@@ -654,10 +601,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Some natural values are being partially degraded, but the most important values have not been significantly impacted"
+    "confidence": "M",
+    "evidence": "AFCD reports coral recovery and survival in restoration plots, while Reef Check 2025 records minor localised bleaching at Coral Beach. These are recent indicators, but they do not provide a complete comparison of all natural values against designation baseline.",
+    "references": "18,25"
   },
   {
     "id": "35a",
@@ -666,10 +612,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD conducts coral monitoring and quarterly water-quality sampling; a comprehensive baseline and five-year trend across all key habitats were not located.",
+    "references": "13,18,25"
   },
   {
     "id": "35b",
@@ -678,10 +623,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "Coral restoration is active, but equivalent management programmes for all major natural values are not documented in the sources reviewed.",
+    "references": "16,18"
   },
   {
     "id": "35c",
@@ -690,10 +634,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "Routine monitoring and visitor controls are documented, while routine management coverage for all key habitats and threats is unclear.",
+    "references": "7,13"
   },
   {
     "id": "36",
@@ -702,10 +645,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Some cultural values are being partially degraded, but the most important values have not been significantly impacted"
+    "confidence": "L",
+    "evidence": "No site-specific assessment comparing the condition of cultural values with the time of designation was located.",
+    "references": "1,2"
   },
   {
     "id": "36a",
@@ -714,10 +656,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "The reviewed sources do not identify a monitoring programme for cultural values within the marine park.",
+    "references": "2"
   },
   {
     "id": "36b",
@@ -726,10 +667,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No site-specific cultural-value management programme was identified.",
+    "references": "2"
   },
   {
     "id": "36c",
@@ -738,10 +678,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No routine management activity targeting cultural values within the marine park was identified.",
+    "references": "2"
   },
   {
     "id": "37",
@@ -750,10 +689,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The conservation status of key indicator species is undesirable but has improved over the last five years"
+    "confidence": "M",
+    "evidence": "Reef Check reports stable coral indicator trends overall and minor localised bleaching at Coral Beach in 2025. This provides recent information for coral indicators but not for all key species in the park.",
+    "references": "18,25"
   },
   {
     "id": "38",
@@ -762,9 +700,8 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The conservation status of habitats is undesirable but has improved over the last five years"
+    "confidence": "L",
+    "evidence": "The reviewed evidence includes coral monitoring and restoration but does not establish five-year trends in the extent or condition of all major habitats.",
+    "references": "4,17,18,25"
   }
 ]

@@ -7,8 +7,8 @@
     "max": 3,
     "draftScore": 3,
     "confidence": "H",
-    "evidence": "",
-    "references": ""
+    "evidence": "AFCD lists Sha Chau and Lung Kwu Chau Marine Park as designated under the Marine Parks Ordinance in November 1996 and publishes its boundary.",
+    "references": "1"
   },
   {
     "id": "2",
@@ -16,22 +16,22 @@
     "question": "Is management undertaken to achieve the objectives of the protected area?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 0,
+    "draftScore": 2,
     "confidence": "M",
-    "evidence": "AFCD identifies Chinese white dolphin habitat and fisheries values, but no firm objectives have been agreed for the protected area.",
-    "references": "13,23"
+    "evidence": "AFCD identifies Chinese white dolphin conservation and habitat protection as the park’s purpose, and documents dolphin-focused artificial reefs and monitoring. These actions align with that purpose, but public information does not show a complete objectives-led management cycle with site-level targets and performance review.",
+    "references": "1,4,9,15"
   },
   {
     "id": "HK-01",
     "group": "Hong Kong add-on",
-    "question": "Does public documentation identify at least one ecological value or conservation feature for the site?",
+    "question": "Are objectives well-defined with measurable targets?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 1,
-    "confidence": "H",
-    "evidence": "AFCD identifies Chinese white dolphin habitat and feeding grounds, fisheries resources, and Tree Island as a wintering cormorant roost.",
-    "references": "13",
-    "draftAnswer": "Yes. At least one ecological value or conservation feature is identified."
+    "draftScore": 0,
+    "confidence": "M",
+    "evidence": "AFCD documents the park’s Chinese white dolphin conservation purpose, monitoring and management measures. The public materials do not specify measurable site-level conservation targets, such as a desired indicator level and timeframe.",
+    "references": "1,4,6,11",
+    "draftAnswer": "No. A conservation purpose and monitoring are documented, but measurable site-level targets are not."
   },
   {
     "id": "3",
@@ -40,9 +40,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "Marine-park rules regulate fishing, vessel operation and other activities. Commercial fishing has been prohibited in Sha Chau and Lung Kwu Chau Marine Park since April 2020.",
+    "references": "2,3,1"
   },
   {
     "id": "4",
@@ -51,9 +51,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "SCLKCMP lies within a wider dolphin range spanning North and West Lantau and extending to the Soko Islands and Mainland waters. WWF recommends maintaining habitat continuity between core-use areas. No published planning framework links adjacent land or sea-use decisions to the park’s conservation objectives.",
+    "references": "1,2,6,14,15"
   },
   {
     "id": "5",
@@ -62,9 +62,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "SCLKCMP protects important dolphin habitat around Lung Kwu Chau, but the wider dolphin range extends across North and West Lantau to the Soko Islands, making habitat connectivity important. Monitoring shows dolphin use in SCLKCMP has declined since 2013; this raises questions about design adequacy but does not prove park size caused the decline.",
+    "references": "1,4,6,14,15"
   },
   {
     "id": "HK-02",
@@ -74,8 +74,8 @@
     "max": 1,
     "draftScore": 0,
     "confidence": "L",
-    "evidence": "The parks are identified as important dolphin habitat and as part of a connected North Lantau marine-park matrix. No public assessment located demonstrates that each park covers the priority species' full life-cycle habitats and any necessary buffers or connections. Provisional 0; both elements must be evidenced for the point. (refs 27, 28, 30, 31)",
-    "references": "27, 28, 30, 31"
+    "evidence": "AFCD identifies dolphin habitat around Sha Chau and Lung Kwu Chau, and WWF maps a core-use area near northern Lung Kwu Chau within a broader, connected range. No formal buffer or site-specific design-adequacy assessment is published for SCLKCMP.",
+    "references": "1,4,15"
   },
   {
     "id": "6",
@@ -84,9 +84,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD publishes the SCLKCMP boundary map and describes marine-park markers, signs and facilities used to guide users.",
+    "references": "1,2"
   },
   {
     "id": "7",
@@ -94,10 +94,10 @@
     "question": "Is there a management plan or equivalent and is it being implemented?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "draftScore": 1,
+    "confidence": "M",
+    "evidence": "AFCD’s 2022–23 and 2024–25 monitoring reports document line-transect and acoustic dolphin monitoring relevant to SCLKCMP. The park plan and AFCD information also document the commercial-fishing ban and patrols. These show ongoing management activity, but no public action-by-action implementation report is provided.",
+    "references": "2,3,4,6,11,14"
   },
   {
     "id": "HK-03",
@@ -106,9 +106,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD's linked SCLKCMP and BMP downloads are zoning plans; no current public site-specific management plan with measurable targets and a review date was located. Provisional 0. (refs 23, 30, 31)",
-    "references": "23, 30, 31"
+    "confidence": "M",
+    "evidence": "AFCD publishes a 2024 zoning plan for Sha Chau and Lung Kwu Chau Marine Park. The plan does not specify measurable conservation targets or a scheduled review date.",
+    "references": "2,11"
   },
   {
     "id": "7a",
@@ -117,9 +117,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "The 2024 plan and committee records do not document a stakeholder process for agreeing SCLKCMP objectives or management roles.",
+    "references": "2,1"
   },
   {
     "id": "7b",
@@ -128,9 +128,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "The 2024 SCLKCMP plan gives no scheduled review date. A periodic review of the plan or a decision to retain or revise it is not documented.",
+    "references": "2,11"
   },
   {
     "id": "7c",
@@ -139,9 +139,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "AFCD’s monitoring reports document a long-term decline in visual dolphin density within SCLKCMP, including zero density in 2023 and rare occurrence in 2024; acoustic monitoring continued to detect dolphins. A formal process linking these results to periodic plan revisions is not documented.",
+    "references": "4,6,14"
   },
   {
     "id": "8",
@@ -150,20 +150,20 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "AFCD documents patrols, line-transect dolphin surveys, passive acoustic monitoring and water-quality sampling at SCLKCMP. A regular public work plan or report measuring delivery against one is not provided.",
+    "references": "2,4,6,14"
   },
   {
     "id": "HK-04",
     "group": "Hong Kong add-on",
-    "question": "Does management report progress deliver against its work plan?",
+    "question": "Do site records show that managers carry out recurring management work?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-level annual work plan with a report against completed actions was located. AFCD's progress report gives broader authority activity data. Provisional 0. (ref 25)",
-    "references": "25"
+    "draftScore": 1,
+    "confidence": "M",
+    "evidence": "AFCD reports recurring patrols and quarterly water-quality monitoring at SCLKCMP. Its 2024–25 mammal report also records year-round acoustic monitoring at Lung Kwu Chau North and Sha Chau Southeast, alongside vessel surveys.",
+    "references": "2,4,5,6,14"
   },
   {
     "id": "9",
@@ -172,9 +172,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD publishes long-term dolphin monitoring for SCLKCMP. Visual surveys recorded zero density in 2023 and rare occurrence in 2024, while passive acoustic monitoring continued to detect dolphins at park sites. A complete ecological baseline and decision framework covering every key value is not established.",
+    "references": "4,6,14"
   },
   {
     "id": "HK-05",
@@ -183,9 +183,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes repeatable Chinese White Dolphin monitoring using vessel surveys and passive acoustics; marine-park water quality is sampled quarterly. Evidence supports monitoring protocols for these key values. (refs 22, 28, 29)",
-    "references": "22, 28, 29"
+    "confidence": "M",
+    "evidence": "AFCD’s 2024–25 report documents year-round passive acoustic deployments at Lung Kwu Chau North and Sha Chau Southeast, together with vessel-based dolphin surveys. Public information does not provide a complete, unified site-level protocol, schedule and indicators for every key value.",
+    "references": "4,6,14"
   },
   {
     "id": "HK-06",
@@ -194,9 +194,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes marine-mammal monitoring reports and quarterly marine-park water-quality results. This item covers public reports; underlying datasets are assessed separately below. (refs 22, 29)",
-    "references": "22, 29"
+    "confidence": "M",
+    "evidence": "AFCD makes SCLKCMP monitoring reports publicly available, including the 2022–23 and 2024–25 marine-mammal reports describing dolphin distribution, habitat use and acoustic detections at park sites.",
+    "references": "4,5,6,14"
   },
   {
     "id": "HK-07",
@@ -205,9 +205,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Public reports are available, but no public archive of underlying, site-level machine-readable monitoring datasets was located. Provisional 0 with low confidence; confirm with AFCD. (refs 22, 29)",
-    "references": "22, 29"
+    "confidence": "L",
+    "evidence": "AFCD publishes SCLKCMP survey summaries and report tables, including acoustic monitoring results from Lung Kwu Chau North and Sha Chau Southeast. A public archive of the underlying site-level monitoring data in machine-readable form is not documented.",
+    "references": "4,5,6,14"
   },
   {
     "id": "10",
@@ -215,10 +215,10 @@
     "question": "Are there enough people to manage the protected area?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "SCLKCMP covers about 1,200 hectares and requires patrols and ecological monitoring. No public staffing figure or site-specific workload assessment is available, so staffing adequacy cannot be confirmed.",
+    "references": "2,1"
   },
   {
     "id": "HK-08",
@@ -226,10 +226,10 @@
     "question": "Are volunteer and citizen-science monitors trained, with documented quality checks on their data?",
     "element": "Inputs",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD reports the Marine Parks Ambassador Scheme and training activities, but no public evidence was located that volunteers collect site monitoring data under documented quality-control procedures. (ref 25)",
-    "references": "25"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "AFCD’s education programmes cover marine conservation, but volunteer-monitor qualifications and data-quality checks for surveys at SCLKCMP are not documented.",
+    "references": "10,7"
   },
   {
     "id": "11",
@@ -238,20 +238,20 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "AFCD commissions or conducts specialist dolphin, fisheries and water-quality monitoring relevant to SCLKCMP. The reports demonstrate access to survey and acoustic-monitoring expertise, but do not assess the skills or training of staff assigned specifically to manage the park.",
+    "references": "2,4,6,14"
   },
   {
     "id": "HK-09",
     "group": "Hong Kong add-on",
-    "question": "Are formal scientific partnerships in place, and are findings used in management decisions?",
+    "question": "Do site managers use scientific advice from tendered studies, expert groups or research partnerships to inform management decisions?",
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD-commissioned monitoring reports analyze SCLKCMP dolphin distribution, habitat use and acoustic detections. They provide scientific evidence relevant to management, but do not document a regular process for translating expert findings into site-management decisions.",
+    "references": "4,6,14"
   },
   {
     "id": "HK-10",
@@ -260,9 +260,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD reports ambassador learning and training activities, but no public evidence was located of regular management-staff training tied to assessed skill needs. Provisional 0. (ref 25)",
-    "references": "25"
+    "confidence": "L",
+    "evidence": "AFCD provides marine-conservation education and publicity. Recurring training or knowledge exchange for staff managing SCLKCMP is not documented.",
+    "references": "10"
   },
   {
     "id": "12",
@@ -270,10 +270,10 @@
     "question": "Is the current budget sufficient?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "No site-level budget or costed work plan for Sha Chau and Lung Kwu Chau Marine Park is publicly available, so budget sufficiency cannot be assessed.",
+    "references": "1"
   },
   {
     "id": "13",
@@ -282,9 +282,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "AFCD has an ongoing statutory management role, budget is government supported. No multi-year or site-specific budget commitment is publicly disclosed.",
+    "references": "1"
   },
   {
     "id": "HK-11",
@@ -293,9 +293,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-specific supplementary funding partner or mechanism for ongoing management or monitoring was located. Provisional 0 pending budget or partner evidence.",
-    "references": ""
+    "confidence": "L",
+    "evidence": "No public site-specific mechanism for securing supplementary long-term management or monitoring funds for SCLKCMP is documented.",
+    "references": "1"
   },
   {
     "id": "HK-12",
@@ -304,9 +304,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD and its research partners carry out recurring marine-mammal monitoring, and AFCD reports quarterly marine-park water-quality monitoring. (refs 22, 29)",
-    "references": "22, 29"
+    "confidence": "M",
+    "evidence": "AFCD reports vessel-based dolphin surveys and year-round acoustic monitoring at Lung Kwu Chau North and Sha Chau Southeast, as well as quarterly water-quality sampling. Public information does not specify staff assignments and written methods for monitoring every key value at the planned frequency.",
+    "references": "4,5,6,14"
   },
   {
     "id": "14",
@@ -315,9 +315,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "No site-specific expenditure report or public assessment of financial administration at SCLKCMP is available.",
+    "references": "1"
   },
   {
     "id": "15",
@@ -326,9 +326,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD provides boundary markers, signs, moorings and zoning facilities at SCLKCMP.",
+    "references": "2,1,4"
   },
   {
     "id": "16",
@@ -337,9 +337,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "Commercial fishing is prohibited in SCLKCMP, and marine-park vessel and access rules apply. AFCD has statutory enforcement powers and reports patrols.",
+    "references": "3,2)"
   },
   {
     "id": "17",
@@ -348,9 +348,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "The controls include the commercial-fishing ban, vessel and activity rules, permits, boundary markers and patrols. These measures regulate access and resource use at SCLKCMP.",
+    "references": "2,3,1"
   },
   {
     "id": "18",
@@ -359,9 +359,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "Government-wide occupational-safety duties and programmes apply to AFCD staff. SCLKCMP work includes offshore vessel patrols and visual and acoustic dolphin monitoring, but a site-specific staff-safety assessment is not published.",
+    "references": "12,13,1"
   },
   {
     "id": "19",
@@ -370,9 +370,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD’s 2022–23 and 2024–25 reports provide management-relevant analyses of dolphin distribution, habitat use and movement. The 2024–25 study also reports a year of acoustic monitoring at two SCLKCMP sites, complementing vessel surveys.",
+    "references": "4,6,14"
   },
   {
     "id": "20",
@@ -381,9 +381,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD monitoring identifies a long-term decline in visual dolphin density in SCLKCMP, with zero density in 2023 and rare occurrence in 2024, while acoustic detections continue. A routine cycle that evaluates management actions and adapts them in response to results is not documented.",
+    "references": "4,6,14"
   },
   {
     "id": "21",
@@ -392,9 +392,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD has deployed artificial reefs at SCLKCMP and studied fish-fry release and resource enhancement. A current, sustained restoration programme across the site is not documented.",
+    "references": "3,4,7,8,9,11"
   },
   {
     "id": "22",
@@ -403,9 +403,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "SCLKCMP protects dolphin habitat and islands used by cormorants. Site-specific climate-adaptation measures are not documented, and monitoring alone does not demonstrate climate adaptation.",
+    "references": "4"
   },
   {
     "id": "23",
@@ -414,9 +414,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "No measures specifically managing carbon storage or increasing carbon capture in SCLKCMP are documented.",
+    "references": "4"
   },
   {
     "id": "24",
@@ -425,9 +425,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "Dolphin habitat and Tree Island’s cormorant roost have ecological value. Management decisions explicitly accounting for ecosystem services are not documented.",
+    "references": "4"
   },
   {
     "id": "25",
@@ -436,20 +436,20 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD provides marine-conservation education and publicity relevant to SCLKCMP.",
+    "references": "10,1"
   },
   {
     "id": "HK-13",
     "group": "Hong Kong add-on",
-    "question": "Reach: Does management track participation by activity, site and target audience?",
+    "question": "Does management track participation by activity, site and target audience?",
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD tracks attendance and visitor figures, but its latest North Lantau visitor total combines SCLKCMP, BMP and NLMP; no site-level learning-outcome data was located. Keep 0 for these individual-site assessments until disaggregated evidence is available. (ref 25)",
-    "references": "25"
+    "confidence": "M",
+    "evidence": "AFCD reports marine-conservation education and public participation. Its reporting does not consistently identify participation by SCLKCMP site, activity and target audience.",
+    "references": "10,8,9,11"
   },
   {
     "id": "26",
@@ -458,9 +458,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "SCLKCMP monitoring and conservation work involves AFCD and research partners. A standing site-level co-management arrangement with local communities or marine users is not documented.",
+    "references": "6,9,8,11,1"
   },
   {
     "id": "27",
@@ -469,9 +469,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "SCLKCMP is an offshore dolphin and cormorant habitat. Commercial tour operators are not documented as contributing to park management or visitor services.",
+    "references": "2,1"
   },
   {
     "id": "28",
@@ -480,9 +480,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "Commercial fishing is prohibited in SCLKCMP. No site entry fee or public revenue stream for marine-park management is documented.",
+    "references": "2,3"
   },
   {
     "id": "29",
@@ -491,9 +491,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD provides park information, markers, signs and mooring facilities at SCLKCMP.",
+    "references": "2,1"
   },
   {
     "id": "HK-14",
@@ -502,9 +502,9 @@
     "element": "Outputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Visitor counts and activity regulations are reported, but no site-specific ecological carrying-capacity threshold with monitoring against that threshold was located. (refs 23, 25)",
-    "references": "23, 25"
+    "confidence": "M",
+    "evidence": "Vessel and activity rules regulate some use of SCLKCMP. A site-specific ecological carrying-capacity limit for general recreation, with monitoring against it, is not documented.",
+    "references": "2,3,1"
   },
   {
     "id": "30",
@@ -513,9 +513,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "Indigenous participation in management decisions for Sha Chau and Lung Kwu Chau Marine Park is not documented.",
+    "references": "1"
   },
   {
     "id": "31",
@@ -523,10 +523,10 @@
     "question": "Do local communities living in or near the protected area have input to management decisions?",
     "element": "Process",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "draftScore": null,
+    "confidence": "M",
+    "evidence": "Continuing community input to SCLKCMP management decisions is not documented.",
+    "references": "1,8,9,11"
   },
   {
     "id": "31a",
@@ -534,10 +534,10 @@
     "question": "Communication and trust",
     "element": "Process",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "Ongoing communication quality or trust between SCLKCMP managers and local communities has not been publicly assessed.",
+    "references": "1"
   },
   {
     "id": "31b",
@@ -545,10 +545,10 @@
     "question": "Community programmes",
     "element": "Process",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "draftScore": null,
+    "confidence": "M",
+    "evidence": "AFCD provides marine-conservation education and publicity. An ongoing community programme linked to shared management of SCLKCMP is not documented.",
+    "references": "10"
   },
   {
     "id": "31c",
@@ -556,10 +556,10 @@
     "question": "Local support",
     "element": "Process",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "A systematic measure of local support for management of SCLKCMP is not publicly reported.",
+    "references": "1"
   },
   {
     "id": "32",
@@ -567,10 +567,10 @@
     "question": "Is the protected area providing sustained livelihood benefits to local communities and/or Indigenous people, e.g. income, employment, payment for ecosystem services?",
     "element": "Outputs",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "Commercial fishing is prohibited in SCLKCMP. Sustained livelihood benefits attributable to the park are not demonstrated.",
+    "references": "3,1"
   },
   {
     "id": "33",
@@ -579,9 +579,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "The commercial-fishing ban, patrols and monitoring address some pressures at SCLKCMP. AFCD reports a long-term decline in visual dolphin density, with zero density in 2023 and rare occurrence in 2024, while acoustic detections continue. These data do not demonstrate that all major threats are effectively addressed.",
+    "references": "3,4,6,14"
   },
   {
     "id": "34",
@@ -590,9 +590,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "WWF’s spatial analysis identifies connected dolphin-use areas across North and West Lantau and the Soko Islands. AFCD’s 2024–25 report identifies core-use areas around Lung Kwu Chau, the Brothers Islands, Southwest Lantau and West Lantau, and records cross-boundary ranges. A site-specific connectivity assessment and resulting management actions are not documented.",
+    "references": "1,6,14,15"
   },
   {
     "id": "35",
@@ -601,9 +601,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD’s 2005–24 trend analysis records declining dolphin use in SCLKCMP since 2013, with zero visual-survey density in 2023 and rare occurrence in 2024; acoustic monitoring still detected dolphins. These records do not provide a comparable ecological baseline from the park’s 1996 designation.",
+    "references": "4,6,14"
   },
   {
     "id": "35a",
@@ -612,9 +612,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD publishes long-term vessel-survey results and 2024–25 acoustic monitoring from Lung Kwu Chau North and Sha Chau Southeast. A complete long-term protocol and time series for every key value is not documented.",
+    "references": "4,5,6,14"
   },
   {
     "id": "35b",
@@ -623,9 +623,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD has deployed artificial reefs at SCLKCMP and studied fish-fry release and resource enhancement. A current, sustained restoration programme across the site is not documented.",
+    "references": "4,7,8,9,11"
   },
   {
     "id": "35c",
@@ -634,9 +634,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD documents patrols, the commercial-fishing ban, vessel surveys, acoustic dolphin monitoring and water-quality sampling at SCLKCMP. Routine management actions for every key habitat or species are not documented.",
+    "references": "2,3,4,5,6,11,14"
   },
   {
     "id": "36",
@@ -644,10 +644,10 @@
     "question": "What is the condition of the important cultural values of the protected area as compared to when it was first designated?",
     "element": "Outcomes",
     "max": 3,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "Tree Island is an SSSI and a wintering cormorant roost. A cultural-values baseline and current assessment for SCLKCMP are not established for comparison with conditions at designation.",
+    "references": "1"
   },
   {
     "id": "36a",
@@ -656,9 +656,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "A monitoring programme for cultural values within SCLKCMP is not documented.",
+    "references": "1"
   },
   {
     "id": "36b",
@@ -667,9 +667,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "A site-specific management programme for cultural values within SCLKCMP is not documented.",
+    "references": "1"
   },
   {
     "id": "36c",
@@ -678,9 +678,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "Routine management actions targeting cultural values within SCLKCMP are not documented.",
+    "references": "1"
   },
   {
     "id": "37",
@@ -689,9 +689,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "M",
+    "evidence": "AFCD’s long-term records show dolphin use in SCLKCMP declined since 2013, reaching zero visual-survey density in 2023 and rare occurrence in 2024; acoustic monitoring continued to detect dolphins. This indicates a substantial change in this key indicator, while the visual and acoustic methods measure occurrence differently.",
+    "references": "6,14"
   },
   {
     "id": "38",
@@ -700,8 +700,8 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": ""
+    "confidence": "L",
+    "evidence": "AFCD’s dolphin monitoring documents changing habitat use in SCLKCMP, including near-absence in recent visual surveys and continuing acoustic detections at two park sites. These data track dolphin occurrence, but do not establish a comparable five-year trend in habitat extent or condition.",
+    "references": "4,6,14"
   }
 ]

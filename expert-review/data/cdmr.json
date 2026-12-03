@@ -16,22 +16,22 @@
     "question": "Is management undertaken to achieve the objectives of the protected area?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 0,
+    "draftScore": 2,
     "confidence": "M",
-    "evidence": "AFCD states the reserve’s general purposes and describes the site’s exposed rocky-shore habitats, but no firm objectives have been agreed for the protected area.",
+    "evidence": "AFCD states that the reserve is for conservation of marine resources, scientific studies and education. Fishing and collecting are prohibited except for permitted scientific purposes. These controls partly support the stated purpose, but public information does not show site-level objectives or a framework for assessing management against them.",
     "references": "1,2"
   },
   {
     "id": "HK-01",
     "group": "Hong Kong add-on",
-    "question": "Does public documentation identify at least one ecological value or conservation feature for the site?",
+    "question": "Are objectives well-defined with measurable targets?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 1,
-    "confidence": "H",
-    "evidence": "AFCD describes the reserve’s rocky-shore habitats and its nature-conservation and scientific value.",
-    "references": "1",
-    "draftAnswer": "Yes. At least one ecological value or conservation feature is identified."
+    "draftScore": 0,
+    "confidence": "M",
+    "evidence": "AFCD states broad purposes for the reserve—marine-resource conservation, scientific study and education—and documents its restrictions. The public site information and management-plan material do not set measurable site-level conservation targets with indicators and timeframes.",
+    "references": "1,2",
+    "draftAnswer": "No. The documented purposes and controls are not translated into measurable site-level targets."
   },
   {
     "id": "3",
@@ -63,7 +63,7 @@
     "max": 3,
     "draftScore": 1,
     "confidence": "M",
-    "evidence": "About 20 hectares, roughly 0.01% of Hong Kong’s sea area.",
+    "evidence": "About 20 hectares, roughly 0.01% of Hong Kong’s sea area. Small in comparison to the other no-take reserves.",
     "references": "8"
   },
   {
@@ -73,9 +73,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 1,
-    "confidence": "L",
-    "evidence": "No buffer zone and no public life-cycle habitat assessment found.",
-    "references": ""
+    "confidence": "M",
+    "evidence": "Morton described it as 'an area of either intertidal or subtidal terrain, together with its water and associated flora, fauna, historical and cultural features, which has been reserved by either law or other effective means to protect either part or all of the enclosed environment' and 'the remoteness, scenic beauty and vulnerability but, most imprtantly, its restricted but still possible accessibility'",
+    "references": "26"
   },
   {
     "id": "6",
@@ -84,7 +84,7 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "M",
+    "confidence": "H",
     "evidence": "Gazetted boundary with map, with notice boards and warning signs.",
     "references": "1,3,4"
   },
@@ -95,7 +95,7 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 0,
-    "confidence": "M",
+    "confidence": "L",
     "evidence": "AFCD attached PDF files as Marine Park and Marine Reserve Management Plan, which gives the impression a plan exists. It has no objectives, targets, actions, resources or review provisions.",
     "references": ""
   },
@@ -149,21 +149,23 @@
     "question": "Is there a regular work plan and is it being implemented?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 1,
+    "draftScore": 0,
     "confidence": "L",
-    "evidence": "Reported patrol numbers in annual reports, no published work plan.",
+    "evidence": "No published work plan.",
     "references": ""
   },
   {
     "id": "HK-04",
     "group": "Hong Kong add-on",
-    "question": "Does management report progress deliver against its work plan?",
+    "question": "Do site records show that managers carry out recurring management work?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "L",
-    "evidence": "",
-    "references": ""
+    "draftScore": 1,
+    "confidence": "M",
+    "evidence": "AFCD recorded 278 patrols at Cape d’Aguilar in 2014/15, 286 in 2015/16 and 343 in 2016/17. These figures document recurring enforcement work. A site work plan was not identified in the reviewed material for Q8.",
+    "references": "6",
+    "draftAnswer": "Yes",
+    "scoringGuidance": "Award 1 point when records identify a management task carried out at the site on a recurring basis. A published work plan is not required for this add-on."
   },
   {
     "id": "9",
@@ -238,19 +240,19 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "M",
-    "evidence": "Management personnel possess the necessary knowledge for standard statutory enforcement, vessel governance, and administrative oversight under the Marine Parks Ordinance. However, specialized technical skills in modern ecological monitoring, spatial data handling, and adaptive habitat management remain limited among frontline personnel.",
+    "confidence": "L",
+    "evidence": "Management personnel possess the necessary knowledge for standard statutory enforcement, vessel governance, and administrative oversight under the Marine Parks Ordinance. Specialized technical skills in modern ecological monitoring, spatial data handling, and adaptive habitat management can be supported through contracted services.",
     "references": "8"
   },
   {
     "id": "HK-09",
     "group": "Hong Kong add-on",
-    "question": "Are formal scientific partnerships in place, and are findings used in management decisions?",
+    "question": "Do site managers use scientific advice from tendered studies, expert groups or research partnerships to inform management decisions?",
     "element": "Inputs",
     "max": 1,
-    "draftScore": 0,
+    "draftScore": 1,
     "confidence": "L",
-    "evidence": "CDMR benefits from on-site scientific expertise, yet SWIMS holds no statutory management authority, and AFCD relies primarily on infrequent specialized tenders to gather data before taking management action.",
+    "evidence": "AFCD commissions studies to identify the best science (universities, NGOs, consultancies) to gather data before taking management action.",
     "references": ""
   },
   {
@@ -259,9 +261,9 @@
     "question": "Do site managers regularly take part in training or knowledge exchange tied to identified needs?",
     "element": "Inputs",
     "max": 1,
-    "draftScore": 0,
+    "draftScore": 1,
     "confidence": "L",
-    "evidence": "",
+    "evidence": "AFCD organised coral knowledge exchanges in 2024 and 2026. The 2026 symposium included a scheduled field visit to this site and addressed bleaching and restoration.",
     "references": ""
   },
   {
@@ -283,7 +285,7 @@
     "max": 3,
     "draftScore": 2,
     "confidence": "L",
-    "evidence": "Government-funded.",
+    "evidence": "AFCD has an ongoing statutory management role, budget is government supported. No multi-year or site-specific budget commitment is publicly disclosed.",
     "references": ""
   },
   {
@@ -294,8 +296,9 @@
     "max": 1,
     "draftScore": 1,
     "confidence": "L",
-    "evidence": "Found no grants for long-term monitoring; Swire funding is project-based.",
-    "references": ""
+    "evidence": "HKU’s Swire Institute of Marine Science secured Swire Trust funding for the Swire Coastal Outreach Hub at Cape d’Aguilar. The hub provides conservation education for reserve visitors, demonstrating a partner’s ability to fund a specific site activity. Funding for routine ecological monitoring remains unconfirmed.",
+    "references": "8",
+    "draftAnswer": "Yes, for conservation education."
   },
   {
     "id": "HK-12",
@@ -303,7 +306,7 @@
     "question": "Are staff or partners assigned, with written methods, to monitor at the planned frequency?",
     "element": "Inputs",
     "max": 1,
-    "draftScore": 1,
+    "draftScore": 0,
     "confidence": "M",
     "evidence": "SWIMS expanded in 2021, with enhanced lab and field capacity, but no standing monitoring programme.",
     "references": ""
@@ -326,8 +329,8 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "M",
-    "evidence": "AFCD presence at site; pilot of AI surveilliance.",
+    "confidence": "L",
+    "evidence": "AFCD presence at site, management gap during off-hours; pilot of AI surveilliance to fill gaps, not yet implemented.",
     "references": "7"
   },
   {
@@ -337,8 +340,8 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "M",
-    "evidence": "AFCD holds enforcement powers, with joint operations with HK Police. Penalty levels and a 2017 count of 26, 29 and 8 illegal fishing arrests cover all parks together.",
+    "confidence": "L",
+    "evidence": "AFCD holds enforcement powers(?), with joint operations with HK Police. Penalty levels and a 2017 count of 26, 29 and 8 illegal fishing arrests cover all parks together.",
     "references": "6,7"
   },
   {
@@ -349,8 +352,9 @@
     "max": 3,
     "draftScore": 2,
     "confidence": "M",
-    "evidence": "Regular patrols and signs; patrols stepped up after the visitor increase.",
-    "references": "3,6"
+    "evidence": "AFCD restricts fishing, collecting marine life and recreational activities in reserve waters, with exemptions for permitted scientific work. It posted warning signs and increased patrols when visitor numbers rose near the reserve. Patrol records confirm sustained enforcement effort, but the cited sources provide no reserve-specific compliance rate or trend in unauthorised activity.",
+    "references": "1,3,6",
+    "draftAnswer": "Protection systems are moderately effective in controlling access/resource use."
   },
   {
     "id": "18",
@@ -371,7 +375,7 @@
     "max": 3,
     "draftScore": 2,
     "confidence": "M",
-    "evidence": "IERAM framework applied to the reserve; eDNA study of fish diversity; AFCD surveys. Mostly academic.",
+    "evidence": "IERAM framework applied to the reserve; eDNA study of fish diversity; AFCD fisheries surveys. Mostly academic.",
     "references": "5,9,12"
   },
   {
@@ -381,8 +385,8 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "M",
-    "evidence": "No routine published evaluation.",
+    "confidence": "L",
+    "evidence": "AFCD reviewed fisheries survey results for the reserve against external control sites in 2020. This provides some evaluation of ecological outcomes under protection. A regular review of CDMR management activities and resulting changes to practice were not documented.",
     "references": "3"
   },
   {
@@ -446,10 +450,11 @@
     "question": "Reach: Does management track participation by activity, site and target audience?",
     "element": "Process",
     "max": 1,
-    "draftScore": 1,
-    "confidence": "M",
-    "evidence": "Indirect, SWIMS-led.",
-    "references": ""
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "SWIMS reports attendance at its own outreach hub. The public records reviewed do not establish whether AFCD, as reserve manager, tracks CDMR participation by activity and target audience or receives and uses those data from SWIMS.",
+    "references": "8,29",
+    "draftAnswer": "Can’t assess"
   },
   {
     "id": "26",

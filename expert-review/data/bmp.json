@@ -7,9 +7,8 @@
     "max": 3,
     "draftScore": 3,
     "confidence": "H",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The protected area has been formally gazetted."
+    "evidence": "AFCD lists The Brothers Marine Park as designated under the Marine Parks Ordinance in December 2016 and publishes its boundary.",
+    "references": "1"
   },
   {
     "id": "2",
@@ -17,23 +16,22 @@
     "question": "Is management undertaken to achieve the objectives of the protected area?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 0,
+    "draftScore": 2,
     "confidence": "M",
-    "evidence": "AFCD identifies Chinese white dolphin habitat and fisheries values, but no firm objectives have been agreed for the protected area.",
-    "references": "1,2",
-    "draftAnswer": "The protected area has agreed objectives and is managed to achieve these objectives."
+    "evidence": "AFCD states that the park aims to conserve Chinese white dolphins and their habitats and enhance marine and fisheries resources. Its core area protects dolphin prey and fisheries resources by prohibiting fishing. These measures partly support the stated aims, but public information does not show site-level targets or routine assessment against them.",
+    "references": "1,2,8"
   },
   {
     "id": "HK-01",
     "group": "Hong Kong add-on",
-    "question": "Does public documentation identify at least one ecological value or conservation feature for the site?",
+    "question": "Are objectives well-defined with measurable targets?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 1,
-    "confidence": "H",
-    "evidence": "AFCD identifies Chinese white dolphin habitat and feeding grounds, fish spawning habitat, and prey resources protected by the core area.",
-    "references": "1,27",
-    "draftAnswer": "Yes. At least one ecological value or conservation feature is identified."
+    "draftScore": 0,
+    "confidence": "M",
+    "evidence": "AFCD identifies Chinese white dolphin and habitat conservation as park aims and documents zoning and a fishing-prohibited core area. The available materials do not set measurable site-level conservation targets with indicators and timeframes.",
+    "references": "1,2,8",
+    "draftAnswer": "No. Conservation aims and controls are documented, but measurable site-level targets are not."
   },
   {
     "id": "3",
@@ -42,10 +40,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Regulations/controlling for managing inappropriate land/sea use and activities in the protected area exist and provide an excellent basis for management."
+    "confidence": "M",
+    "evidence": "Marine-park rules regulate fishing, vessel operation and other activities. Fishing is prohibited in BMP’s approximately 80-hectare core, while eligible registered local vessels may apply for permits elsewhere.",
+    "references": "2,3,1"
   },
   {
     "id": "4",
@@ -54,10 +51,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Adjacent land/sea use planning has some regard to the existence of the protected area and partially supports protected area objectives."
+    "confidence": "L",
+    "evidence": "BMP lies in northern Lantau near major boundary-crossing and port infrastructure. No published planning framework links adjacent land or sea-use decisions to the park’s conservation objectives.",
+    "references": "1,2"
   },
   {
     "id": "5",
@@ -66,10 +62,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Protected area design is not significantly constraining achievement of objectives, but could be improved (e.g. with respect to larger scale ecological processes)."
+    "confidence": "L",
+    "evidence": "The park covers about 970 hectares and includes Chinese white dolphin feeding habitat and fish spawning grounds. No site-specific assessment shows whether its size and configuration maintain ecological processes or connectivity.",
+    "references": "1,4"
   },
   {
     "id": "HK-02",
@@ -79,9 +74,8 @@
     "max": 1,
     "draftScore": 0,
     "confidence": "L",
-    "evidence": "The parks are identified as important dolphin habitat and as part of a connected North Lantau marine-park matrix. No public assessment located demonstrates that each park covers the priority species' full life-cycle habitats and any necessary buffers or connections. Provisional 0; both elements must be evidenced for the point. (refs 27, 28, 30, 31)",
-    "references": "27, 28, 30, 31",
-    "draftAnswer": "Yes"
+    "evidence": "BMP’s 80-hectare no-fishing core protects part of the park’s marine habitat, and two mooring sites overlap existing Sham Shui Kok anchorages. A formal buffer or design-adequacy assessment is not published.",
+    "references": "1,4"
   },
   {
     "id": "6",
@@ -90,10 +84,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The boundary of the protected area is known by the management authority and local residents/neighbouring land/sea users and is appropriately demarcated"
+    "confidence": "M",
+    "evidence": "AFCD publishes BMP’s boundary map and describes marine-park markers, signs, moorings and other facilities used to guide park users.",
+    "references": "1,2"
   },
   {
     "id": "7",
@@ -102,10 +95,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A management plan/equivalent exists and is being implemented"
+    "confidence": "M",
+    "evidence": "AFCD documents a no-fishing core, 10-knot vessel limit, mooring areas, patrols and dolphin monitoring at BMP. These activities show implementation, but no public action-by-action implementation report is provided.",
+    "references": "2,3,5,4,1"
   },
   {
     "id": "HK-03",
@@ -114,10 +106,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD's linked SCLKCMP and BMP downloads are zoning plans; no current public site-specific management plan with measurable targets and a review date was located. Provisional 0. (refs 23, 30, 31)",
-    "references": "23, 30, 31",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD publishes a zoning plan for The Brothers Marine Park. It does not specify measurable conservation targets or a scheduled review date.",
+    "references": "2,1"
   },
   {
     "id": "7a",
@@ -126,10 +117,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "BMP’s zoning plan and committee records do not document a stakeholder process for agreeing park objectives or management roles.",
+    "references": "2,1"
   },
   {
     "id": "7b",
@@ -138,10 +128,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "The published BMP plan gives no scheduled review date. A periodic review of the plan or a decision to retain or revise it is not documented.",
+    "references": "2,1"
   },
   {
     "id": "7c",
@@ -150,10 +139,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD publishes dolphin, water-quality and fisheries monitoring information for BMP. A formal process linking monitoring results to periodic plan revisions is not documented.",
+    "references": "4,5,7,6"
   },
   {
     "id": "8",
@@ -162,22 +150,20 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A regular work plan exists, and all activities are implemented"
+    "confidence": "L",
+    "evidence": "AFCD documents the no-fishing core, vessel-speed rule, patrols and monitoring at BMP. A regular public work plan or report measuring delivery against one is not provided.",
+    "references": "2,5,4,1"
   },
   {
     "id": "HK-04",
     "group": "Hong Kong add-on",
-    "question": "Does management report progress deliver against its work plan?",
+    "question": "Do site records show that managers carry out recurring management work?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-level annual work plan with a report against completed actions was located. AFCD's progress report gives broader authority activity data. Provisional 0. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "draftScore": 1,
+    "confidence": "M",
+    "evidence": "AFCD reports recurring patrols and quarterly water-quality monitoring at BMP. It also publishes dolphin and fisheries monitoring for the park.",
+    "references": "2,5,4,6,1"
   },
   {
     "id": "9",
@@ -186,10 +172,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Information on the critical habitats, species, ecological processes and cultural values of the protected area is sufficient for most key areas of planning and decision making"
+    "confidence": "M",
+    "evidence": "AFCD publishes dolphin, water-quality and fisheries monitoring for BMP. Visual surveys recorded zero dolphin density from 2015 to 2024, with only very low acoustic detections. A complete ecological baseline and decision framework covering every key value is not established.",
+    "references": "4,5,7,6"
   },
   {
     "id": "HK-05",
@@ -198,10 +183,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes repeatable Chinese White Dolphin monitoring using vessel surveys and passive acoustics; marine-park water quality is sampled quarterly. Evidence supports monitoring protocols for these key values. (refs 22, 28, 29)",
-    "references": "22, 28, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD’s 2024–25 report describes visual and acoustic dolphin monitoring at BMP. Quarterly water-quality and fisheries surveys are also reported. Public information does not set out a complete site-level protocol, seasonal schedule and indicators for every key value.",
+    "references": "4,7,6,5"
   },
   {
     "id": "HK-06",
@@ -210,10 +194,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes marine-mammal monitoring reports and quarterly marine-park water-quality results. This item covers public reports; underlying datasets are assessed separately below. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD makes BMP dolphin-monitoring, water-quality and fisheries-survey reports publicly available, including the 2024–25 marine-mammal report.",
+    "references": "4,5,7,6"
   },
   {
     "id": "HK-07",
@@ -222,10 +205,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Public reports are available, but no public archive of underlying, site-level machine-readable monitoring datasets was located. Provisional 0 with low confidence; confirm with AFCD. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD publishes survey summaries for BMP, but an accessible public archive of underlying site-level monitoring data in machine-readable form is not documented.",
+    "references": "4,5,7"
   },
   {
     "id": "10",
@@ -233,11 +215,10 @@
     "question": "Are there enough people to manage the protected area?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The number of people managing the protected area is below what is required to fully meet management needs"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "BMP covers about 970 hectares and includes an 80-hectare core and two mooring areas. No public staffing figure or site-specific workload assessment is available, so staffing adequacy cannot be confirmed.",
+    "references": "2,1"
   },
   {
     "id": "HK-08",
@@ -245,11 +226,10 @@
     "question": "Are volunteer and citizen-science monitors trained, with documented quality checks on their data?",
     "element": "Inputs",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD reports the Marine Parks Ambassador Scheme and training activities, but no public evidence was located that volunteers collect site monitoring data under documented quality-control procedures. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "AFCD provides marine-conservation education. Volunteer-monitor qualifications and data-quality checks for surveys at BMP are not documented.",
+    "references": "10,7"
   },
   {
     "id": "11",
@@ -258,22 +238,20 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Knowledge and skills are aligned with the management needs of the protected area"
+    "confidence": "L",
+    "evidence": "AFCD conducts or commissions dolphin, fisheries and water-quality monitoring relevant to BMP. This shows access to specialist expertise, but the skills or training of personnel assigned specifically to manage the park are not assessed publicly.",
+    "references": "2,7,6,5"
   },
   {
     "id": "HK-09",
     "group": "Hong Kong add-on",
-    "question": "Are formal scientific partnerships in place, and are findings used in management decisions?",
+    "question": "Do site managers use scientific advice from tendered studies, expert groups or research partnerships to inform management decisions?",
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD commissions dolphin and fisheries studies relevant to BMP and presents monitoring information through its reports and committees. The material shows scientific evidence available for management, but does not document a regular process for applying expert advice to site decisions.",
+    "references": "7,6,4,5"
   },
   {
     "id": "HK-10",
@@ -282,10 +260,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD reports ambassador learning and training activities, but no public evidence was located of regular management-staff training tied to assessed skill needs. Provisional 0. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD provides marine-conservation education and publicity. Recurring training or knowledge exchange for staff managing BMP is not documented.",
+    "references": "10"
   },
   {
     "id": "12",
@@ -293,11 +270,10 @@
     "question": "Is the current budget sufficient?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The available budget is acceptable but could be increased to fully meet management needs"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "No site-level budget or costed work plan for The Brothers Marine Park is publicly available, so budget sufficiency cannot be assessed.",
+    "references": "1"
   },
   {
     "id": "13",
@@ -305,11 +281,10 @@
     "question": "Is the budget secure?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is a reasonably secure core budget for the management needs of the protected area, but many innovations and initiatives are reliant on outside funding"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "No multi-year or site-specific budget commitment for BMP is publicly disclosed. Budget security cannot be assessed.",
+    "references": "1"
   },
   {
     "id": "HK-11",
@@ -317,11 +292,10 @@
     "question": "Is there a partner or mechanism to secure additional funding for site management or monitoring?",
     "element": "Inputs",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-specific supplementary funding partner or mechanism for ongoing management or monitoring was located. Provisional 0 pending budget or partner evidence.",
-    "references": "",
-    "draftAnswer": "Yes"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "No public site-specific mechanism for securing supplementary long-term management or monitoring funds for BMP is documented.",
+    "references": "1"
   },
   {
     "id": "HK-12",
@@ -330,10 +304,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD and its research partners carry out recurring marine-mammal monitoring, and AFCD reports quarterly marine-park water-quality monitoring. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD publishes quarterly water-quality results and dolphin and fisheries surveys for BMP. Site-level staffing assignments and written methods are not specified for every key value.",
+    "references": "5,4,7,6"
   },
   {
     "id": "14",
@@ -341,11 +314,10 @@
     "question": "Is the budget managed to ensure effective administration of the protected area?",
     "element": "Process",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Budget management is excellent"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "No site-specific expenditure report or public assessment of financial administration at BMP is available. Financial management cannot be assessed.",
+    "references": "1"
   },
   {
     "id": "15",
@@ -354,10 +326,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There are adequate equipment and facilities"
+    "confidence": "M",
+    "evidence": "BMP has an 80-hectare no-fishing core and mooring sites at Sham Shui Kok. AFCD provides boundary markers, signs, moorings and zoning facilities, but their adequacy for the park’s management needs has not been assessed publicly.",
+    "references": "2,1"
   },
   {
     "id": "16",
@@ -366,10 +337,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The staff have acceptable capacity/resources/ authority to enforce protected area legislation and regulations, but some deficiencies remain"
+    "confidence": "M",
+    "evidence": "Fishing is prohibited in BMP’s 80-hectare core, eligible registered local vessels may apply for permits elsewhere and vessel speed is limited to 10 knots. AFCD has statutory enforcement powers and reports patrols, but site-specific staffing, equipment and enforcement outcomes are not published.",
+    "references": "3,2"
   },
   {
     "id": "17",
@@ -378,10 +348,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Protection systems are largely or wholly effective in controlling access/resource use"
+    "confidence": "M",
+    "evidence": "BMP controls include the no-fishing core, local fishing permits, 10-knot speed limit, mooring areas, markers and patrols. These measures regulate access and resource use across the park.",
+    "references": "2,3,1"
   },
   {
     "id": "18",
@@ -390,10 +359,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Staff safety is an important consideration for protected area managers and steps are taken to mitigate threats and provide a safe working environment, but improvements could be made"
+    "confidence": "L",
+    "evidence": "Government-wide occupational-safety duties and programmes apply to AFCD staff. BMP work includes patrols around moorings and anchorages in high-vessel-traffic waters and dolphin monitoring, but a site-specific staff-safety assessment is not published.",
+    "references": "11,12,1"
   },
   {
     "id": "19",
@@ -402,10 +370,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is a comprehensive, integrated programme of survey and research work, which is relevant to management needs"
+    "confidence": "M",
+    "evidence": "AFCD publishes management-oriented dolphin, fisheries and water-quality studies for BMP. The 2024–25 report records zero visual-survey dolphin density from 2015 to 2024 and only very low acoustic detections.",
+    "references": "4,7,6,8,9"
   },
   {
     "id": "20",
@@ -414,10 +381,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A good monitoring and evaluation system exists of the performance of management activities, is well implemented, and results are regularly used to adapt and improve management activities"
+    "confidence": "M",
+    "evidence": "AFCD monitors dolphins, water quality and fisheries at BMP. A routine cycle that evaluates management actions and adapts them based on results is not documented.",
+    "references": "4,6,7,8,9"
   },
   {
     "id": "21",
@@ -426,10 +392,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Requirements for active management of critical habitats, species, ecological processes and cultural values are being substantially or fully implemented"
+    "confidence": "M",
+    "evidence": "A 2023 committee paper considered fish-fry release and artificial reefs for BMP. This documents proposed resource enhancement, but does not establish that a sustained site-specific programme was implemented.",
+    "references": "3,4,7,8,9"
   },
   {
     "id": "22",
@@ -438,10 +403,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Limited plans have been drawn up about how to adapt management to predicted climate change, which may or may not be implemented"
+    "confidence": "L",
+    "evidence": "BMP protects Chinese white dolphin habitat and fish spawning grounds. Site-specific climate-adaptation measures are not documented, and monitoring alone does not demonstrate climate adaptation.",
+    "references": "4,1"
   },
   {
     "id": "23",
@@ -450,10 +414,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There are active measures in place to reduce carbon loss from the protected area, but no conscious measures to increase carbon dioxide capture"
+    "confidence": "L",
+    "evidence": "No measures specifically managing carbon storage or increasing carbon capture in BMP are documented.",
+    "references": "4,1"
   },
   {
     "id": "24",
@@ -462,10 +425,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The ecosystem services delivered by the protected area are understood and some management actions required to ensure their continued delivery have been taken"
+    "confidence": "M",
+    "evidence": "Chinese white dolphin habitat and fish spawning grounds have ecological value. Management decisions explicitly accounting for ecosystem services are not documented.",
+    "references": "4,1"
   },
   {
     "id": "25",
@@ -474,22 +436,20 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is an appropriate and effective education and awareness programme"
+    "confidence": "M",
+    "evidence": "AFCD provides marine-conservation education and publicity relevant to BMP. Measured learning outcomes or links between education and the park’s management priorities are not documented.",
+    "references": "10,1"
   },
   {
     "id": "HK-13",
     "group": "Hong Kong add-on",
-    "question": "Reach: Does management track participation by activity, site and target audience?",
+    "question": "Does management track participation by activity, site and target audience?",
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD tracks attendance and visitor figures, but its latest North Lantau visitor total combines SCLKCMP, BMP and NLMP; no site-level learning-outcome data was located. Keep 0 for these individual-site assessments until disaggregated evidence is available. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD reports marine-conservation education and public participation. Its reporting does not consistently identify participation by BMP site, activity and target audience.",
+    "references": "10,8,9"
   },
   {
     "id": "26",
@@ -498,10 +458,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is regular contact between managers and neighbouring State and commercial land/sea users, and substantial co-operation on management"
+    "confidence": "M",
+    "evidence": "BMP monitoring and conservation work involves AFCD and research partners. A standing site-level co-management arrangement with local communities or marine users is not documented.",
+    "references": "6,8,9,1"
   },
   {
     "id": "27",
@@ -510,10 +469,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is contact between managers and tourism operators, but this is largely confined to administrative or regulatory matters"
+    "confidence": "M",
+    "evidence": "Commercial tour operators are not documented as contributing to BMP management or visitor services.",
+    "references": "2,1"
   },
   {
     "id": "28",
@@ -522,10 +480,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Fees are collected, and make some contribution to the protected area and its environs"
+    "confidence": "M",
+    "evidence": "Fishing is prohibited in BMP’s core, while eligible registered local vessels may apply for permits elsewhere. No site entry fee or public revenue stream for marine-park management is documented.",
+    "references": "2,3"
   },
   {
     "id": "29",
@@ -534,10 +491,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Visitor facilities and services are excellent for current levels of visitation"
+    "confidence": "M",
+    "evidence": "AFCD provides park information, boundary markers, signs and mooring facilities at BMP. A visitor-service assessment showing whether these meet demand is not published.",
+    "references": "2,1"
   },
   {
     "id": "HK-14",
@@ -546,10 +502,9 @@
     "element": "Outputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Visitor counts and activity regulations are reported, but no site-specific ecological carrying-capacity threshold with monitoring against that threshold was located. (refs 23, 25)",
-    "references": "23, 25",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "Vessel and activity rules regulate some use of BMP. A site-specific ecological carrying-capacity limit for general recreation, with monitoring against it, is not documented.",
+    "references": "2,3,1"
   },
   {
     "id": "30",
@@ -558,10 +513,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Indigenous people are not involved in management decisions?"
+    "confidence": "L",
+    "evidence": "Indigenous participation in management decisions for The Brothers Marine Park is not documented.",
+    "references": "1"
   },
   {
     "id": "31",
@@ -569,11 +523,10 @@
     "question": "Do local communities living in or near the protected area have input to management decisions?",
     "element": "Process",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Local communities have some input into discussions relating to management but no direct role in management"
+    "draftScore": null,
+    "confidence": "M",
+    "evidence": "Continuing community input to BMP management decisions is not documented.",
+    "references": "1,8,9"
   },
   {
     "id": "31a",
@@ -581,11 +534,10 @@
     "question": "Communication and trust",
     "element": "Process",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "No"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "Ongoing communication quality or trust between BMP managers and local communities has not been publicly assessed.",
+    "references": "1"
   },
   {
     "id": "31b",
@@ -593,11 +545,10 @@
     "question": "Community programmes",
     "element": "Process",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "draftScore": null,
+    "confidence": "M",
+    "evidence": "AFCD provides marine-conservation education and publicity. An ongoing community programme linked to shared management of BMP is not documented.",
+    "references": "10"
   },
   {
     "id": "31c",
@@ -605,11 +556,10 @@
     "question": "Local support",
     "element": "Process",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "A systematic measure of local support for management of The Brothers Marine Park is not publicly reported.",
+    "references": "1"
   },
   {
     "id": "32",
@@ -617,11 +567,10 @@
     "question": "Is the protected area providing sustained livelihood benefits to local communities and/or Indigenous people, e.g. income, employment, payment for ecosystem services?",
     "element": "Outputs",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Benefits to local communties/Indigenous people from the protected area exist but are not significant contributors to livelihoods"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "Fishing is prohibited in BMP’s 80-hectare core, while local fishing permits apply elsewhere. Sustained livelihood benefits attributable to the park are not demonstrated.",
+    "references": "3,1"
   },
   {
     "id": "33",
@@ -630,10 +579,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Most of the significant threats to the main values are being substantially addressed by management"
+    "confidence": "M",
+    "evidence": "The no-fishing core, vessel-speed rule, patrols and dolphin monitoring address some pressures at BMP. The 2024–25 report records zero visual dolphin density from 2015 to 2024 and only very low acoustic detections, so effectiveness against all major threats has not been demonstrated.",
+    "references": "3,2,4,6,7"
   },
   {
     "id": "34",
@@ -642,10 +590,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The requirements for functional connectivity have been assessed and some actions have been taken but not sufficient to achieve functional connectivity"
+    "confidence": "L",
+    "evidence": "BMP is linked with SCLKCMP and NLMP in the North Lantau marine-park matrix. Site-specific movement outcomes and a connectivity-monitoring programme are not documented.",
+    "references": "1,6"
   },
   {
     "id": "35",
@@ -653,11 +600,10 @@
     "question": "What is the condition of the important natural values of the protected area as compared to when it was first designated?",
     "element": "Outcomes",
     "max": 3,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Some natural values are being partially degraded, but the most important values have not been significantly impacted"
+    "draftScore": null,
+    "confidence": "M",
+    "evidence": "AFCD’s 2024–25 report records zero visual dolphin density at BMP from 2015 to 2024 and only very low acoustic detections. A comparable baseline from designation is unavailable, so overall change since designation cannot be assessed.",
+    "references": "4,6,7"
   },
   {
     "id": "35a",
@@ -666,10 +612,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD publishes dolphin, fisheries and water-quality monitoring for BMP. A complete long-term protocol and time series for every key value is not documented.",
+    "references": "4,6,7,5"
   },
   {
     "id": "35b",
@@ -678,10 +623,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "A 2023 committee paper considered fish-fry release and artificial reefs for BMP. A current, sustained restoration programme across the site is not documented.",
+    "references": "4,7,8,9"
   },
   {
     "id": "35c",
@@ -690,10 +634,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD documents patrols, the no-fishing core, the 10-knot speed limit, mooring areas, dolphin surveys and water-quality monitoring at BMP. Routine management actions for every key habitat or species are not documented.",
+    "references": "2,3,5,1"
   },
   {
     "id": "36",
@@ -701,11 +644,10 @@
     "question": "What is the condition of the important cultural values of the protected area as compared to when it was first designated?",
     "element": "Outcomes",
     "max": 3,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Some cultural values are being partially degraded, but the most important values have not been significantly impacted"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "The Brothers have geological significance, and historical graphite mining is recorded on West Brother. A cultural-values baseline and current assessment for BMP are not established for comparison with conditions at designation.",
+    "references": "1"
   },
   {
     "id": "36a",
@@ -714,10 +656,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "A monitoring programme for cultural values within BMP is not documented.",
+    "references": "1"
   },
   {
     "id": "36b",
@@ -726,10 +667,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "A site-specific management programme for cultural values within BMP is not documented.",
+    "references": "1"
   },
   {
     "id": "36c",
@@ -738,10 +678,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "Routine management actions targeting cultural values within BMP are not documented.",
+    "references": "1"
   },
   {
     "id": "37",
@@ -750,10 +689,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The conservation status of key indicator species is undesirable but has improved over the last five years"
+    "confidence": "M",
+    "evidence": "AFCD reports zero visual dolphin density at BMP from 2015 to 2024 and only very low acoustic detections. The reported series indicates continued near-absence rather than recovery.",
+    "references": "6,7"
   },
   {
     "id": "38",
@@ -761,10 +699,9 @@
     "question": "Has the status of habitats changed over the last 5 years?",
     "element": "Outcomes",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The conservation status of habitats is undesirable but has improved over the last five years"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "AFCD publishes dolphin, fisheries and water-quality monitoring for BMP. A comparable five-year site-level trend in habitat extent or condition is not established.",
+    "references": "4,5"
   }
 ]

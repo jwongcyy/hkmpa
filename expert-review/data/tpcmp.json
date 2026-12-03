@@ -7,9 +7,8 @@
     "max": 3,
     "draftScore": 3,
     "confidence": "H",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The protected area has been formally gazetted."
+    "evidence": "Tung Ping Chau Marine Park was formally designated in November 2001 under the Marine Parks Ordinance. AFCD publishes the boundary and designation information.",
+    "references": "1"
   },
   {
     "id": "2",
@@ -17,23 +16,22 @@
     "question": "Is management undertaken to achieve the objectives of the protected area?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 0,
+    "draftScore": 2,
     "confidence": "M",
-    "evidence": "AFCD identifies the park’s coral and other marine values, but no firm objectives have been agreed for the protected area.",
-    "references": "1,2",
-    "draftAnswer": "The protected area has agreed objectives and is managed to achieve these objectives."
+    "evidence": "AFCD identifies the park’s coral communities and other marine resources. Management uses a no-fishing core area, mooring controls and fisheries controls to protect these values. These measures partly support conservation, but public information does not show measurable site-level objectives or routine assessment against them.",
+    "references": "1,2,3,4,11"
   },
   {
     "id": "HK-01",
     "group": "Hong Kong add-on",
-    "question": "Does public documentation identify at least one ecological value or conservation feature for the site?",
+    "question": "Are objectives well-defined with measurable targets?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 1,
-    "confidence": "H",
-    "evidence": "AFCD documents diverse coral communities, reef fishes, marine invertebrates and algae, including high hard-coral diversity in the core areas.",
-    "references": "1,4",
-    "draftAnswer": "Yes. At least one ecological value or conservation feature is identified."
+    "draftScore": 0,
+    "confidence": "M",
+    "evidence": "AFCD documents Tung Ping Chau’s coral and marine resources, core-area and fisheries controls, and monitoring. The available site and management materials do not specify measurable conservation targets with indicators and timeframes.",
+    "references": "1,2,4,5",
+    "draftAnswer": "No. Ecological values, controls and monitoring are documented, but measurable site-level targets are not."
   },
   {
     "id": "3",
@@ -42,10 +40,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Regulations/controlling for managing inappropriate land/sea use and activities in the protected area exist and provide an excellent basis for management."
+    "confidence": "M",
+    "evidence": "Marine-park rules regulate fishing, vessel operation and other activities. At this site, commercial fishing is banned and all fishing is prohibited in its designated coral core areas.",
+    "references": "2,3,1"
   },
   {
     "id": "4",
@@ -54,10 +51,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Adjacent land/sea use planning has some regard to the existence of the protected area and partially supports protected area objectives."
+    "confidence": "L",
+    "evidence": "TPCMP surrounds Ping Chau in Mirs Bay. No published planning framework shows how adjacent land or sea uses account for Tung Ping Chau Marine Park’s conservation objectives.",
+    "references": "1,2"
   },
   {
     "id": "5",
@@ -66,10 +62,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Protected area design is not significantly constraining achievement of objectives, but could be improved (e.g. with respect to larger scale ecological processes)."
+    "confidence": "L",
+    "evidence": "The park covers about 270 hectares and contains coral communities, algae, marine invertebrates and fishes; over 40 hard-coral species are reported in each of the Tai Tong Wan and A Ma Wan core areas. A site-specific assessment of whether its size and configuration maintain ecological processes was not located.",
+    "references": "1,4"
   },
   {
     "id": "HK-02",
@@ -78,10 +73,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": null,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD identifies the Tai Tong Wan and A Ma Wan coral core areas, each with more than 40 hard-coral species. No formal buffer or site-design adequacy assessment is published for Tung Ping Chau Marine Park.",
+    "references": "1,4"
   },
   {
     "id": "6",
@@ -90,10 +84,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The boundary of the protected area is known by the management authority and local residents/neighbouring land/sea users and is appropriately demarcated"
+    "confidence": "M",
+    "evidence": "TPCMP surrounds Ping Chau in Mirs Bay. AFCD publishes a boundary map and describes marine-park markers, signs and other facilities used to guide users.",
+    "references": "1,2"
   },
   {
     "id": "7",
@@ -102,10 +95,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A management plan/equivalent exists and is being implemented"
+    "confidence": "M",
+    "evidence": "AFCD publishes a zoning map for Tung Ping Chau showing two no-fishing core areas at Tai Tong Wan and A Ma Wan and two mooring sites. The map sets out where these controls apply. It does not establish whether a wider site management plan is being implemented.",
+    "references": "2,3,5,4,7"
   },
   {
     "id": "HK-03",
@@ -114,10 +106,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD’s 2022 zoning map identifies the coral core areas at Tai Tong Wan and A Ma Wan. It specifies neither a measurable conservation target nor a date for reviewing the plan.",
+    "references": "2,7"
   },
   {
     "id": "7a",
@@ -126,10 +117,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No documented stakeholder process shows agreement on Tung Ping Chau Marine Park’s objectives or management roles.",
+    "references": "2,1"
   },
   {
     "id": "7b",
@@ -138,10 +128,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD’s March 2026 Mirs Bay report describes a year of monitoring planned for the Tung Ping Chau coral nursery. It records no periodic review of the park management plan or decision to retain or revise it.",
+    "references": "2,7"
   },
   {
     "id": "7c",
@@ -150,10 +139,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "TPCMP records include coral ecology, quarterly water-quality results, 2021–23 fisheries surveys and one-year coral-nursery monitoring.",
+    "references": "4,5,6,7"
   },
   {
     "id": "8",
@@ -162,22 +150,20 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A regular work plan exists, and all activities are implemented"
+    "confidence": "L",
+    "evidence": "No regular public work plan or report measuring delivery against one was located for TPCMP. AFCD separately publishes quarterly water-quality monitoring and fisheries-resource survey information (2021-2023).",
+    "references": "2,5,6,7"
   },
   {
     "id": "HK-04",
     "group": "Hong Kong add-on",
-    "question": "Does management report progress deliver against its work plan?",
+    "question": "Do site records show that managers carry out recurring management work?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-level annual work plan with a report against completed actions was located. AFCD's progress report gives broader authority activity data. Provisional 0. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "draftScore": 1,
+    "confidence": "M",
+    "evidence": "AFCD reports routine marine-park patrols and quarterly water-quality monitoring, as well as Mirs Bay fisheries surveys and a one-year coral-nursery monitoring effort at Tung Ping Chau.",
+    "references": "2,5,6,7"
   },
   {
     "id": "9",
@@ -186,10 +172,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Information on the critical habitats, species, ecological processes and cultural values of the protected area is sufficient for most key areas of planning and decision making"
+    "confidence": "M",
+    "evidence": "TPCMP records include coral ecology, quarterly water-quality results, 2021–23 fisheries surveys and one-year coral-nursery monitoring; A complete site-level baseline and decision framework covering all key values was not located.",
+    "references": "4,5,6,7"
   },
   {
     "id": "HK-05",
@@ -198,10 +183,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes repeatable Chinese White Dolphin monitoring using vessel surveys and passive acoustics; marine-park water quality is sampled quarterly. Evidence supports monitoring protocols for these key values. (refs 22, 28, 29)",
-    "references": "22, 28, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD identifies hard coral communities at Tai Tong Wan and A Ma Wan and algal beds at Lung Lok Shui as key Tung Ping Chau habitats.",
+    "references": "4,6,7"
   },
   {
     "id": "HK-06",
@@ -210,10 +194,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes marine-mammal monitoring reports and quarterly marine-park water-quality results. This item covers public reports; underlying datasets are assessed separately below. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD publishes site ecology and monitoring information, and relevant survey reports are publicly accessible.",
+    "references": "4,5,6,7"
   },
   {
     "id": "HK-07",
@@ -222,10 +205,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Public reports are available, but no public archive of underlying, site-level machine-readable monitoring datasets was located. Provisional 0 with low confidence; confirm with AFCD. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "A digital archive of underlying site-level monitoring data was not identified.",
+    "references": "4,5,6,7"
   },
   {
     "id": "10",
@@ -234,10 +216,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The number of people managing the protected area is below what is required to fully meet management needs"
+    "confidence": "L",
+    "evidence": "Public reports identify AFCD patrols, monitoring and restoration responsibilities, but do not disclose site-dedicated staffing or workload sufficient to assess whether staffing meets management needs.",
+    "references": "2,1"
   },
   {
     "id": "HK-08",
@@ -246,10 +227,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD reports the Marine Parks Ambassador Scheme and training activities, but no public evidence was located that volunteers collect site monitoring data under documented quality-control procedures. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD public education materials introduce Tung Ping Chau’s marine ecology and coral values; AFCD’s 2025 Reef Check included sites around Tung Ping Chau and held a pre-survey seminar on standard methods, data collection, diving safety and species identification. The report says this training is intended to improve field-data accuracy. It does not document individual volunteer qualifications or site-specific data validation.",
+    "references": "8,6"
   },
   {
     "id": "11",
@@ -258,22 +238,20 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Knowledge and skills are aligned with the management needs of the protected area"
+    "confidence": "L",
+    "evidence": "AFCD coordinates coral monitoring at Tung Ping Chau and commissions fisheries surveys there. It also worked with research institutions on the park’s 2025 coral nursery trial. These activities show access to relevant coral and fisheries expertise. Public information does not assess the skills or training of personnel assigned specifically to manage TPCMP.",
+    "references": "2,6,7"
   },
   {
     "id": "HK-09",
     "group": "Hong Kong add-on",
-    "question": "Are formal scientific partnerships in place, and are findings used in management decisions?",
+    "question": "Do site managers use scientific advice from tendered studies, expert groups or research partnerships to inform management decisions?",
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "TPCMP records include coral ecology, quarterly water-quality results, 2021–23 fisheries surveys and one-year coral-nursery monitoring; I found no marine-mammal survey information for this park. AFCD commissions ecological and fisheries studies and publishes monitoring reports relevant to the site, but a regular process for applying expert advice to site-management decisions is not documented.",
+    "references": "6,4,7"
   },
   {
     "id": "HK-10",
@@ -282,10 +260,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD reports ambassador learning and training activities, but no public evidence was located of regular management-staff training tied to assessed skill needs. Provisional 0. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD public education materials introduce Tung Ping Chau’s marine ecology and coral values. Recurring training or knowledge exchange for managers responsible for Tung Ping Chau Marine Park is not documented.",
+    "references": "8"
   },
   {
     "id": "12",
@@ -293,11 +270,10 @@
     "question": "Is the current budget sufficient?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The available budget is acceptable but could be increased to fully meet management needs"
+    "draftScore": 1,
+    "confidence": "L",
+    "evidence": "No site-level budget or costed work plan was found.",
+    "references": "1"
   },
   {
     "id": "13",
@@ -305,11 +281,10 @@
     "question": "Is the budget secure?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is a reasonably secure core budget for the management needs of the protected area, but many innovations and initiatives are reliant on outside funding"
+    "draftScore": 2,
+    "confidence": "L",
+    "evidence": "AFCD has an ongoing statutory management role, budget is government supported. No multi-year or site-specific budget commitment is publicly disclosed.",
+    "references": "1"
   },
   {
     "id": "HK-11",
@@ -318,10 +293,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-specific supplementary funding partner or mechanism for ongoing management or monitoring was located. Provisional 0 pending budget or partner evidence.",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No public site-specific mechanism for securing supplementary long-term management or monitoring funds at Tung Ping Chau is documented.",
+    "references": "1"
   },
   {
     "id": "HK-12",
@@ -330,10 +304,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD and its research partners carry out recurring marine-mammal monitoring, and AFCD reports quarterly marine-park water-quality monitoring. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD publishes quarterly water-quality results, fisheries surveys and coral monitoring for Tung Ping Chau. Site-level staffing assignments and written methods are not specified for all key values.",
+    "references": "5,4,6,7"
   },
   {
     "id": "14",
@@ -342,10 +315,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Budget management is excellent"
+    "confidence": "L",
+    "evidence": "No site-specific expenditure report or public assessment of financial administration was identified.",
+    "references": "1"
   },
   {
     "id": "15",
@@ -354,10 +326,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There are adequate equipment and facilities"
+    "confidence": "M",
+    "evidence": "AFCD identifies the Tai Tong Wan and A Ma Wan coral core areas, each with more than 40 hard-coral species.",
+    "references": "2,1,4"
   },
   {
     "id": "16",
@@ -366,10 +337,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The staff have acceptable capacity/resources/ authority to enforce protected area legislation and regulations, but some deficiencies remain"
+    "confidence": "M",
+    "evidence": "AFCD has statutory authority to enforce marine-park rules and reports patrol work. Site-specific staffing, equipment and enforcement outcomes for Tung Ping Chau Marine Park are not publicly reported.",
+    "references": "3,2"
   },
   {
     "id": "17",
@@ -378,10 +348,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Protection systems are largely or wholly effective in controlling access/resource use"
+    "confidence": "M",
+    "evidence": "Commercial fishing is banned at TPCMP, and all fishing is prohibited in its coral core zones. The system includes permits, activity restrictions, vessel-speed limits, markers and patrols. Site fisheries rules state that commercial fishing is banned and all fishing is prohibited in its designated coral core areas.",
+    "references": "2,3,1"
   },
   {
     "id": "18",
@@ -390,10 +359,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Staff safety is an important consideration for protected area managers and steps are taken to mitigate threats and provide a safe working environment, but improvements could be made"
+    "confidence": "L",
+    "evidence": "AFCD is a Government department. The Occupational Safety and Health Ordinance (Cap. 509) binds the Government and requires employers, so far as reasonably practicable, to ensure employees’ safety and health; the Civil Service Bureau also describes Government OSH inspections, training and promotion.",
+    "references": "9,10,1"
   },
   {
     "id": "19",
@@ -402,10 +370,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is a comprehensive, integrated programme of survey and research work, which is relevant to management needs"
+    "confidence": "M",
+    "evidence": "AFCD publishes ecological and fisheries research relevant to Tung Ping Chau, including a 2021–2023 fisheries survey and a coral-nursery trial. The Mirs Bay report also records coral monitoring and fish-restocking activities.",
+    "references": "4,6,7"
   },
   {
     "id": "20",
@@ -414,10 +381,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A good monitoring and evaluation system exists of the performance of management activities, is well implemented, and results are regularly used to adapt and improve management activities"
+    "confidence": "M",
+    "evidence": "AFCD monitors water quality, fisheries resources and coral condition at Tung Ping Chau. A routine cycle that evaluates management actions and adapts them based on results is not documented.",
+    "references": "4,6,7"
   },
   {
     "id": "21",
@@ -426,10 +392,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Requirements for active management of critical habitats, species, ecological processes and cultural values are being substantially or fully implemented"
+    "confidence": "M",
+    "evidence": "AFCD’s active work at Tung Ping Chau includes a coral-nursery trial, fisheries surveys and fisheries enhancement in Mirs Bay. These are targeted projects rather than a comprehensive programme across all key habitats.",
+    "references": "3,4,6,7"
   },
   {
     "id": "22",
@@ -438,10 +403,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Limited plans have been drawn up about how to adapt management to predicted climate change, which may or may not be implemented"
+    "confidence": "L",
+    "evidence": "Tung Ping Chau contains coral communities vulnerable to warming and bleaching. Site-specific climate-adaptation measures are not documented, and monitoring alone does not demonstrate climate adaptation.",
+    "references": "4"
   },
   {
     "id": "23",
@@ -450,10 +414,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There are active measures in place to reduce carbon loss from the protected area, but no conscious measures to increase carbon dioxide capture"
+    "confidence": "L",
+    "evidence": "AFCD identifies coral and algal habitats at Tung Ping Chau. No measures specifically managing carbon storage or increasing carbon capture in the marine park are documented.",
+    "references": "4"
   },
   {
     "id": "24",
@@ -462,10 +425,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The ecosystem services delivered by the protected area are understood and some management actions required to ensure their continued delivery have been taken"
+    "confidence": "M",
+    "evidence": "Coral and algal habitats at Tung Ping Chau support ecological functions. Management decisions explicitly accounting for ecosystem services are not documented.",
+    "references": "4"
   },
   {
     "id": "25",
@@ -474,22 +436,20 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is an appropriate and effective education and awareness programme"
+    "confidence": "M",
+    "evidence": "AFCD provides public education on Tung Ping Chau’s marine ecology and coral values. Measured learning outcomes or links between education and park-management priorities are not documented.",
+    "references": "8,1"
   },
   {
     "id": "HK-13",
     "group": "Hong Kong add-on",
-    "question": "Reach: Does management track participation by activity, site and target audience?",
+    "question": "Does management track participation by activity, site and target audience?",
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD reports education and public engagement in Mirs Bay, including restocking activities at Tung Ping Chau. Its reports do not consistently break participation down by site, activity and target audience.",
+    "references": "8,7"
   },
   {
     "id": "26",
@@ -498,10 +458,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is regular contact between managers and neighbouring State and commercial land/sea users, and substantial co-operation on management"
+    "confidence": "M",
+    "evidence": "Some coordination with researchers, government agencies or marine users exist.",
+    "references": "7,1"
   },
   {
     "id": "27",
@@ -510,10 +469,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is contact between managers and tourism operators, but this is largely confined to administrative or regulatory matters"
+    "confidence": "M",
+    "evidence": "There are weekend ferry operators for visitor access, but not documented as contributing to Tung Ping Chau Marine Park management.",
+    "references": "2"
   },
   {
     "id": "28",
@@ -522,10 +480,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Fees are collected, and make some contribution to the protected area and its environs"
+    "confidence": "L",
+    "evidence": "No documented fee structures.",
+    "references": "2,3"
   },
   {
     "id": "29",
@@ -534,10 +491,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Visitor facilities and services are excellent for current levels of visitation"
+    "confidence": "M",
+    "evidence": "AFCD provides park information, boundary markers, signs and mooring facilities.",
+    "references": "2,1"
   },
   {
     "id": "HK-14",
@@ -546,10 +502,9 @@
     "element": "Outputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Visitor counts and activity regulations are reported, but no site-specific ecological carrying-capacity threshold with monitoring against that threshold was located. (refs 23, 25)",
-    "references": "23, 25",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "Fishing, vessel and core-area rules regulate particular activities at Tung Ping Chau. A site-specific ecological carrying-capacity limit for general recreation, with monitoring against it, is not documented.",
+    "references": "2,3"
   },
   {
     "id": "30",
@@ -558,10 +513,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Indigenous people are not involved in management decisions?"
+    "confidence": "L",
+    "evidence": "Ping Chau has a distinctive island and village setting. Indigenous participation in management decisions for Tung Ping Chau Marine Park is not documented.",
+    "references": "1"
   },
   {
     "id": "31",
@@ -569,11 +523,10 @@
     "question": "Do local communities living in or near the protected area have input to management decisions?",
     "element": "Process",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Local communities have some input into discussions relating to management but no direct role in management"
+    "draftScore": 0,
+    "confidence": "M",
+    "evidence": "Community input to Tung Ping Chau Marine Park management decisions is not documented.",
+    "references": "1,7"
   },
   {
     "id": "31a",
@@ -582,10 +535,9 @@
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "No"
+    "confidence": "L",
+    "evidence": "Communication between managers and local communities around Tung Ping Chau Marine Park has not been publicly assessed.",
+    "references": "1"
   },
   {
     "id": "31b",
@@ -594,10 +546,9 @@
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD public education materials introduce Tung Ping Chau’s marine ecology and coral values; education and outreach are documented.",
+    "references": "8"
   },
   {
     "id": "31c",
@@ -606,10 +557,9 @@
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No systematic measure of local support for management of Tung Ping Chau Marine Park is publicly reported.",
+    "references": "1"
   },
   {
     "id": "32",
@@ -617,11 +567,10 @@
     "question": "Is the protected area providing sustained livelihood benefits to local communities and/or Indigenous people, e.g. income, employment, payment for ecosystem services?",
     "element": "Outputs",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Benefits to local communties/Indigenous people from the protected area exist but are not significant contributors to livelihoods"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "The fishing ban and protected coral cores limit extractive use. Sustained livelihood benefits attributable to Tung Ping Chau Marine Park are not demonstrated.",
+    "references": "3,1"
   },
   {
     "id": "33",
@@ -630,10 +579,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Most of the significant threats to the main values are being substantially addressed by management"
+    "confidence": "M",
+    "evidence": "AFCD reports fishing controls, patrols, coral monitoring, fisheries surveys and coral-nursery work at Tung Ping Chau. These address some pressures, but effectiveness against all major threats has not been demonstrated.",
+    "references": "3,2,4,6"
   },
   {
     "id": "34",
@@ -642,10 +590,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The requirements for functional connectivity have been assessed and some actions have been taken but not sufficient to achieve functional connectivity"
+    "confidence": "L",
+    "evidence": "Tung Ping Chau lies within Mirs Bay, but a site-specific assessment of ecological connectivity and resulting management actions is not documented.",
+    "references": "1"
   },
   {
     "id": "35",
@@ -654,10 +601,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Some natural values are being partially degraded, but the most important values have not been significantly impacted"
+    "confidence": "M",
+    "evidence": "AFCD reports coral monitoring and more than 70% coral cover at Tung Ping Chau, as well as fisheries surveys and restoration work. A comparable baseline from designation is unavailable.",
+    "references": "4,6"
   },
   {
     "id": "35a",
@@ -666,10 +612,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD publishes coral ecology, quarterly water-quality results, fisheries surveys and one-year coral-nursery monitoring for Tung Ping Chau. A complete long-term protocol and time series for every key value is not documented.",
+    "references": "4,6,5,7"
   },
   {
     "id": "35b",
@@ -677,11 +622,10 @@
     "question": "Management programmes",
     "element": "Outcomes",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "draftScore": 1,
+    "confidence": "M",
+    "evidence": "AFCD established an in-situ coral nursery at Tung Ping Chau in 2025 for one-year evaluation and reports fish restocking in Mirs Bay. These are targeted projects rather than a comprehensive programme across all key habitats.",
+    "references": "4,6,7"
   },
   {
     "id": "35c",
@@ -690,10 +634,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD documents patrols, fishing controls, quarterly water-quality monitoring, fisheries surveys and coral-nursery work at Tung Ping Chau. Routine actions for every key habitat or species are not documented.",
+    "references": "2,3,5,7"
   },
   {
     "id": "36",
@@ -701,11 +644,10 @@
     "question": "What is the condition of the important cultural values of the protected area as compared to when it was first designated?",
     "element": "Outcomes",
     "max": 3,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Some cultural values are being partially degraded, but the most important values have not been significantly impacted"
+    "draftScore": 1,
+    "confidence": "L",
+    "evidence": "Ping Chau is known for distinctive geology and scenery. A cultural-values baseline and current assessment for the marine park are not established for comparison with conditions at designation.",
+    "references": "1"
   },
   {
     "id": "36a",
@@ -714,10 +656,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No monitoring programme for cultural values within the marine park was identified.",
+    "references": "1"
   },
   {
     "id": "36b",
@@ -726,10 +667,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No site-specific management programme for cultural values within the marine park was identified.",
+    "references": "1"
   },
   {
     "id": "36c",
@@ -738,10 +678,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "Routine management actions targeting cultural values within Tung Ping Chau Marine Park are not documented.",
+    "references": "1"
   },
   {
     "id": "37",
@@ -750,10 +689,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The conservation status of key indicator species is undesirable but has improved over the last five years"
+    "confidence": "M",
+    "evidence": "AFCD describes coral monitoring in Mirs Bay. A comparable five-year trend for all key habitats or indicator species at Tung Ping Chau Marine Park is not established.",
+    "references": "6"
   },
   {
     "id": "38",
@@ -762,9 +700,8 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The conservation status of habitats is undesirable but has improved over the last five years"
+    "confidence": "L",
+    "evidence": "AFCD describes Tung Ping Chau’s coral and algal habitats and publishes monitoring results. A comparable five-year site-level trend in habitat extent or condition is not established.",
+    "references": "4,7"
   }
 ]

@@ -26,14 +26,14 @@
   {
     "id": "HK-01",
     "group": "Hong Kong add-on",
-    "question": "Does public documentation identify at least one ecological value or conservation feature for the site?",
+    "question": "Are objectives well-defined with measurable targets?",
     "element": "Planning",
     "max": 1,
     "draftScore": 1,
     "confidence": "H",
-    "evidence": "The public 2024–2029 Mai Po Nature Reserve Management Plan sets site-specific goals and conservation objectives.",
+    "evidence": "The 2024–2029 Mai Po management plan identifies conservation targets and links management actions to performance indicators, means of verification and timelines. This provides measurable, time-bound objectives for the reserve.",
     "references": "5",
-    "draftAnswer": "Yes"
+    "draftAnswer": "Yes. The plan sets conservation targets and measurable indicators with timelines."
   },
   {
     "id": "3",

@@ -7,9 +7,8 @@
     "max": 3,
     "draftScore": 3,
     "confidence": "H",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The protected area has been formally gazetted."
+    "evidence": "AFCD lists South Lantau Marine Park as designated in June 2022 under the Marine Parks Ordinance and publishes its boundary information.",
+    "references": "1"
   },
   {
     "id": "2",
@@ -17,23 +16,22 @@
     "question": "Is management undertaken to achieve the objectives of the protected area?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 0,
+    "draftScore": 2,
     "confidence": "M",
-    "evidence": "AFCD identifies Chinese white dolphin and finless porpoise habitat and fisheries values, but no firm objectives have been agreed for the protected area.",
-    "references": "1,2",
-    "draftAnswer": "The protected area has agreed objectives and is managed to achieve these objectives."
+    "evidence": "AFCD states that the park aims to conserve Chinese white dolphins and finless porpoises, their habitats and fisheries resources. Fishing is prohibited in the Soko Islands core area. These measures partly support the stated aims, but public information does not show a complete site-level objectives and performance framework.",
+    "references": "1,2,4"
   },
   {
     "id": "HK-01",
     "group": "Hong Kong add-on",
-    "question": "Does public documentation identify at least one ecological value or conservation feature for the site?",
+    "question": "Are objectives well-defined with measurable targets?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 1,
-    "confidence": "H",
-    "evidence": "AFCD identifies habitat for Chinese white dolphins and finless porpoises, as well as important fisheries resources.",
-    "references": "1",
-    "draftAnswer": "Yes. At least one ecological value or conservation feature is identified."
+    "draftScore": 0,
+    "confidence": "M",
+    "evidence": "AFCD states that the park aims to conserve Chinese white dolphins and finless porpoises, their habitats and fisheries resources. The available site and management materials do not set measurable targets with indicators and timeframes for these values.",
+    "references": "1,2,4",
+    "draftAnswer": "No. Conservation aims are documented, but measurable site-level targets are not."
   },
   {
     "id": "3",
@@ -42,10 +40,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Regulations/controlling for managing inappropriate land/sea use and activities in the protected area exist and provide an excellent basis for management."
+    "confidence": "M",
+    "evidence": "Marine-park rules regulate fishing, vessel operation and other activities. Fishing is prohibited in the approximately 145-hectare Soko Islands core, while eligible registered local vessels may apply for permits in other parts of the park.",
+    "references": "2,3,1"
   },
   {
     "id": "4",
@@ -54,10 +51,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Adjacent land/sea use planning has some regard to the existence of the protected area and partially supports protected area objectives."
+    "confidence": "L",
+    "evidence": "South Lantau Marine Park covers about 2,067 hectares in southern Lantau, including the Soko Islands. No published planning framework shows how adjacent land or sea-use decisions account for the park’s conservation objectives.",
+    "references": "1,2"
   },
   {
     "id": "5",
@@ -66,10 +62,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Protected area design is not significantly constraining achievement of objectives, but could be improved (e.g. with respect to larger scale ecological processes)."
+    "confidence": "L",
+    "evidence": "The approximately 2,067-hectare park includes Chinese white dolphin and finless porpoise habitat and the Soko Islands. A site-specific assessment of whether its size and configuration maintain ecological processes or species connectivity is not published.",
+    "references": "1,4"
   },
   {
     "id": "HK-02",
@@ -78,10 +73,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "The parks are identified as important dolphin habitat and as part of a connected North Lantau marine-park matrix. No public assessment located demonstrates that each park covers the priority species' full life-cycle habitats and any necessary buffers or connections. Provisional 0; both elements must be evidenced for the point. (refs 27, 28, 30, 31)",
-    "references": "27, 28, 30, 31",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD identifies dolphin and porpoise habitat and a 145-hectare no-fishing core around the Soko Islands. Several inner bays remain outside the park boundary, and no formal buffer or design-adequacy assessment is published.",
+    "references": "1,4"
   },
   {
     "id": "6",
@@ -90,10 +84,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 3,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The boundary of the protected area is known by the management authority and local residents/neighbouring land/sea users and is appropriately demarcated"
+    "confidence": "M",
+    "evidence": "AFCD publishes a boundary map for the approximately 2,067-hectare park and describes marine-park markers, signs and facilities used to guide users.",
+    "references": "1,2"
   },
   {
     "id": "7",
@@ -102,10 +95,9 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A management plan/equivalent exists and is being implemented"
+    "confidence": "M",
+    "evidence": "Site measures include the Soko Islands no-fishing core, buoy-marked boundaries, patrols, marine-mammal monitoring and permits for fishing elsewhere. These show implementation, but no public action-by-action implementation report is provided.",
+    "references": "2,3,5,4,1"
   },
   {
     "id": "HK-03",
@@ -114,10 +106,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD publishes management-plan and zoning information for South Lantau Marine Park. It does not set out measurable site conservation targets or a scheduled review date.",
+    "references": "2,1"
   },
   {
     "id": "7a",
@@ -126,10 +117,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "The public material does not document a process through which stakeholders agreed South Lantau Marine Park’s objectives or management roles.",
+    "references": "2,1"
   },
   {
     "id": "7b",
@@ -138,10 +128,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "No scheduled review date or periodic review of South Lantau Marine Park’s management plan is documented.",
+    "references": "2,1"
   },
   {
     "id": "7c",
@@ -150,10 +139,9 @@
     "element": "Planning",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD’s 2024–25 report shows dolphin use at the park reached a low in 2022 and rebounded in 2023–24, with continued monitoring needed to see whether recovery persists. A formal process linking results to plan revisions is not documented.",
+    "references": "4,5,7,6"
   },
   {
     "id": "8",
@@ -162,22 +150,20 @@
     "element": "Planning",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A regular work plan exists, and all activities are implemented"
+    "confidence": "L",
+    "evidence": "AFCD documents patrols, marine-mammal monitoring, quarterly water-quality monitoring and fishing permits. A regular public work plan or report measuring delivery against one is not provided.",
+    "references": "2,5,4,1"
   },
   {
     "id": "HK-04",
     "group": "Hong Kong add-on",
-    "question": "Does management report progress deliver against its work plan?",
+    "question": "Do site records show that managers carry out recurring management work?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-level annual work plan with a report against completed actions was located. AFCD's progress report gives broader authority activity data. Provisional 0. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "draftScore": 1,
+    "confidence": "M",
+    "evidence": "AFCD reports ongoing patrols and quarterly water-quality monitoring at South Lantau Marine Park, alongside site-related ecological monitoring.",
+    "references": "2,5,4,6,1"
   },
   {
     "id": "9",
@@ -186,10 +172,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Information on the critical habitats, species, ecological processes and cultural values of the protected area is sufficient for most key areas of planning and decision making"
+    "confidence": "M",
+    "evidence": "AFCD publishes dolphin, water-quality and fisheries information for the park. Dolphin use reached a low in 2022 and rebounded in 2023–24, but a complete ecological baseline and decision framework covering all key values is not established.",
+    "references": "4,5,7,6"
   },
   {
     "id": "HK-05",
@@ -198,10 +183,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes repeatable Chinese White Dolphin monitoring using vessel surveys and passive acoustics; marine-park water quality is sampled quarterly. Evidence supports monitoring protocols for these key values. (refs 22, 28, 29)",
-    "references": "22, 28, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD reports dolphin monitoring and quarterly water-quality surveys at the park. Public information does not provide a complete site-level set of protocols, seasonal schedules and indicators for every key value.",
+    "references": "4,7,6"
   },
   {
     "id": "HK-06",
@@ -210,10 +194,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD publishes marine-mammal monitoring reports and quarterly marine-park water-quality results. This item covers public reports; underlying datasets are assessed separately below. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD makes site-related ecological and monitoring material publicly available, including its 2024–25 marine-mammal report on dolphin use at South Lantau Marine Park.",
+    "references": "4,5,7,6"
   },
   {
     "id": "HK-07",
@@ -222,10 +205,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Public reports are available, but no public archive of underlying, site-level machine-readable monitoring datasets was located. Provisional 0 with low confidence; confirm with AFCD. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD publishes survey summaries, but a public archive of underlying site-level monitoring data in machine-readable form is not documented.",
+    "references": "4,5,7"
   },
   {
     "id": "10",
@@ -233,11 +215,10 @@
     "question": "Are there enough people to manage the protected area?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The number of people managing the protected area is below what is required to fully meet management needs"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "The park covers about 2,067 hectares, including a 145-hectare no-fishing core. No public staffing figure or workload assessment specific to South Lantau Marine Park is available, so staffing adequacy cannot be confirmed.",
+    "references": "2,1"
   },
   {
     "id": "HK-08",
@@ -245,11 +226,10 @@
     "question": "Are volunteer and citizen-science monitors trained, with documented quality checks on their data?",
     "element": "Inputs",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD reports the Marine Parks Ambassador Scheme and training activities, but no public evidence was located that volunteers collect site monitoring data under documented quality-control procedures. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "AFCD provides marine-conservation education. Volunteer-monitor qualifications and data-quality checks for surveys at South Lantau Marine Park are not documented.",
+    "references": "9,7,8"
   },
   {
     "id": "11",
@@ -258,22 +238,20 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Knowledge and skills are aligned with the management needs of the protected area"
+    "confidence": "L",
+    "evidence": "AFCD personnel and commissioned specialists undertake enforcement and ecological survey work relevant to the park. Public information does not assess the skills or training of staff assigned specifically to manage it.",
+    "references": "2,7,6,4"
   },
   {
     "id": "HK-09",
     "group": "Hong Kong add-on",
-    "question": "Are formal scientific partnerships in place, and are findings used in management decisions?",
+    "question": "Do site managers use scientific advice from tendered studies, expert groups or research partnerships to inform management decisions?",
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD commissions ecological and fisheries studies and publishes monitoring reports relevant to the park. A regular process for applying expert advice to site-management decisions is not documented.",
+    "references": "7,6,4"
   },
   {
     "id": "HK-10",
@@ -282,10 +260,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "AFCD reports ambassador learning and training activities, but no public evidence was located of regular management-staff training tied to assessed skill needs. Provisional 0. (ref 25)",
-    "references": "25",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "AFCD offers marine-conservation education and publicity. Recurring training or knowledge exchange for staff responsible for South Lantau Marine Park is not documented.",
+    "references": "9,8"
   },
   {
     "id": "12",
@@ -293,11 +270,10 @@
     "question": "Is the current budget sufficient?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The available budget is acceptable but could be increased to fully meet management needs"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "No site-level budget or costed work plan for South Lantau Marine Park is publicly available, so budget sufficiency cannot be assessed.",
+    "references": "1"
   },
   {
     "id": "13",
@@ -305,11 +281,10 @@
     "question": "Is the budget secure?",
     "element": "Inputs",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is a reasonably secure core budget for the management needs of the protected area, but many innovations and initiatives are reliant on outside funding"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "No multi-year or site-specific budget commitment for South Lantau Marine Park is publicly disclosed. Budget security cannot be assessed.",
+    "references": "1"
   },
   {
     "id": "HK-11",
@@ -317,11 +292,10 @@
     "question": "Is there a partner or mechanism to secure additional funding for site management or monitoring?",
     "element": "Inputs",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "No public site-specific supplementary funding partner or mechanism for ongoing management or monitoring was located. Provisional 0 pending budget or partner evidence.",
-    "references": "",
-    "draftAnswer": "Yes"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "No public site-specific mechanism for securing supplementary long-term management or monitoring funds for the park is documented.",
+    "references": "1"
   },
   {
     "id": "HK-12",
@@ -330,10 +304,9 @@
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "AFCD and its research partners carry out recurring marine-mammal monitoring, and AFCD reports quarterly marine-park water-quality monitoring. (refs 22, 29)",
-    "references": "22, 29",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD reports quarterly water-quality monitoring and site-related ecological surveys. Public material does not specify staffing assignments and written methods for monitoring every key value at the planned frequency.",
+    "references": "5,4,7,6"
   },
   {
     "id": "14",
@@ -341,11 +314,10 @@
     "question": "Is the budget managed to ensure effective administration of the protected area?",
     "element": "Process",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Budget management is excellent"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "No site-specific expenditure report or public assessment of financial administration for South Lantau Marine Park is available. Financial management cannot be assessed.",
+    "references": "1"
   },
   {
     "id": "15",
@@ -354,10 +326,9 @@
     "element": "Inputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There are adequate equipment and facilities"
+    "confidence": "M",
+    "evidence": "AFCD describes boundary markers, signs, moorings and zoning facilities. Their adequacy for managing the park’s two broad nearshore sections, Soko Islands core and key species has not been assessed publicly.",
+    "references": "2,1"
   },
   {
     "id": "16",
@@ -366,10 +337,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The staff have acceptable capacity/resources/ authority to enforce protected area legislation and regulations, but some deficiencies remain"
+    "confidence": "M",
+    "evidence": "Fishing is prohibited in the Soko Islands core, and eligible local vessels may apply for permits elsewhere. AFCD has statutory enforcement powers and conducts patrols, but site-specific staffing, equipment and enforcement outcomes are not published.",
+    "references": "3,2"
   },
   {
     "id": "17",
@@ -378,10 +348,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Protection systems are largely or wholly effective in controlling access/resource use"
+    "confidence": "M",
+    "evidence": "The park uses a no-fishing core around the Soko Islands, permits for eligible local fishing vessels elsewhere, vessel rules, boundary markers and patrols to regulate access and resource use.",
+    "references": "2,3,1"
   },
   {
     "id": "18",
@@ -390,10 +359,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Staff safety is an important consideration for protected area managers and steps are taken to mitigate threats and provide a safe working environment, but improvements could be made"
+    "confidence": "L",
+    "evidence": "Government occupational-safety requirements apply to AFCD staff. Work at the park includes marine patrols and ecological surveys across exposed coastal waters; a site-specific staff-safety assessment is not published.",
+    "references": "10,11,1"
   },
   {
     "id": "19",
@@ -402,10 +370,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is a comprehensive, integrated programme of survey and research work, which is relevant to management needs"
+    "confidence": "M",
+    "evidence": "AFCD publishes management-oriented dolphin, fisheries and water-quality monitoring relevant to the park. Its 2024–25 report records a dolphin-use low in 2022 followed by a rebound in 2023–24 and calls for continued monitoring.",
+    "references": "4,7,6,8"
   },
   {
     "id": "20",
@@ -414,10 +381,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "A good monitoring and evaluation system exists of the performance of management activities, is well implemented, and results are regularly used to adapt and improve management activities"
+    "confidence": "M",
+    "evidence": "AFCD monitors dolphins, water quality and fisheries at the park. A routine cycle that evaluates management actions and adapts them in response to results is not documented.",
+    "references": "4,6,7,8"
   },
   {
     "id": "21",
@@ -426,10 +392,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Requirements for active management of critical habitats, species, ecological processes and cultural values are being substantially or fully implemented"
+    "confidence": "M",
+    "evidence": "AFCD applies fisheries controls and patrols at the park. A sustained, active site-specific restoration or resource-enhancement programme is not documented.",
+    "references": "3,4,7,8"
   },
   {
     "id": "22",
@@ -438,10 +403,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Limited plans have been drawn up about how to adapt management to predicted climate change, which may or may not be implemented"
+    "confidence": "L",
+    "evidence": "The park protects nearshore habitat for dolphins and porpoises, but site-specific climate-adaptation measures are not documented. Monitoring alone does not demonstrate climate adaptation.",
+    "references": "4,1"
   },
   {
     "id": "23",
@@ -450,10 +414,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There are active measures in place to reduce carbon loss from the protected area, but no conscious measures to increase carbon dioxide capture"
+    "confidence": "L",
+    "evidence": "No measures specifically managing carbon storage or increasing carbon capture in South Lantau Marine Park are documented.",
+    "references": "4,1"
   },
   {
     "id": "24",
@@ -462,10 +425,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The ecosystem services delivered by the protected area are understood and some management actions required to ensure their continued delivery have been taken"
+    "confidence": "M",
+    "evidence": "The Soko Islands and surrounding waters support identified ecological values. Management decisions explicitly accounting for ecosystem services are not documented.",
+    "references": "4,1"
   },
   {
     "id": "25",
@@ -474,22 +436,20 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is an appropriate and effective education and awareness programme"
+    "confidence": "M",
+    "evidence": "AFCD provides marine-conservation education and publicity. Measured learning outcomes or links between education and the park’s management priorities are not documented.",
+    "references": "9,1,8"
   },
   {
     "id": "HK-13",
     "group": "Hong Kong add-on",
-    "question": "Reach: Does management track participation by activity, site and target audience?",
+    "question": "Does management track participation by activity, site and target audience?",
     "element": "Process",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD reports marine-conservation education and public participation. Reporting does not consistently identify participation by South Lantau Marine Park site, activity and target audience.",
+    "references": "9,8"
   },
   {
     "id": "26",
@@ -498,10 +458,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is regular contact between managers and neighbouring State and commercial land/sea users, and substantial co-operation on management"
+    "confidence": "M",
+    "evidence": "No standing site-level co-management arrangement with nearby communities or marine users is documented for South Lantau Marine Park.",
+    "references": "6,8,1"
   },
   {
     "id": "27",
@@ -510,10 +469,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "There is contact between managers and tourism operators, but this is largely confined to administrative or regulatory matters"
+    "confidence": "M",
+    "evidence": "Commercial tour operators are not documented as contributing to management or visitor services at the park.",
+    "references": "2,1"
   },
   {
     "id": "28",
@@ -522,10 +480,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Fees are collected, and make some contribution to the protected area and its environs"
+    "confidence": "M",
+    "evidence": "No site entry fee or public revenue stream for South Lantau Marine Park management is documented. Fishing permits apply to eligible local vessels outside the no-fishing core.",
+    "references": "2,3"
   },
   {
     "id": "29",
@@ -534,10 +491,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Visitor facilities and services are excellent for current levels of visitation"
+    "confidence": "M",
+    "evidence": "AFCD provides park information, markers, signs and mooring facilities. A visitor-service assessment showing whether these meet demand at South Lantau Marine Park is not published.",
+    "references": "2,1"
   },
   {
     "id": "HK-14",
@@ -546,10 +502,9 @@
     "element": "Outputs",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "Visitor counts and activity regulations are reported, but no site-specific ecological carrying-capacity threshold with monitoring against that threshold was located. (refs 23, 25)",
-    "references": "23, 25",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "Fishing permits and vessel rules regulate some activities. A site-specific ecological carrying-capacity limit for general recreation, with monitoring against it, is not documented.",
+    "references": "2,3,1"
   },
   {
     "id": "30",
@@ -558,10 +513,9 @@
     "element": "Process",
     "max": 3,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Indigenous people are not involved in management decisions?"
+    "confidence": "L",
+    "evidence": "Indigenous participation in management decisions for South Lantau Marine Park is not documented.",
+    "references": "1"
   },
   {
     "id": "31",
@@ -569,11 +523,10 @@
     "question": "Do local communities living in or near the protected area have input to management decisions?",
     "element": "Process",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Local communities have some input into discussions relating to management but no direct role in management"
+    "draftScore": null,
+    "confidence": "M",
+    "evidence": "Continuing community input to South Lantau Marine Park management decisions is not documented.",
+    "references": "1,8"
   },
   {
     "id": "31a",
@@ -581,11 +534,10 @@
     "question": "Communication and trust",
     "element": "Process",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "No"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "Ongoing communication quality or trust between park managers and local communities has not been publicly assessed.",
+    "references": "1"
   },
   {
     "id": "31b",
@@ -593,11 +545,10 @@
     "question": "Community programmes",
     "element": "Process",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "draftScore": null,
+    "confidence": "M",
+    "evidence": "AFCD provides marine-conservation education and outreach. An ongoing community programme linked to shared management of South Lantau Marine Park is not documented.",
+    "references": "9,8"
   },
   {
     "id": "31c",
@@ -605,11 +556,10 @@
     "question": "Local support",
     "element": "Process",
     "max": 1,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "A systematic measure of local support for management of South Lantau Marine Park is not publicly reported.",
+    "references": "1"
   },
   {
     "id": "32",
@@ -617,11 +567,10 @@
     "question": "Is the protected area providing sustained livelihood benefits to local communities and/or Indigenous people, e.g. income, employment, payment for ecosystem services?",
     "element": "Outputs",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Benefits to local communties/Indigenous people from the protected area exist but are not significant contributors to livelihoods"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "Eligible registered local vessels may apply for fishing permits outside the Soko Islands no-fishing core. Sustained livelihood benefits attributable to the park are not demonstrated.",
+    "references": "3,1"
   },
   {
     "id": "33",
@@ -630,10 +579,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Most of the significant threats to the main values are being substantially addressed by management"
+    "confidence": "M",
+    "evidence": "Fishing controls, patrols and dolphin monitoring address some pressures. Dolphin use reached a low in 2022 and rebounded in 2023–24, but effectiveness against all major threats has not been demonstrated.",
+    "references": "3,2,4,6,7"
   },
   {
     "id": "34",
@@ -642,10 +590,9 @@
     "element": "Outputs",
     "max": 3,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The requirements for functional connectivity have been assessed and some actions have been taken but not sufficient to achieve functional connectivity"
+    "confidence": "L",
+    "evidence": "South Lantau Marine Park is adjacent to Southwest Lantau Marine Park and overlaps a regional dolphin-use area. A site-specific functional-connectivity assessment and resulting management actions are not documented.",
+    "references": "1,6,8"
   },
   {
     "id": "35",
@@ -653,11 +600,10 @@
     "question": "What is the condition of the important natural values of the protected area as compared to when it was first designated?",
     "element": "Outcomes",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Some natural values are being partially degraded, but the most important values have not been significantly impacted"
+    "draftScore": null,
+    "confidence": "M",
+    "evidence": "AFCD reports dolphin use reached a low in 2022 and rebounded in 2023–24. A comparable baseline from the park’s designation is unavailable, so overall change since designation cannot be assessed.",
+    "references": "4,6,7"
   },
   {
     "id": "35a",
@@ -666,10 +612,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD publishes some ecological, fisheries and marine-mammal monitoring. A complete long-term protocol and time series for every key value is not documented.",
+    "references": "4,6,7,5"
   },
   {
     "id": "35b",
@@ -678,10 +623,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "A sustained restoration programme for South Lantau Marine Park’s key natural values is not documented.",
+    "references": "4,7,8"
   },
   {
     "id": "35c",
@@ -690,10 +634,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 1,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "M",
+    "evidence": "AFCD documents the Soko Islands no-fishing core, buoy-marked boundaries, patrols, marine-mammal monitoring, water-quality monitoring and permits for fishing elsewhere. Routine actions for every key habitat or species are not documented.",
+    "references": "2,3,5,1"
   },
   {
     "id": "36",
@@ -701,11 +644,10 @@
     "question": "What is the condition of the important cultural values of the protected area as compared to when it was first designated?",
     "element": "Outcomes",
     "max": 3,
-    "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Some cultural values are being partially degraded, but the most important values have not been significantly impacted"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "AFCD records historic Tin Hau temples and the former Tai A Chau detention centre on the Soko Islands. A cultural-values baseline and current assessment for the marine park are not established for comparison with conditions at designation.",
+    "references": "1"
   },
   {
     "id": "36a",
@@ -714,10 +656,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "A monitoring programme for cultural values within South Lantau Marine Park is not documented.",
+    "references": "1"
   },
   {
     "id": "36b",
@@ -726,10 +667,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "A site-specific management programme for cultural values within South Lantau Marine Park is not documented.",
+    "references": "1"
   },
   {
     "id": "36c",
@@ -738,10 +678,9 @@
     "element": "Outcomes",
     "max": 1,
     "draftScore": 0,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "Yes"
+    "confidence": "L",
+    "evidence": "Routine management actions targeting cultural values within South Lantau Marine Park are not documented.",
+    "references": "1"
   },
   {
     "id": "37",
@@ -750,10 +689,9 @@
     "element": "Outcomes",
     "max": 3,
     "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The conservation status of key indicator species is undesirable but has improved over the last five years"
+    "confidence": "M",
+    "evidence": "AFCD reports dolphin use at the park fell to a low in 2022 and rebounded in 2023–24. A sustained recovery is not yet established, and comparable trends for every key indicator species are unavailable.",
+    "references": "6,7"
   },
   {
     "id": "38",
@@ -761,10 +699,9 @@
     "question": "Has the status of habitats changed over the last 5 years?",
     "element": "Outcomes",
     "max": 3,
-    "draftScore": 2,
-    "confidence": "",
-    "evidence": "",
-    "references": "",
-    "draftAnswer": "The conservation status of habitats is undesirable but has improved over the last five years"
+    "draftScore": null,
+    "confidence": "L",
+    "evidence": "AFCD describes the park’s habitats and publishes related ecological monitoring. A comparable five-year site-level trend in habitat extent or condition is not established.",
+    "references": "4"
   }
 ]
