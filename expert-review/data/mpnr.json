@@ -170,7 +170,7 @@
   {
     "id": "HK-04",
     "group": "Hong Kong add-on",
-    "question": "Does management report progress deliver against its work plan?",
+    "question": "Do site records show that managers carry out recurring management work?",
     "element": "Planning",
     "max": 1,
     "draftScore": 1,
@@ -266,7 +266,7 @@
   {
     "id": "HK-09",
     "group": "Hong Kong add-on",
-    "question": "Are formal scientific partnerships in place, and are findings used in management decisions?",
+    "question": "Do site managers use scientific advice from tendered studies, expert groups or research partnerships to inform management decisions?",
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
@@ -482,7 +482,7 @@
   {
     "id": "HK-13",
     "group": "Hong Kong add-on",
-    "question": "Reach: Does management track participation by activity, site and target audience?",
+    "question": "Does management track participation by activity, site and target audience?",
     "element": "Process",
     "max": 1,
     "draftScore": 1,
