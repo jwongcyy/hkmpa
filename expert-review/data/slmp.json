@@ -266,7 +266,8 @@
   {
     "id": "HK-09",
     "group": "Hong Kong add-on",
-    "question": "Are formal scientific partnerships in place, and are findings used in management decisions?",
+    "question": "Do site managers use scientific advice from tendered studies, expert groups or research partnerships to inform management decisions?",
+    "scoringGuidance": "Award 1 point when a documented site decision draws on that advice. Select “Can’t assess” if only the tender notice is available.",
     "element": "Inputs",
     "max": 1,
     "draftScore": 1,
