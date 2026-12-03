@@ -9,7 +9,7 @@ function save(){localStorage.setItem(reviewStorageKey(),JSON.stringify(reviews))
 function getReview(id){return reviews[id]||{score:'',issues:[],comment:'',suggestion:'',evidence:'',touched:false}}
 function labelGroup(g){return g==='Hong Kong add-on'?'HK add-on':g==='Additional point'?'Additional point':'Core question'}
 function isReviewed(r){return r.touched||r.score!==''||r.issues.length||r.comment||r.suggestion||r.evidence}
-function hasDifference(q,r){return q.draftScore!=null&&r.score!==''&&r.score!=='NA'&&Number(r.score)!==q.draftScore}
+function hasDifference(q,r){return q.draftScore!=null&&r.score!=null&&r.score!==''&&r.score!=='NA'&&Number(r.score)!==q.draftScore}
 function isFlagged(r){return r.issues.length>0||!!r.suggestion}
 function summary(){let rev=0,flag=0,diff=0;for(const q of questions){const r=getReview(q.id);if(isReviewed(r))rev++;if(isFlagged(r))flag++;if(hasDifference(q,r))diff++}$('#reviewedCount').textContent=rev;$('#flaggedCount').textContent=flag;$('#changedCount').textContent=diff;$('#peerCount').textContent=peerReviews.filter(p=>(p.site?.code||p.site||'MPNR')===activeSite).length}
 function matches(q){const r=getReview(q.id);if(group!=='All'&&q.group!==group)return false;if(status==='unreviewed'&&isReviewed(r))return false;if(status==='reviewed'&&!isReviewed(r))return false;if(status==='flagged'&&!isFlagged(r))return false;if(status==='changed'&&!hasDifference(q,r))return false;if(searchText){const hay=[q.id,q.question,q.element,q.evidence,q.references,r.comment,r.suggestion].join(' ').toLowerCase();if(!hay.includes(searchText))return false}return true}
@@ -46,15 +46,58 @@ function download(data,name,type='application/json'){const blob=new Blob([data],
 function exportReview(){
   const reviewerName=$('#reviewerName').value.trim();
   if(!reviewerName){toast('Enter your reviewer name before exporting.');$('#reviewerName').focus();return}
-  const siteTab=$(`.site-tab[data-site="${activeSite}"]`);
-  const payload={format:'HKMPA external review',version:1,site:{code:activeSite,name:siteTab.dataset.name},exportedAt:new Date().toISOString(),reviewer:{name:reviewerName,affiliation:$('#reviewerAffiliation').value},responses:reviews};
+  const sites=scoreSummarySites.map(({code,name})=>({code,name,responses:loadReviews(code)}))
+    .filter(site=>Object.keys(site.responses).length);
+  if(!sites.length){toast('Add a response before exporting your review.');return}
+  const payload={format:'HKMPA external review',version:2,sites,exportedAt:new Date().toISOString(),reviewer:{name:reviewerName,affiliation:$('#reviewerAffiliation').value}};
   const nameForFile=reviewerName.normalize('NFKC').replace(/[^\p{L}\p{N}_-]+/gu,'-').replace(/^-+|-+$/g,'').slice(0,80);
-  const filename=nameForFile?`hkmpa-expert-review-${activeSite}-${nameForFile}.json`:`hkmpa-expert-review-${activeSite}.json`;
+  const scope=sites.length===1?sites[0].code:'multi-site';
+  const filename=['hkmpa-expert-review',scope,nameForFile].filter(Boolean).join('-')+'.json';
   download(JSON.stringify(payload,null,2),filename);
   toast('Review file downloaded. Share it with the facilitator.');
 }
-function importReview(file){const reader=new FileReader();reader.onload=()=>{try{const p=JSON.parse(reader.result);if(!p.responses||typeof p.responses!=='object')throw 0;peerReviews.push({site:p.site?.code||p.site||'MPNR',reviewer:p.reviewer||{},exportedAt:p.exportedAt||'',responses:p.responses});localStorage.setItem(STORAGE+'-peers',JSON.stringify(peerReviews));summary();renderComparison();toast('Reviewer file added to comparison.')}catch{toast('That file is not a valid review export.')}};reader.readAsText(file)}
-function renderComparison(){const content=$('#compareContent'),sitePeers=peerReviews.filter(p=>(p.site?.code||p.site||'MPNR')===activeSite);if(!sitePeers.length){content.innerHTML=`<div class="compare-empty">No reviewer files for ${esc(activeSite)} have been imported yet. Download reviewer JSON files and use “Import review file” below to compare them here.</div>`;return}const rows=questions.map(q=>({q,entries:sitePeers.map(p=>({name:p.reviewer?.name||'Reviewer',affiliation:p.reviewer?.affiliation||'',r:p.responses?.[q.id]})).filter(x=>x.r&&(x.r.score!==''||x.r.issues?.length||x.r.comment||x.r.suggestion||x.r.evidence))})).filter(x=>x.entries.length);content.innerHTML=rows.length?`<p class="compare-meta">${sitePeers.length} ${activeSite} reviewer file${sitePeers.length===1?'':'s'} · ${rows.length} question${rows.length===1?'':'s'} with a response</p><div class="compare-grid">${rows.map(({q,entries})=>`<article class="compare-card"><h3><span class="tag ${q.group==='Core'?'core':q.group==='Additional point'?'additional':'hk'}">${esc(q.id)}</span> ${esc(q.question)}</h3><div class="compare-columns">${entries.map(x=>`<div><span class="peer-score">${esc(x.r.score===''?'—':x.r.score==='NA'?'Can’t assess':x.r.score+' / '+q.max)}</span><div class="peer-reviewer">${esc(x.name)}${x.affiliation?' · '+esc(x.affiliation):''}</div>${x.r.issues?.length?`<div class="compare-meta">Flags: ${x.r.issues.map(i=>esc(issueOptions.find(a=>a[0]===i)?.[1]||i)).join(', ')}</div>`:''}${x.r.comment?`<p class="peer-comment">${esc(x.r.comment)}</p>`:''}${x.r.suggestion?`<p class="peer-comment"><strong>Suggestion:</strong> ${esc(x.r.suggestion)}</p>`:''}${x.r.evidence?`<p class="peer-comment"><strong>Evidence:</strong> ${esc(x.r.evidence)}</p>`:''}</div>`).join('')}</div></article>`).join('')}</div>`:'<div class="compare-empty">Imported files contain no completed responses.</div>'}
+function isRecord(value){return value!==null&&typeof value==='object'&&!Array.isArray(value)}
+function reviewEntries(payload){
+  if(!isRecord(payload))throw Error();
+  let sites;
+  if(payload.version===2){
+    if(payload.format!=='HKMPA external review'||!Array.isArray(payload.sites)||!payload.sites.length)throw Error();
+    sites=payload.sites;
+  }else{
+    if(payload.version!=null&&payload.version!==1)throw Error();
+    // The original Mai Po export predates the site field.
+    sites=[{code:payload.site===undefined?'MPNR':(payload.site?.code??payload.site),responses:payload.responses}];
+  }
+  const seen=new Set();
+  return sites.map(({code,responses})=>{
+    if(!Object.hasOwn(siteDataFiles,code)||seen.has(code)||!isRecord(responses))throw Error();
+    seen.add(code);
+    for(const [id,r] of Object.entries(responses)){
+      if(!/^(?:[1-9]\d*[abc]?|HK-\d{2})$/.test(id)||!isRecord(r)||
+        !['score','issues','comment','suggestion','evidence','touched'].some(key=>Object.hasOwn(r,key))||
+        (r.issues!=null&&!Array.isArray(r.issues)))throw Error();
+    }
+    return {site:code,reviewer:payload.reviewer||{},exportedAt:payload.exportedAt||'',responses};
+  });
+}
+async function importReview(file){
+  let entries;
+  try{entries=reviewEntries(JSON.parse(await file.text()))}
+  catch{toast('That file is not a valid review export.');return}
+  const current=loadPeers();
+  const additions=entries.filter(entry=>!current.some(peer=>
+    (peer.site?.code||peer.site||'MPNR')===entry.site&&peer.exportedAt===entry.exportedAt&&
+    JSON.stringify(peer.reviewer)===JSON.stringify(entry.reviewer)&&
+    JSON.stringify(peer.responses)===JSON.stringify(entry.responses)));
+  const next=current.concat(additions);
+  try{localStorage.setItem(STORAGE+'-peers',JSON.stringify(next))}
+  catch{toast('Could not save imported reviews in this browser.');return}
+  peerReviews=next;
+  summary();
+  renderComparison();
+  toast(additions.length?'Imported reviews for '+additions.map(p=>p.site).join(', ')+'.':'This review has already been imported.');
+}
+function renderComparison(){$('#compareSite').textContent=activeSite;const content=$('#compareContent'),sitePeers=peerReviews.filter(p=>(p.site?.code||p.site||'MPNR')===activeSite);if(!sitePeers.length){content.innerHTML=`<div class="compare-empty">No reviewer files for ${esc(activeSite)} have been imported yet. Download reviewer JSON files and use “Import review file” below to compare them here.</div>`;return}const rows=questions.map(q=>({q,entries:sitePeers.map(p=>({name:p.reviewer?.name||'Reviewer',affiliation:p.reviewer?.affiliation||'',r:p.responses?.[q.id]})).filter(x=>x.r&&((x.r.score!=null&&x.r.score!=='')||x.r.touched||x.r.issues?.length||x.r.comment||x.r.suggestion||x.r.evidence))})).filter(x=>x.entries.length);content.innerHTML=rows.length?`<p class="compare-meta">${sitePeers.length} ${activeSite} reviewer file${sitePeers.length===1?'':'s'} · ${rows.length} question${rows.length===1?'':'s'} with a response</p><div class="compare-grid">${rows.map(({q,entries})=>`<article class="compare-card"><h3><span class="tag ${q.group==='Core'?'core':q.group==='Additional point'?'additional':'hk'}">${esc(q.id)}</span> ${esc(q.question)}</h3><div class="compare-columns">${entries.map(x=>`<div><span class="peer-score">${esc(x.r.score==null||x.r.score===''?'—':x.r.score==='NA'?'Can’t assess':x.r.score+' / '+q.max)}</span>${hasDifference(q,x.r)?'<span class="changed">Score differs from draft ('+esc(q.draftScore)+')</span>':''}<div class="peer-reviewer">${esc(x.name)}${x.affiliation?' · '+esc(x.affiliation):''}</div>${x.r.issues?.length?`<div class="compare-meta">Flags: ${x.r.issues.map(i=>esc(issueOptions.find(a=>a[0]===i)?.[1]||i)).join(', ')}</div>`:''}${x.r.comment?`<p class="peer-comment">${esc(x.r.comment)}</p>`:''}${x.r.suggestion?`<p class="peer-comment"><strong>Suggestion:</strong> ${esc(x.r.suggestion)}</p>`:''}${x.r.evidence?`<p class="peer-comment"><strong>Evidence:</strong> ${esc(x.r.evidence)}</p>`:''}</div>`).join('')}</div></article>`).join('')}</div>`:'<div class="compare-empty">Imported files contain no completed responses.</div>'}
 let toastTimer;function toast(s){$('#toast').textContent=s;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2600)}
 $('#questionList').addEventListener('change',e=>{const t=e.target;if(t.dataset.id&&t.dataset.key)update(t.dataset.id,t.dataset.key,t.dataset.key==='issue'?{checked:t.checked,value:t.value}:t.value)});
 $('#questionList').addEventListener('input',e=>{const t=e.target;if(t.dataset.id&&['comment','suggestion','evidence'].includes(t.dataset.key)){const y=window.scrollY;const r=getReview(t.dataset.id);r[t.dataset.key]=t.value;r.touched=true;reviews[t.dataset.id]=r;localStorage.setItem(reviewStorageKey(),JSON.stringify(reviews));$('#saveState').textContent='Saved in this browser';summary();const statusline=t.closest('.inputs').querySelector('.statusline');if(statusline)statusline.textContent='Your review is saved.'}});
@@ -64,6 +107,11 @@ const siteContextFiles={MPNR:'data/mpnr-context.json',CDMR:'data/cdmr-context.js
 function updateSiteTabLabels(selectedButton){document.querySelectorAll('.site-tab').forEach(tab=>{const selected=tab===selectedButton;tab.classList.toggle('active',selected);tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;tab.replaceChildren();if(selected){const code=document.createElement('span');code.className='site-code';code.textContent=tab.dataset.site;const name=document.createElement('span');name.className='site-name';name.textContent=tab.dataset.name;tab.append(code,name)}else tab.textContent=tab.dataset.site})}
 async function selectSite(button){
   activeSite=button.dataset.site;
+  questions=[];
+  reviews=loadReviews(activeSite);
+  $('#questionList').replaceChildren();
+  $('#compareContent').replaceChildren();
+  summary();
   updateSiteTabLabels(button);
   const content=$('#siteContent'),placeholder=$('#sitePlaceholder'),token=++siteLoadToken;
   const file=siteDataFiles[activeSite];
@@ -77,7 +125,7 @@ async function selectSite(button){
       if(token!==siteLoadToken)return;
       questions=[];reviews=loadReviews(activeSite);referenceCatalog=refs;contextCatalog=context;contextSheet='attributes';view='questions';group='Context';searchText='';status='all';$('#search').value='';$('#statusFilter').value='all';$('#referenceCount').textContent=Object.keys(referenceCatalog).length;
       document.querySelectorAll('.filter').forEach(b=>{const keep=['Context','References'].includes(b.dataset.group);b.classList.toggle('hidden',!keep);b.classList.toggle('active',b.dataset.group==='Context')});
-      document.querySelector('.summary-strip').classList.add('hidden');$('#questionList').classList.add('hidden');document.querySelector('footer').classList.add('hidden');placeholder.classList.add('hidden');content.classList.remove('hidden');render();return;
+      document.querySelector('.summary-strip').classList.add('hidden');$('#questionList').classList.add('hidden');document.querySelector('footer').classList.add('hidden');placeholder.classList.add('hidden');content.classList.remove('hidden');render();renderComparison();return;
     }catch{
       if(token!==siteLoadToken)return;
       questions=[];referenceCatalog={};contextCatalog={};content.classList.add('hidden');placeholder.textContent=`Could not load context for ${button.dataset.name}.`;placeholder.classList.remove('hidden');return;
@@ -95,12 +143,12 @@ async function selectSite(button){
     if(token!==siteLoadToken)return;
     questions=data;referenceCatalog=refs;contextCatalog=context;contextSheet='attributes';mettAnswerOptions=answerOptions;$('#referenceCount').textContent=Object.keys(referenceCatalog).length;reviews=loadReviews(activeSite);view='questions';group='All';searchText='';status='all';document.querySelector('.summary-strip').classList.remove('hidden');document.querySelector('footer').classList.remove('hidden');document.querySelectorAll('.filter').forEach(b=>b.classList.remove('hidden'));
     $('#search').value='';$('#statusFilter').value='all';document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.group==='All'));
-    placeholder.classList.add('hidden');content.classList.remove('hidden');render();
+    placeholder.classList.add('hidden');content.classList.remove('hidden');render();renderComparison();
   }catch{
     if(token!==siteLoadToken)return;
     questions=[];referenceCatalog={};$('#referenceCount').textContent='0';content.classList.add('hidden');placeholder.textContent=`Could not load ${button.dataset.name} review data.`;placeholder.classList.remove('hidden');
   }
 }
 document.querySelectorAll('.site-tab').forEach(button=>{button.tabIndex=button.getAttribute('aria-selected')==='true'?0:-1;button.addEventListener('click',()=>selectSite(button));button.addEventListener('keydown',event=>{const tabs=[...document.querySelectorAll('.site-tab')],i=tabs.indexOf(button);let next;if(event.key==='ArrowRight')next=(i+1)%tabs.length;else if(event.key==='ArrowLeft')next=(i-1+tabs.length)%tabs.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=tabs.length-1;else return;event.preventDefault();tabs[next].focus();selectSite(tabs[next])})});
-document.querySelectorAll('.context-sheet-tab').forEach(b=>b.addEventListener('click',()=>{contextSheet=b.dataset.sheet;renderContext()}));document.querySelectorAll('.view-tab').forEach(tab=>tab.addEventListener('click',()=>{view=tab.dataset.view;render()}));document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{const next=b.dataset.group,isSpecial=x=>['References','Context'].includes(x);if(isSpecial(group)!==isSpecial(next)){searchText='';$('#search').value=''}view='questions';group=next;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render()}));$('#search').addEventListener('input',e=>{searchText=e.target.value.toLowerCase().trim();render()});$('#statusFilter').addEventListener('change',e=>{status=e.target.value;render()});['exportTop','exportBottom'].forEach(id=>$('#'+id).addEventListener('click',exportReview));$('#importBtn').addEventListener('click',()=>$('#importFile').click());$('#compareBtn').addEventListener('click',()=>{$('#comparePanel').classList.toggle('hidden');renderComparison();if(!$('#comparePanel').classList.contains('hidden'))$('#comparePanel').scrollIntoView({behavior:'smooth',block:'start'})});$('#closeCompare').addEventListener('click',()=>$('#comparePanel').classList.add('hidden'));$('#importFile').addEventListener('change',e=>e.target.files[0]&&importReview(e.target.files[0]));$('#reviewerName').value=localStorage.getItem(STORAGE+'-name')||'';$('#reviewerAffiliation').value=localStorage.getItem(STORAGE+'-affiliation')||'';$('#reviewerName').addEventListener('input',e=>localStorage.setItem(STORAGE+'-name',e.target.value));$('#reviewerAffiliation').addEventListener('input',e=>localStorage.setItem(STORAGE+'-affiliation',e.target.value));
+document.querySelectorAll('.context-sheet-tab').forEach(b=>b.addEventListener('click',()=>{contextSheet=b.dataset.sheet;renderContext()}));document.querySelectorAll('.view-tab').forEach(tab=>tab.addEventListener('click',()=>{view=tab.dataset.view;render()}));document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{const next=b.dataset.group,isSpecial=x=>['References','Context'].includes(x);if(isSpecial(group)!==isSpecial(next)){searchText='';$('#search').value=''}view='questions';group=next;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render()}));$('#search').addEventListener('input',e=>{searchText=e.target.value.toLowerCase().trim();render()});$('#statusFilter').addEventListener('change',e=>{status=e.target.value;render()});['exportTop','exportBottom'].forEach(id=>$('#'+id).addEventListener('click',exportReview));$('#importBtn').addEventListener('click',()=>$('#importFile').click());$('#compareBtn').addEventListener('click',()=>{$('#comparePanel').classList.toggle('hidden');renderComparison();if(!$('#comparePanel').classList.contains('hidden'))$('#comparePanel').scrollIntoView({behavior:'smooth',block:'start'})});$('#closeCompare').addEventListener('click',()=>$('#comparePanel').classList.add('hidden'));$('#importFile').addEventListener('change',e=>{const file=e.target.files[0];e.target.value='';if(file)importReview(file)});$('#reviewerName').value=localStorage.getItem(STORAGE+'-name')||'';$('#reviewerAffiliation').value=localStorage.getItem(STORAGE+'-affiliation')||'';$('#reviewerName').addEventListener('input',e=>localStorage.setItem(STORAGE+'-name',e.target.value));$('#reviewerAffiliation').addEventListener('input',e=>localStorage.setItem(STORAGE+'-affiliation',e.target.value));
 selectSite(document.querySelector('.site-tab.active'));
