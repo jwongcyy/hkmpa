@@ -1,0 +1,1577 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Yan Chau Tong Marine Park · Ecological indicator module</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #f4f6f1;
+        color: #173e3e;
+        font: 16px/1.5 system-ui,sans-serif;
+      }
+
+      header {
+        background: #133f42;
+        color: white;
+        padding: 34px max(5%,calc((100vw - 1000px)/2));
+      }
+
+      header p {
+        margin: 0;
+        color: #c4e5de;
+      }
+
+      h1 {
+        font: clamp(2.25rem,5vw,3.8rem)/1.1 Georgia,serif;
+        margin: 12px 0;
+      }
+
+      main {
+        max-width: 1040px;
+        margin: auto;
+        padding: 25px 20px 45px;
+      }
+
+      h2 {
+        font: 1.8rem Georgia,serif;
+      }
+
+      h3 {
+        margin: 0;
+      }
+
+      section,
+      article {
+        background: #fff;
+        border: 1px solid #cad6cf;
+        border-radius: 10px;
+        padding: 18px;
+        margin: 12px 0;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 10px;
+      }
+
+      .cards details {
+        padding: 14px;
+        background: #e4efea;
+        border-radius: 8px;
+      }
+
+      .cards strong {
+        display: block;
+        font: 2rem Georgia,serif;
+      }
+
+      summary {
+        cursor: pointer;
+        font-weight: 650;
+      }
+
+      a {
+        color: #205f59;
+      }
+
+      small {
+        color: #48625e;
+      }
+
+      .target {
+        color: #69481a;
+      }
+
+      td,
+      th {
+        padding: 6px;
+        text-align: left;
+        border-bottom: 1px solid #dae2dc;
+      }
+
+      table {
+        width: 100%;
+        font-variant-numeric: tabular-nums;
+      }
+
+      caption {
+        text-align: left;
+        margin: 10px 0;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 2px 12px 2px 0;
+      }
+
+      @media (max-width:650px) {
+        .cards {
+          grid-template-columns: 1fr;
+        }
+        td,
+        th {
+          padding: 4px;
+          font-size: .85rem;
+        }
+      }
+
+      .chip {
+        display: inline-block;
+        margin-right: .55rem;
+      }
+
+      li {
+        margin: .3rem 0;
+      }
+
+      .cards details {
+        overflow-wrap: anywhere;
+      }
+
+      .cards ul {
+        padding-left: 1.1rem;
+      }
+
+      :target {
+        outline: 2px solid #9d733b;
+        outline-offset: 3px;
+      }
+
+      header h1 {
+        max-width: 1000px;
+      }
+
+      /* Reviewer aids */
+      html { scroll-padding-top: 56px; }
+      nav.top { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; background: #fff; border-bottom: 1px solid #cad6cf; padding: 8px max(20px, calc((100vw - 1000px) / 2)); }
+      nav.top a { margin: 0; padding: 4px 10px; border-radius: 999px; text-decoration: none; font-weight: 600; }
+      nav.top a:hover, nav.top a:focus-visible { background: #e4efea; }
+      nav.top button { margin-left: auto; font: inherit; font-size: .85rem; padding: 4px 12px; border: 1px solid #205f59; border-radius: 999px; background: #fff; color: #205f59; cursor: pointer; }
+      p.target { background: #f9f2e4; border-left: 4px solid #9d733b; border-radius: 4px; padding: 10px 12px; color: #4a3412; }
+      .badge { display: inline-block; padding: 1px 8px; border-radius: 999px; background: #7d5a1c; color: #fff; font-size: .75rem; font-weight: 650; }
+      .summary th, .summary td { vertical-align: top; }
+      .sig { display: inline-block; font-weight: 650; white-space: nowrap; color: #48625e; }
+      .sig.dn { color: #9a2f12; }
+      .sig.un { color: #7d5a1c; }
+      figure.chart { margin: 12px 0; }
+      figure.chart svg { display: block; width: 100%; max-width: 640px; height: auto; }
+      @media (max-width: 650px) {
+        .summary thead { position: absolute; left: -9999px; }
+        .summary tr { display: block; border-bottom: 2px solid #cad6cf; padding: 6px 0; }
+        .summary th, .summary td { display: block; border: 0; padding: 2px 4px; }
+        .summary td::before { content: attr(data-label) ": "; font-weight: 650; color: #48625e; }
+      }
+      @media print {
+        nav.top { display: none; }
+        header { background: none; color: #000; border-bottom: 2px solid #000; }
+        header p { color: #000; }
+        section, article { break-inside: avoid-page; }
+        a { color: inherit; }
+      }
+
+      .goal { background: #e4efea; border: 1px solid #b9d3c8; border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+      .goal h3 { margin: 0 0 6px; }
+      .goal p { margin: 6px 0; }
+      .goal dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 10px 0; }
+      .goal dt { font-weight: 650; }
+      .goal dd { margin: 0; }
+      @media (max-width: 650px) { .goal dl { grid-template-columns: 1fr; } .goal dd { margin-bottom: 6px; } }
+
+      .demo { background: #f9f2e4; border: 2px dashed #9d733b; border-radius: 10px; padding: 12px 16px; margin: 12px 0; }
+      .demo p { margin: 6px 0; }
+      .sig.ok { color: #1f6b3a; }
+    
+      /* Monitoring flow and linkage */
+      .flowbox { background: #fff; border: 1px solid #cad6cf; border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+      .flowbox h3 { margin: 14px 0 6px; font-size: 1rem; }
+      .strip { background: #f9f2e4; border-left: 4px solid #7d5a1c; border-radius: 4px; padding: 8px 12px; margin: 10px 0; font-size: .9rem; color: #4a3412; }
+      .stages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 26px; margin: 12px 0; }
+      .stage { position: relative; background: #f8faf7; border: 1px solid #cad6cf; border-top: 4px solid #205f59; border-radius: 8px; padding: 10px 12px; font-size: .88rem; line-height: 1.4; }
+      .stage:not(:last-child)::after { content: "→"; position: absolute; right: -22px; top: 50%; transform: translateY(-50%); color: #205f59; font-weight: 700; font-size: 1.2rem; }
+      .stage h3 { margin: 0 0 6px; font-size: 1rem; }
+      .step { border-top: 1px dashed #b9d3c8; padding: 8px 0 4px; }
+      .step:first-of-type { border-top: 0; padding-top: 0; }
+      .step p { margin: 3px 0; }
+      .eg { background: #e4efea; border-radius: 6px; padding: 3px 8px; }
+      .fw { display: inline-block; margin-left: 4px; padding: 0 7px; border-radius: 999px; background: var(--c); color: #fff; font-size: .7rem; font-weight: 700; vertical-align: 1px; }
+      .j { --c: #205f59; } .g { --c: #1d5a8a; } .m { --c: #7d5a1c; } .d { --c: #4a5a58; }
+      .linkage { font-size: .88rem; }
+      .linkage thead tr.band th { text-align: center; background: #133f42; color: #fff; border-left: 2px solid #fff; }
+      .linkage thead tr.band th:first-child { border-left: 0; }
+      .linkage tr.grp th { background: #e4efea; border-bottom: 1px solid #b9d3c8; padding: 8px 6px; }
+      .linkage tr.roll th { background: #f8faf7; border-bottom: 2px solid #b9d3c8; padding: 8px 6px; }
+      .linkage td, .linkage th { vertical-align: top; }
+      .gaps li { margin: .2rem 0; }
+      .linkage tr.note th { background: #f9f2e4; color: #4a3412; font-weight: 400; padding: 8px 6px; }
+      @media (max-width: 900px) {
+        .stages { grid-template-columns: 1fr; gap: 24px; }
+        .stage:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -24px; transform: translateX(-50%); }
+        .linkage thead tr.band { display: none; }
+      }
+      nav.top button + button { margin-left: 6px; }
+      @media print {
+        body { background: #fff; }
+        header, .badge, .fw, .stage, .linkage thead tr.band th, .linkage tr.grp th, .linkage tr.note th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        .stages, .stage, .cards details, .linkage tbody { break-inside: avoid; }
+        .stage:not(:last-child)::after { display: none; }
+      }
+      .stagehead { margin: 20px 0 4px; font-size: 1.05rem; }
+      .demo .stagehead { margin-top: 10px; }
+      .question-rating { display: block; margin: .2em 0 .2em 1em; font-size: .87em; font-weight: 500; color: #385750; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p>Hong Kong Marine Protected Areas / METT4-HK</p>
+      <h1>Ecological indicator module</h1>
+      <p>Yan Chau Tong Marine Park</p>
+    </header>
+    <nav class="top" aria-label="Page sections">
+      <a href="#overview">Overview</a>
+      <a href="#flow">Assessment</a>
+      <a href="#features">Features</a>
+      <a href="#questions">Questions evidence</a>
+      <button type="button" id="toggle-all">Expand all</button>
+      <button type="button" id="export-pdf">Export PDF</button>
+    </nav>
+    <main>
+      <h2 id="overview">Overview</h2>
+      <div class="flowbox">
+        <p>
+          <span class="fw m">METT</span> decides which values need objectives and where results are reported,
+          <span class="fw j">JNCC</span> supplies the feature, target and roll-up logic, and
+          <span class="fw g">GOOS</span> standardises what and how to measure. <i>*Threshold numbers below are proposed, using hard coral cover (YT-C) as an example.</i>
+        </p>
+        <p class="strip"><b>Start · METT</b> · Which park values need a measurable objective?
+        Objectives are not published (<a class="chip" href="#yctmp-q-2">Q2</a><a class="chip" href="#yctmp-q-HK-01">HK-01</a>).</p>
+        <div class="stages">
+        <div class="stage">
+          <h3>1 · Define what is protected</h3>
+          <div class="step j"><b>Feature</b> <span class="fw">JNCC</span><p>A habitat, species or assemblage the park protects. It is judged on several indicators and rolled up in stage 3. YT-C has <a href="#flow-YT-C">two indicators</a>: coral cover and genera.</p><p class="eg">e.g. Hard coral community (YT-C)</p></div>
+        </div>
+        <div class="stage">
+          <h3>2 · Set measurable targets and indicators</h3>
+          <div class="step j"><b>Target</b> <span class="fw">JNCC</span><p>The limit or range for one indicator, with a baseline and a date. Proposed here, not adopted.</p><p class="eg">e.g. Mean cover at or above 50%</p></div>
+          <div class="step g"><b>Indicator and method</b> <span class="fw">GOOS</span><p>What is measured and how: unit, method, site and frequency, using a GOOS variable where one exists. JNCC calls this an attribute with a measure.</p><p class="eg">e.g. % live hard coral cover, mean of Reef Check sites, annual</p></div>
+        </div>
+        <div class="stage">
+          <h3>3 · Report the result</h3>
+          <div class="step d"><b>Result</b> <span class="fw">Dashboard</span><p>The latest survey value, judged against the target: meets, below, or not yet testable.</p><p class="eg">e.g. 45.6% (3-survey mean), 4.4 points below</p></div>
+          <div class="step j"><b>Roll up</b> <span class="fw">JNCC</span><p>A feature is confirmed at target only when all of its indicators are met.</p><p class="eg">e.g. Not met, 0 of 2 indicators</p></div>
+        </div>
+        </div>
+        <p class="strip"><b>Report and adapt · METT</b> · Results feed condition and trend questions
+        (<a class="chip" href="#yctmp-q-35">Q35</a><a class="chip" href="#yctmp-q-38">Q38</a><a class="chip" href="#yctmp-q-HK-06">HK-06</a>).
+        Gaps set the next step. An indicator or target that does not fit the evidence goes back to stage 2 for revision.</p>
+      </div>
+      <h2 id="flow">Assessment summary</h2>
+      <h3 class="stagehead">1 · Define what is protected</h3>
+      <div class="goal">
+        <h3>Conservation goal and objectives</h3>
+        <p>
+          Yan Chau Tong Marine Park (about 680 ha, designated July 1996) is one of Hong Kong’s
+          statutory marine parks. Marine parks are created for conservation, education, scientific
+          study and recreation. This dashboard assesses the <b>conservation</b> goal and, as METT
+          asks, whether it is turned into measurable objectives.
+        </p>
+        <dl>
+          <dt>Ecological</dt>
+          <dd>
+            Maintain the extent and condition of the habitats AFCD identifies: mangrove, seagrass,
+            hard coral, and intertidal mudflat and rocky shore.
+          </dd>
+          <dt>Biodiversity</dt>
+          <dd>
+            Retain the species these habitats support, including true mangrove species, Japanese
+            eelgrass, hard coral, and the juvenile fish for which seagrass and mangrove are hotspots.
+          </dd>
+          <dt>Conservation</dt>
+          <dd>
+            Sustain the park’s fishery resources, which depend on mangrove and seagrass nursery
+            habitat.
+          </dd>
+          <dt>Objectives</dt>
+          <dd>
+            <b>Not published.</b> The public records reviewed do not set measurable site-level
+            objectives with indicators and timeframes (METT
+            <a class="chip" href="#yctmp-q-2">Q2</a> <a class="chip" href="#yctmp-q-HK-01">HK-01</a>).
+            The proposed targets below are one way to fill this gap.
+          </dd>
+        </dl>
+        <p>
+          <small>
+            Basis: purposes and values come from AFCD
+            (<a href="https://www.afcd.gov.hk/english/country/cou_lea/the_facts_mar.html">marine parks</a> ·
+            <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_des/cou_vis_mar_des_yan.html">park designation</a> ·
+            <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/Juvenile_Fish.pdf">juvenile fish study</a>).
+          </small>
+        </p>
+      </div>
+      <table class="summary">
+        <thead>
+          <tr><th>Feature</th><th>Goal served</th><th>Evidence signal</th><th>Proposed target</th><th>Next step</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" data-label="Feature"><a href="#YT-F">YT-F · Fisheries resources</a></th>
+            <td data-label="Goal served">Sustain fisheries resources and nursery function</td>
+            <td data-label="Evidence signal"><span class="sig ">– No trend</span> Surveys 2021–23 only</td>
+            <td data-label="Proposed target">Catch per unit effort and biomass within the 2021–23 baseline range</td>
+            <td data-label="Next step">Compile the AFCD survey baseline range</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Feature"><a href="#YT-G">YT-G · Seagrass beds</a></th>
+            <td data-label="Goal served">Protect nursery habitat and seagrass biodiversity</td>
+            <td data-label="Evidence signal"><span class="sig un">? Uncertain</span> About 2 ha of Japanese eelgrass meadow described; not detected in March 2022</td>
+            <td data-label="Proposed target">Present at the three recorded bed locations; no net loss of mapped extent after a 2027 survey</td>
+            <td data-label="Next step">Spring-tide survey and footprint map by 2027</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Feature"><a href="#YT-M">YT-M · Mangrove stands</a></th>
+            <td data-label="Goal served">Protect nursery habitat and mangrove species</td>
+            <td data-label="Evidence signal"><span class="sig ">● Baseline only</span> About 2.7 ha and 3 ha; survey dates unspecified</td>
+            <td data-label="Proposed target">At least 2.5 ha and 7 true species at each site; no net loss on repeat survey</td>
+            <td data-label="Next step">Repeat survey on the same mapped boundaries</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Feature"><a href="#YT-C">YT-C · Hard coral community</a></th>
+            <td data-label="Goal served">Maintain coral cover and diversity</td>
+            <td data-label="Evidence signal"><span class="sig dn">▼ Declining</span> Lai Chi Wo 58.8% to 32.8% (2021–25); Au Yue Tsui stable</td>
+            <td data-label="Proposed target">Mean cover of monitored sites at or above 50%; no loss of genera</td>
+            <td data-label="Next step">Continue annual Reef Check; add bleaching and disease records; map coral area</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Feature"><a href="#YT-I">YT-I · Intertidal mudflat and rocky shore</a></th>
+            <td data-label="Goal served">Maintain intertidal habitat and its community</td>
+            <td data-label="Evidence signal"><span class="sig ">○ No baseline</span> Habitat presence only</td>
+            <td data-label="Proposed target">Extent and community stable on fixed transects</td>
+            <td data-label="Next step">Set fixed transects and run a first survey</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="demo">
+        <span class="badge">Demonstration only</span>
+        <p></p>
+        <div class="cards">
+          <details><summary>Targets set<strong>5 of 5</strong><small>8 indicators defined</small></summary><p>All five features, as listed in the Overview: <a class="chip" href="#YT-F">YT-F</a><a class="chip" href="#YT-G">YT-G</a><a class="chip" href="#YT-M">YT-M</a><a class="chip" href="#YT-C">YT-C</a><a class="chip" href="#YT-I">YT-I</a></p></details>
+          <details><summary>Ready to assess<strong>3 of 5</strong><small>1 complete, 2 partial · 4 of 8 indicators testable</small></summary><h4>Complete</h4><p><a class="chip" href="#YT-M">YT-M</a> (2 of 2 indicators)</p><h4>Partial</h4><p><a class="chip" href="#YT-C">YT-C</a> (1 of 2 indicators) · <a class="chip" href="#YT-G">YT-G</a> (1 of 2 indicators)</p><h4>Not yet testable</h4><p><a class="chip" href="#YT-F">YT-F</a> <a class="chip" href="#YT-I">YT-I</a></p></details>
+          <details><summary>At target<strong>1 of 5</strong><small>2 of 8 indicators met</small></summary><h4>Confirmed at target</h4><p><a class="chip" href="#YT-M">YT-M</a> (2 of 2 indicators)</p><h4>Partly met</h4><p>None.</p><h4>Not met</h4><p><a class="chip" href="#YT-C">YT-C</a> (0 of 2 indicators) · <a class="chip" href="#YT-G">YT-G</a> (0 of 2 indicators)</p><h4>Undetermined</h4><p><a class="chip" href="#YT-F">YT-F</a> <a class="chip" href="#YT-I">YT-I</a></p></details>
+        </div>
+        <p>
+          <small>
+            A feature is confirmed at target only when all of its indicators are met. <i>e.g. Mangrove is confirmed because
+            both of its indicators are met; coral is not met because mean cover is below target and genera have no records.</i>
+          </small>
+        </p>
+        <table class="summary linkage">
+          <thead>
+            <tr class="band"><th colspan="3">2 · Set</th><th colspan="3">3 · Report</th></tr>
+            <tr><th>Indicator</th><th>Proposed target</th><th>Unit and method</th><th>Latest value</th><th>Result</th><th>Next step</th></tr>
+          </thead>
+        <tbody>
+          <tr class="grp" id="flow-YT-C"><th colspan="6"><small>1 · Feature</small> <a href="#YT-C">YT-C · Hard coral community</a></th></tr>
+          <tr>
+            <th scope="row" data-label="Indicator">Coral cover (mean of sites)</th>
+            <td data-label="Proposed target">At or above 50% (3-survey running mean)</td>
+            <td data-label="Unit and method">% live hard coral cover, mean of the sites surveyed<br><small>Reef Check fixed transects, annual · sites assumed representative · GOOS hard coral cover and composition</small></td>
+            <td data-label="Latest value">45.6% (3-survey mean); 38.8% in 2025</td>
+            <td data-label="Result"><span class="sig dn">✖ Below · 4.4 points under 50%</span></td>
+            <td data-label="Next step">Continue annual Reef Check at all sites; map coral area to test representativeness</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Indicator">Composition and health</th>
+            <td data-label="Proposed target">No coral composition data in the baseline survey</td>
+            <td data-label="Unit and method">Genera recorded per survey; bleaching and disease records<br><small>GOOS hard coral cover and composition</small></td>
+            <td data-label="Latest value">Reef Check reports the Coral Watch average health index reached 4.21 across 28 assessed sites; site-specific data are accessible through the global CoralWatch database (to be verified).</td>
+            <td data-label="Result"><span class="sig un">? Incomplete evidence</span></td>
+            <td data-label="Next step">Record genera at baseline; add bleaching and disease records</td>
+          </tr>
+          <tr class="note"><th colspan="6"><b>Coverage note</b> · Cover is the mean of the Reef Check sites surveyed each year, assumed to represent coral across the park. The reviewed records give no mapped coral area for the park, so the share of the park’s coral area that these sites represent is not known. Until coral area is mapped and the share represented is reported, treat the park mean as indicative.</th></tr>
+          <tr class="roll"><th colspan="6">Roll up · all indicators must be met: <span class="sig dn">Not met · 0 of 2 indicators</span></th></tr>
+        </tbody>
+        <tbody>
+          <tr class="grp" id="flow-YT-G"><th colspan="6"><small>1 · Feature</small> <a href="#YT-G">YT-G · Seagrass beds</a></th></tr>
+          <tr>
+            <th scope="row" data-label="Indicator">Eelgrass at recorded bed locations</th>
+            <td data-label="Proposed target">Present at the three recorded locations</td>
+            <td data-label="Unit and method">Presence or absence at each recorded bed<br><small>Spring-tide field check · GOOS seagrass cover and composition</small></td>
+            <td data-label="Latest value">Not detected, March 2022</td>
+            <td data-label="Result"><span class="sig dn">✖ Not met</span></td>
+            <td data-label="Next step">Spring-tide survey and footprint map by 2027</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Indicator">Eelgrass mapped extent</th>
+            <td data-label="Proposed target">No net loss of mapped extent after the 2027 survey</td>
+            <td data-label="Unit and method">Mapped footprint (ha)<br><small>Full spring-tide survey · GOOS seagrass cover and composition</small></td>
+            <td data-label="Latest value">No mapped value</td>
+            <td data-label="Result"><span class="sig un">? Awaiting 2027 survey</span></td>
+            <td data-label="Next step">Spring-tide survey and footprint map by 2027</td>
+          </tr>
+          <tr class="roll"><th colspan="6">Roll up · all indicators must be met: <span class="sig dn">Not met · 0 of 2 indicators</span></th></tr>
+        </tbody>
+        <tbody>
+          <tr class="grp" id="flow-YT-M"><th colspan="6"><small>1 · Feature</small> <a href="#YT-M">YT-M · Mangrove stands</a></th></tr>
+          <tr>
+            <th scope="row" data-label="Indicator">Mangrove area at each site</th>
+            <td data-label="Proposed target">At least 2.5 ha at each site; then no net loss</td>
+            <td data-label="Unit and method">Mapped mangrove area (ha) at Lai Chi Wo and Sam A<br><small>Repeat survey on the same mapped boundaries · GOOS mangrove cover and composition</small></td>
+            <td data-label="Latest value">2.7 ha and 3 ha; undated</td>
+            <td data-label="Result"><span class="sig ok">✔ Meets · undated record</span></td>
+            <td data-label="Next step">Repeat survey on the same mapped boundaries</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Indicator">True mangrove species at each site</th>
+            <td data-label="Proposed target">At least 7 species at each site</td>
+            <td data-label="Unit and method">Count of true mangrove species per site<br><small>Same survey · GOOS mangrove cover and composition</small></td>
+            <td data-label="Latest value">8 and 7; undated</td>
+            <td data-label="Result"><span class="sig ok">✔ Meets · undated record</span></td>
+            <td data-label="Next step">Repeat survey on the same mapped boundaries</td>
+          </tr>
+          <tr class="roll"><th colspan="6">Roll up · all indicators must be met: <span class="sig ok">Confirmed at target · 2 of 2 indicators (provisional)</span></th></tr>
+        </tbody>
+        <tbody>
+          <tr class="grp" id="flow-YT-I"><th colspan="6"><small>1 · Feature</small> <a href="#YT-I">YT-I · Intertidal mudflat and rocky shore</a></th></tr>
+          <tr>
+            <th scope="row" data-label="Indicator">Shore extent and community</th>
+            <td data-label="Proposed target">Extent stable; community within baseline variability</td>
+            <td data-label="Unit and method">Mapped extent; community on fixed transects; sediment grain size<br><small>GOOS macroalgal canopy and benthic invertebrate variables · JNCC littoral sediment guidance</small></td>
+            <td data-label="Latest value">No records</td>
+            <td data-label="Result"><span class="sig un">? No baseline</span></td>
+            <td data-label="Next step">Set fixed transects and run a first survey</td>
+          </tr>
+          <tr class="roll"><th colspan="6">Roll up · all indicators must be met: <span class="sig un">Undetermined · no baseline</span></th></tr>
+        </tbody>
+        <tbody>
+          <tr class="grp" id="flow-YT-F"><th colspan="6"><small>1 · Feature</small> <a href="#YT-F">YT-F · Fisheries resources</a></th></tr>
+          <tr>
+            <th scope="row" data-label="Indicator">Fisheries catch and biomass</th>
+            <td data-label="Proposed target">Within the 2021–23 baseline range for two consecutive years</td>
+            <td data-label="Unit and method">Catch per unit effort and biomass<br><small>AFCD quarterly fisheries-resource surveys · GOOS fish abundance and distribution</small></td>
+            <td data-label="Latest value">None after 2023</td>
+            <td data-label="Result"><span class="sig un">? Insufficient data</span></td>
+            <td data-label="Next step">Compile the AFCD survey baseline range</td>
+          </tr>
+          <tr class="roll"><th colspan="6">Roll up · all indicators must be met: <span class="sig un">Undetermined · insufficient data</span></th></tr>
+        </tbody>
+        </table>
+        <h3>Target wording with no indicator row yet</h3>
+        <ul class="gaps">
+          <li>YT-G: canopy cover and species composition held at first-survey levels on fixed transects.</li>
+          <li>YT-M: seedling recruitment present and dieback below an agreed threshold.</li>
+          <li>YT-I: sediment grain-size distribution stable; no new invasive species.</li>
+          <li>YT-F: species richness maintained; juvenile share kept; restocked species tracked separately.</li>
+        </ul>
+        <p><small>These elements are in the proposed targets but are not counted among the 8 indicators. Adding them would change the indicator counts and the feature roll-ups.</small></p>
+      </div>
+      <h2 id="features">Yan Chau Tong Marine Park</h2>
+      <article id="YT-F">
+        <small>YT-F · value</small>
+        <h3>Fisheries resources</h3>
+        <p><b>Monitoring chain</b> · <a class="chip" href="#flow-YT-F">indicators, targets and results</a></p>
+        <p><b>Adopted target</b> · Unverified in reviewed sources</p>
+        <p class="target">
+          <b>Proposed target</b> <span class="badge">Not adopted · for review</span><br>
+          Catch per unit effort and biomass not below the 2021–23 baseline range for
+          two consecutive years; species richness maintained; juvenile share kept to
+          preserve nursery function; restocked species tracked separately.<br>
+          <small>Basis: GOOS fish abundance and distribution variable; JNCC-style targets.</small>
+        </p>
+        <p>
+          <b>Selection source</b> · METT protected-area attributes. Rich fisheries resources;
+          mangrove and seagrass habitats provide nursery areas. AFCD reports Japanese eelgrass at
+          Lai Chi Wo and mangrove sites at Lai Chi Wo and Sam A.
+        </p>
+        <p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a>
+        </p>
+        <p><b>Ecological assessment</b> · <a class="chip" href="#yctmp-q-35">Q35</a></p>
+        <details>
+          <summary>Related METT and HK question evidence</summary>
+          <p>
+            <a class="chip" href="#yctmp-q-2">Q2</a> <a class="chip" href="#yctmp-q-HK-01">HK-01</a>
+            <a class="chip" href="#yctmp-q-3">Q3</a> <a class="chip" href="#yctmp-q-7">Q7</a>
+            <a class="chip" href="#yctmp-q-7c">Q7c</a> <a class="chip" href="#yctmp-q-8">Q8</a>
+            <a class="chip" href="#yctmp-q-HK-04">HK-04</a> <a class="chip" href="#yctmp-q-9">Q9</a>
+            <a class="chip" href="#yctmp-q-HK-05">HK-05</a>
+            <a class="chip" href="#yctmp-q-11">Q11</a>
+            <a class="chip" href="#yctmp-q-HK-09">HK-09</a>
+            <a class="chip" href="#yctmp-q-HK-12">HK-12</a>
+            <a class="chip" href="#yctmp-q-16">Q16</a> <a class="chip" href="#yctmp-q-17">Q17</a>
+            <a class="chip" href="#yctmp-q-19">Q19</a> <a class="chip" href="#yctmp-q-20">Q20</a>
+            <a class="chip" href="#yctmp-q-21">Q21</a> <a class="chip" href="#yctmp-q-22">Q22</a>
+            <a class="chip" href="#yctmp-q-HK-13">HK-13</a>
+            <a class="chip" href="#yctmp-q-26">Q26</a> <a class="chip" href="#yctmp-q-28">Q28</a>
+            <a class="chip" href="#yctmp-q-HK-14">HK-14</a>
+            <a class="chip" href="#yctmp-q-31">Q31</a> <a class="chip" href="#yctmp-q-31a">Q31a</a>
+            <a class="chip" href="#yctmp-q-31b">Q31b</a> <a class="chip" href="#yctmp-q-32">Q32</a>
+            <a class="chip" href="#yctmp-q-33">Q33</a> <a class="chip" href="#yctmp-q-35a">Q35a</a>
+            <a class="chip" href="#yctmp-q-35b">Q35b</a>
+            <a class="chip" href="#yctmp-q-35c">Q35c</a> <a class="chip" href="#yctmp-q-37">Q37</a>
+          </p>
+        </details>
+        <p>
+          Quarterly fisheries-resource surveys included the park in 2021–2023. The assessment
+          records a subsequent restocking trial. A five-year trend for an individual indicator
+          species remains unverified.
+        </p>
+        <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+        Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+        and the Marine Reserve (surveys conducted 2021–2023).</a> ·
+        <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+        Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+        Hong Kong.</a>
+      </article>
+      <article id="YT-G">
+        <small>YT-G · habitat</small>
+        <h3>Seagrass beds</h3>
+        <p><b>Monitoring chain</b> · <a class="chip" href="#flow-YT-G">indicators, targets and results</a></p>
+        <p><b>Adopted target</b> · Unverified in reviewed sources</p>
+        <p class="target">
+          <b>Proposed target</b> <span class="badge">Not adopted · for review</span><br>
+          Interim: eelgrass present at the three recorded bed locations. By 2027, a
+          full spring-tide survey with a mapped footprint; thereafter no net loss of
+          mapped extent, with canopy cover and species composition held at first-
+          survey levels on fixed transects. If beds are confirmed absent, a re-
+          establishment goal within 5 years.<br>
+          <small>Basis: GOOS seagrass cover and composition variable; JNCC-style targets.</small>
+        </p>
+        <p>
+          <b>Selection source</b> · METT protected-area attributes. Rich fisheries resources;
+          mangrove and seagrass habitats provide nursery areas. AFCD reports Japanese eelgrass at
+          Lai Chi Wo and mangrove sites at Lai Chi Wo and Sam A.
+        </p>
+        <p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a>
+        </p>
+        <p>
+          <b>Ecological assessment</b> ·
+          <a class="chip" href="#yctmp-q-35">Q35</a> <a class="chip" href="#yctmp-q-38">Q38</a>
+        </p>
+        <details>
+          <summary>Related METT and HK question evidence</summary>
+          <p>
+            <a class="chip" href="#yctmp-q-2">Q2</a> <a class="chip" href="#yctmp-q-HK-01">HK-01</a>
+            <a class="chip" href="#yctmp-q-5">Q5</a> <a class="chip" href="#yctmp-q-HK-02">HK-02</a>
+            <a class="chip" href="#yctmp-q-HK-05">HK-05</a>
+            <a class="chip" href="#yctmp-q-24">Q24</a> <a class="chip" href="#yctmp-q-34">Q34</a>
+          </p>
+        </details>
+        <p>
+          AFCD describes approximately 2 ha of Japanese eelgrass. The March 2022 Lai Chi Wo Pier
+          monitoring report records no seagrass detected during a two-day walk-through of three
+          previously identified bed locations and adjoining ground.
+        </p>
+        <details>
+          <summary>Evidence and interpretation</summary>
+          <p>
+            The AFCD description gives no measurement date. The pier survey recorded non-detection
+            and therefore did not proceed to a transect survey. Converting these records into
+            hectares lost would require comparable mapped footprints, dates and survey methods.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">AFCD
+          park ecology</a> ·
+          <a href="https://www.lcwtpc-ema.com/file/pdf/LCW_Monthly%20EM%26A%20Reports/LCW_Monthly%20EM%26A%20Rpt_Mar2022_Rev1.pdf#page=18">Pier
+          monitoring report, §2.2.1.8</a>
+        </details>
+      </article>
+      <article id="YT-M">
+        <small>YT-M · habitat</small>
+        <h3>Mangrove stands</h3>
+        <p><b>Monitoring chain</b> · <a class="chip" href="#flow-YT-M">indicators, targets and results</a></p>
+        <p><b>Adopted target</b> · Unverified in reviewed sources</p>
+        <p class="target">
+          <b>Proposed target</b> <span class="badge">Not adopted · for review</span><br>
+          At least 2.5 ha of mapped mangrove and at least 7 true mangrove species at
+          each of Lai Chi Wo and Sam A; thereafter no net loss on repeat surveys using
+          the same mapped boundaries; seedling recruitment present and dieback below
+          an agreed threshold.<br>
+          <small>Basis: GOOS mangrove cover and composition variable; JNCC-style targets.</small>
+        </p>
+        <p>
+          <b>Selection source</b> · METT protected-area attributes. Rich fisheries resources;
+          mangrove and seagrass habitats provide nursery areas. AFCD reports Japanese eelgrass at
+          Lai Chi Wo and mangrove sites at Lai Chi Wo and Sam A.
+        </p>
+        <p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a>
+        </p>
+        <p>
+          <b>Ecological assessment</b> ·
+          <a class="chip" href="#yctmp-q-35">Q35</a> <a class="chip" href="#yctmp-q-38">Q38</a>
+        </p>
+        <details>
+          <summary>Related METT and HK question evidence</summary>
+          <p>
+            <a class="chip" href="#yctmp-q-2">Q2</a> <a class="chip" href="#yctmp-q-HK-01">HK-01</a>
+            <a class="chip" href="#yctmp-q-5">Q5</a> <a class="chip" href="#yctmp-q-HK-02">HK-02</a>
+            <a class="chip" href="#yctmp-q-HK-05">HK-05</a>
+            <a class="chip" href="#yctmp-q-24">Q24</a> <a class="chip" href="#yctmp-q-25">Q25</a>
+            <a class="chip" href="#yctmp-q-34">Q34</a>
+          </p>
+        </details>
+        <p>
+          AFCD reports approximately 2.7 ha and eight true mangrove species at Lai Chi Wo, and 3 ha
+          and seven species at Sam A.
+        </p>
+        <details>
+          <summary>Evidence and interpretation</summary>
+          <p>
+            The figures describe two locations. The underlying survey dates are unspecified. A
+            repeat survey using the same mapped boundaries would support an assessment of change.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">AFCD
+          park ecology</a>
+        </details>
+      </article>
+      <article id="YT-C">
+        <small>YT-C · habitat</small>
+        <h3>Hard coral community</h3>
+        <p><b>Monitoring chain</b> · <a class="chip" href="#flow-YT-C">indicators, targets and results</a></p>
+        <p><b>Adopted target</b> · Unverified in reviewed sources</p>
+        <p class="target">
+          <b>Proposed target</b> <span class="badge">Not adopted · for review</span><br>
+          Mean hard coral cover across the monitored Reef Check sites (3-survey running mean) at or above 50%. No loss of genera present in the baseline survey. The sites are assumed to represent coral across the park.<br>
+          <small>Basis: GOOS coral cover and composition variable; JNCC-style targets.</small>
+        </p>
+        <p>
+          <b>Selection source</b> · METT-HK site evidence · HK-06. Published results. AFCD Reef
+          Check 2025, Figure 3, compares 2024 and 2025 hard coral cover at Lai Chi Wo and Au Yue
+          Tsui. Each pair of bars identifies a survey location in the park.
+        </p>
+        <p>
+          <a href="https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_cor/con_mar_cor_hkrc/files/Reef_Check_2025_Results_Summary_Eng.pdf#page=9">AFCD,
+          Hong Kong Reef Check 2025. Figure 3 compares hard coral cover by site in 2024 and
+          2025.</a>
+        </p>
+        <p>
+          <b>Ecological assessment</b> ·
+          <a class="chip" href="#yctmp-q-35">Q35</a> <a class="chip" href="#yctmp-q-38">Q38</a>
+        </p>
+        <details>
+          <summary>Related METT and HK question evidence</summary>
+          <p>
+            <a class="chip" href="#yctmp-q-HK-06">HK-06</a>
+            <a class="chip" href="#yctmp-q-HK-11">HK-11</a>
+          </p>
+        </details>
+        <p>
+          Lai Chi Wo fell from 58.8% to 32.8% hard coral cover, a decrease of 26.0 percentage points
+          over 2021–2025. Au Yue Tsui fluctuated between 51.3% and 56.6%. Sai Lau Kong entered the
+          survey in 2025.
+        </p>
+        <figure class="chart">
+          <svg viewBox="0 0 620 225" role="img" aria-labelledby="coral-t" font-size="12" font-family="system-ui,sans-serif" fill="#173e3e"><title id="coral-t">Hard coral cover by site, 2021 to 2025. Lai Chi Wo falls from 58.8% to 32.8%; Au Yue Tsui stays between 51.3% and 56.6%; Sai Lau Kong is 31.0% in 2025. The mean of the sites surveyed falls from 57.1% to 38.8%.</title><line x1="60" x2="470" y1="190.0" y2="190.0" stroke="#dae2dc"/><text x="52" y="194.0" text-anchor="end">0%</text><line x1="60" x2="470" y1="144.3" y2="144.3" stroke="#dae2dc"/><text x="52" y="148.3" text-anchor="end">20%</text><line x1="60" x2="470" y1="98.6" y2="98.6" stroke="#dae2dc"/><text x="52" y="102.6" text-anchor="end">40%</text><line x1="60" x2="470" y1="52.9" y2="52.9" stroke="#dae2dc"/><text x="52" y="56.9" text-anchor="end">60%</text><line x1="60" x2="470" y1="75.7" y2="75.7" stroke="#69481a" stroke-dasharray="5 4"/><text x="64" y="70.7" fill="#69481a">50%</text><text x="60.0" y="212" text-anchor="middle">2021</text><text x="162.5" y="212" text-anchor="middle">2022</text><text x="265.0" y="212" text-anchor="middle">2023</text><text x="367.5" y="212" text-anchor="middle">2024</text><text x="470.0" y="212" text-anchor="middle">2025</text><polyline points="60.0,55.6 162.5,69.3 265.0,84.4 367.5,94.2 470.0,115.0" fill="none" stroke="#a2441f" stroke-width="2.5"/><circle cx="60.0" cy="55.6" r="4.5" fill="#a2441f"/><circle cx="162.5" cy="69.3" r="4.5" fill="#a2441f"/><circle cx="265.0" cy="84.4" r="4.5" fill="#a2441f"/><circle cx="367.5" cy="94.2" r="4.5" fill="#a2441f"/><circle cx="470.0" cy="115.0" r="4.5" fill="#a2441f"/><polyline points="60.0,63.6 162.5,60.9 265.0,72.7 367.5,60.6 470.0,70.0" fill="none" stroke="#205f59" stroke-width="2.5"/><rect x="56.0" y="59.6" width="8" height="8" fill="#205f59"/><rect x="158.5" y="56.9" width="8" height="8" fill="#205f59"/><rect x="261.0" y="68.7" width="8" height="8" fill="#205f59"/><rect x="363.5" y="56.6" width="8" height="8" fill="#205f59"/><rect x="466.0" y="66.0" width="8" height="8" fill="#205f59"/><circle cx="470.0" cy="119.1" r="4.5" fill="#fff" stroke="#173e3e" stroke-width="2"/><text x="482" y="74.0" fill="#205f59">Au Yue Tsui 52.5%</text><text x="482" y="110.0" fill="#a2441f">Lai Chi Wo 32.8%</text><text x="482" y="132.1" fill="#173e3e">Sai Lau Kong 31.0%</text><polyline points="60.0,59.6 162.5,65.1 265.0,78.6 367.5,77.5 470.0,101.4" fill="none" stroke="#173e3e" stroke-width="2" stroke-dasharray="6 3"/><polygon points="60.0,54.6 65.0,59.6 60.0,64.6 55.0,59.6" fill="#173e3e"/><polygon points="162.5,60.099999999999994 167.5,65.1 162.5,70.1 157.5,65.1" fill="#173e3e"/><polygon points="265.0,73.6 270.0,78.6 265.0,83.6 260.0,78.6" fill="#173e3e"/><polygon points="367.5,72.5 372.5,77.5 367.5,82.5 362.5,77.5" fill="#173e3e"/><polygon points="470.0,96.4 475.0,101.4 470.0,106.4 465.0,101.4" fill="#173e3e"/><text x="482" y="96.0" fill="#173e3e" font-weight="700">Site mean 38.8%</text></svg>
+          <figcaption><small>Hard coral cover by site, % (AFCD Reef Check, 2021–2025). Dashed diamonds: mean of the sites surveyed. Horizontal dashed line: 50%, AFCD’s descriptive high-cover class, used as the proposed park-mean threshold but not adopted.</small></figcaption>
+        </figure>
+        <details open>
+          <summary>Evidence and interpretation</summary>
+          <table>
+            <caption>
+              Hard coral cover by site · AFCD Reef Check, Table 1 in each linked report
+            </caption>
+            <thead>
+              <tr>
+                <th>Survey</th>
+                <th>Lai Chi Wo</th>
+                <th>Au Yue Tsui</th>
+                <th>Sai Lau Kong</th>
+        <th>Mean of sites surveyed</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>
+                  <a href="https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_cor/con_mar_cor_hkrc/files/HKRC2021_Results_Summary_Eng_.pdf#page=6">2021</a>
+                </th>
+                <td>58.8%</td>
+                <td>55.3%</td>
+                <td>—</td>
+              <td>57.1%</td>
+        </tr>
+              <tr>
+                <th>
+                  <a href="https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_cor/con_mar_cor_hkrc/files/HKRC2022_Results_Summary_Eng_.pdf#page=6">2022</a>
+                </th>
+                <td>52.8%</td>
+                <td>56.5%</td>
+                <td>—</td>
+              <td>54.7%</td>
+        </tr>
+              <tr>
+                <th>
+                  <a href="https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_cor/con_mar_cor_hkrc/files/HKRC2023_Results_Summary_Eng_.pdf#page=7">2023</a>
+                </th>
+                <td>46.2%</td>
+                <td>51.3%</td>
+                <td>—</td>
+              <td>48.8%</td>
+        </tr>
+              <tr>
+                <th>
+                  <a href="https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_cor/con_mar_cor_hkrc/files/HKRC2024_Results_Summary_Eng_.pdf#page=7">2024</a>
+                </th>
+                <td>41.9%</td>
+                <td>56.6%</td>
+                <td>—</td>
+              <td>49.3%</td>
+        </tr>
+              <tr>
+                <th>
+                  <a href="https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_cor/con_mar_cor_hkrc/files/HKRC2025_Results_Summary_Eng_.pdf#page=7">2025</a>
+                </th>
+                <td>32.8%</td>
+                <td>52.5%</td>
+                <td>31.0%</td>
+              <td>38.8%</td>
+        </tr>
+            </tbody>
+          </table>
+          <p>
+          — Site added in 2025, which lowers the 2025 mean; the two returning sites average 42.7%. The mean assumes the sites represent coral across the park and can hide differences between sites: Lai Chi Wo fell 26.0 points while Au Yue Tsui stayed between 51.3% and 56.6%. Read site values alongside the mean. <b>Coverage:</b> the reviewed records give no mapped coral area for the park, so the share of the park’s coral area that these sites represent is not known. AFCD uses &gt;50% as a descriptive high-cover category; the reviewed records do not establish it as an adopted park target.
+        </p>
+        </details>
+      </article>
+      <article id="YT-I">
+        <small>YT-I · habitat</small>
+        <h3>Intertidal mudflat and rocky shore</h3>
+        <p><b>Monitoring chain</b> · <a class="chip" href="#flow-YT-I">indicators, targets and results</a></p>
+        <p><b>Adopted target</b> · Unverified in reviewed sources</p>
+        <p class="target">
+          <b>Proposed target</b> <span class="badge">Not adopted · for review</span><br>
+          Mapped extent stable; community composition on fixed transects within
+          baseline variability; sediment grain-size distribution stable; no new
+          invasive species. First survey needed to set the baseline.<br>
+          <small>Basis: GOOS macroalgal canopy and benthic invertebrate variables; JNCC littoral sediment guidance.</small>
+        </p>
+        <p>
+          <b>Selection source</b> · Supplementary habitat from AFCD site description. AFCD describes
+          mudflat and rocky shores in Double Haven.
+        </p>
+        <p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_des/cou_vis_mar_des_yan.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park — designation, boundary,
+          area and site information.</a>
+        </p>
+        <p>
+          <b>Ecological assessment</b> ·
+          <a class="chip" href="#yctmp-q-35">Q35</a> <a class="chip" href="#yctmp-q-38">Q38</a>
+        </p>
+        <p>
+          AFCD identifies shores ranging from mudflat to rocky shore. The evidence reviewed
+          establishes habitat presence.
+        </p>
+        <details>
+          <summary>Evidence and interpretation</summary>
+          <p>
+            The March 2022 project also records a walk-through of mudflat adjoining seagrass survey
+            areas. That survey addressed seagrass occurrence. A measure of the shore community
+            itself, such as repeated intertidal species counts on defined transects, is still needed
+            for this entry.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_des/cou_vis_mar_des_yan.html">AFCD
+          park description</a> ·
+          <a href="https://www.lcwtpc-ema.com/file/pdf/LCW_Monthly%20EM%26A%20Reports/LCW_Monthly%20EM%26A%20Rpt_Mar2022_Rev1.pdf#page=18">Pier
+          monitoring report</a>
+        </details>
+      </article>
+      <section id="questions">
+        <h3>Question evidence · Yan Chau Tong Marine Park</h3>
+        <p>Draft scores and data confidence are taken from the Yan Chau Tong assessment (<code>yctmp.json</code>), matched by question ID. Confidence describes the evidence supporting each question score.</p>
+        <p>
+          Ecological question links indicate where a feature contributes. Additional links open the
+          existing site assessment rationale. A link does not establish a score or a species trend.
+        </p>
+        <details id="yctmp-q-2">
+          <summary>
+            Q2 · Is management undertaken to achieve the objectives of the protected area?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD identifies mangroves and seagrass beds as nursery habitats and describes the park’s
+            rich fisheries resources. Mooring and fisheries controls address pressures on these
+            resources. These measures partly support conservation, but public information does not
+            show site-level objectives or routine assessment against them.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_des/cou_vis_mar_des_yan.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park — designation, boundary,
+          area and site information.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_pla/cou_vis_mar_pla_mpmp.html">Agriculture,
+          Fisheries and Conservation Department. Marine Parks Management — zoning, facilities and
+          links to site management plans.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a>
+        </details>
+        <details id="yctmp-q-HK-01">
+          <summary>HK-01 · Are objectives well-defined with measurable targets?
+            <small class="question-rating">Draft score 0 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD documents Yan Chau Tong’s mangrove and seagrass habitats, fisheries resources and
+            management controls. The available site and management materials do not specify
+            measurable conservation targets with indicators and timeframes.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_des/cou_vis_mar_des_yan.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park — designation, boundary,
+          area and site information.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_pla/cou_vis_mar_pla_mpmp.html">Agriculture,
+          Fisheries and Conservation Department. Marine Parks Management — zoning, facilities and
+          links to site management plans.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a>
+        </details>
+        <details id="yctmp-q-3">
+          <summary>
+            Q3 · Are appropriate regulations/controls in place to manage use and activities in
+            accordance with the management objectives of the protected area?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence High</small>
+          </summary>
+          <p>
+            Marine park regulations control fishing and other activities. Commercial fishing has
+            been prohibited in Yan Chau Tong since 1 April 2022; fishing may still be allowed under
+            specified permits for eligible local residents and fishers.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_pla/cou_vis_mar_pla_mpmp.html">Agriculture,
+          Fisheries and Conservation Department. Marine Parks Management — zoning, facilities and
+          links to site management plans.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a>
+        </details>
+        <details id="yctmp-q-5">
+          <summary>
+            Q5 · Is the protected area the right size and shape to protect species, habitats,
+            ecological processes and water catchments of key conservation concern?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            The approximately 680-hectare park is divided into two portions and includes mangroves
+            and seagrass. No site-specific assessment of whether its size and configuration maintain
+            ecological processes or connectivity.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_des/cou_vis_mar_des_yan.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park — designation, boundary,
+          area and site information.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a>
+        </details>
+        <details id="yctmp-q-HK-02">
+          <summary>HK-02 · Does the design include key habitats or buffer zones?
+            <small class="question-rating">Draft score 1 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD documents mangrove and seagrass habitats within the park. A formal assessment of
+            whether the design includes adequate buffers was not located.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_des/cou_vis_mar_des_yan.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park — designation, boundary,
+          area and site information.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a>
+        </details>
+        <details id="yctmp-q-7">
+          <summary>
+            Q7 · Is there a management plan or equivalent and is it being implemented?
+            <small class="question-rating">Draft score 1 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD publishes a site management plan and zoning information. Implementation is
+            evidenced by patrols, fisheries restrictions, quarterly water-quality monitoring and
+            fisheries-resource work; no public action-by-action implementation report.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_pla/cou_vis_mar_pla_mpmp.html">Agriculture,
+          Fisheries and Conservation Department. Marine Parks Management — zoning, facilities and
+          links to site management plans.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_wat.html">Agriculture,
+          Fisheries and Conservation Department. Water Quality Monitoring in Marine Parks and Marine
+          Reserve (quarterly monitoring and site results).</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a>
+        </details>
+        <details id="yctmp-q-7c">
+          <summary>Q7c · Monitoring results incorporated
+            <small class="question-rating">Draft score 0 / 1 · Data confidence Low</small>
+          </summary>
+          <p>
+            AFCD describes monitoring for the 2024 restocking trial and publishes fisheries-resource
+            survey results; public documentation does not show a formal process for incorporating
+            all monitoring results into periodic plan revisions.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a>
+        </details>
+        <details id="yctmp-q-8">
+          <summary>Q8 · Is there a regular work plan and is it being implemented?
+            <small class="question-rating">Draft score 0 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            No regular public site work plan or report measuring delivery against one was located.
+            Patrols, quarterly water-quality monitoring and the fish-restocking work are documented
+            as separate activities.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_wat.html">Agriculture,
+          Fisheries and Conservation Department. Water Quality Monitoring in Marine Parks and Marine
+          Reserve (quarterly monitoring and site results).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-HK-04">
+          <summary>
+            HK-04 · Do site records show that managers carry out recurring management work?
+            <small class="question-rating">Draft score 1 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD reports recurring patrols and quarterly water-quality monitoring at marine parks;
+            it also carried out fish restocking at Yan Chau Tong in 2024.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_wat.html">Agriculture,
+          Fisheries and Conservation Department. Water Quality Monitoring in Marine Parks and Marine
+          Reserve (quarterly monitoring and site results).</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-9">
+          <summary>Q9 · Do you have enough information to manage the area?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            Public information includes park ecology, quarterly water-quality results,
+            fisheries-resource survey findings and a restocking monitoring plan. However, a complete
+            site-level baseline and decision framework covering all key values was not identified.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_wat.html">Agriculture,
+          Fisheries and Conservation Department. Water Quality Monitoring in Marine Parks and Marine
+          Reserve (quarterly monitoring and site results).</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_11_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Proposed Marine Resources Enhancement Measures in Specified Marine Parks,
+          WP/CMPB/11/2024.</a>
+        </details>
+        <details id="yctmp-q-HK-05">
+          <summary>
+            HK-05 · Are key conservation values monitored under written protocols specifying sites,
+            methods, season and frequency?
+            <small class="question-rating">Draft score 1 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD identifies seagrass and mangroves as key Yan Chau Tong habitats and reports
+            fisheries-resource surveys at the park. Publicly available material does not specify a
+            complete set of site-level indicators, protocols and targets for all key values.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-HK-06">
+          <summary>
+            HK-06 · For a priority species or habitat at this site, are monitoring data publicly
+            available, or are findings publicly reported so that change can be tracked over time?
+            <small class="question-rating">Draft score 1 / 1 · Data confidence High</small>
+          </summary>
+          <p>
+            Published results. AFCD Reef Check 2025, Figure 3, compares 2024 and 2025 hard coral
+            cover at Lai Chi Wo and Au Yue Tsui. Each pair of bars identifies a survey location in
+            the park.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_cor/con_mar_cor_hkrc/files/Reef_Check_2025_Results_Summary_Eng.pdf#page=9">AFCD,
+          Hong Kong Reef Check 2025. Figure 3 compares hard coral cover by site in 2024 and
+          2025.</a>
+        </details>
+        <details id="yctmp-q-11">
+          <summary>
+            Q11 · Do the people involved in managing the protected area have the necessary knowledge
+            and skills?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD carries out patrols and monitoring and commissions fisheries-resource and
+            enhancement studies.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_11_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Proposed Marine Resources Enhancement Measures in Specified Marine Parks,
+          WP/CMPB/11/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-HK-09">
+          <summary>
+            HK-09 · Do site managers use scientific advice from tendered studies, expert groups or
+            research partnerships to inform management decisions?
+            <small class="question-rating">Draft score 1 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD commissioned a consultancy study to develop marine-resource enhancement
+            recommendations for Yan Chau Tong and other specified parks. For the 2024 restocking
+            trial it set out pre- and post-release monitoring and said it would review the trial
+            before deciding on next steps.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_11_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Proposed Marine Resources Enhancement Measures in Specified Marine Parks,
+          WP/CMPB/11/2024.</a>
+        </details>
+        <details id="yctmp-q-HK-11">
+          <summary>
+            HK-11 · Is there a partner or mechanism to secure additional funding for site management
+            or monitoring?
+            <small class="question-rating">Draft score 0 / 1 · Data confidence Low</small>
+          </summary>
+          <p>Commissioned studies for coral monitoring.</p>
+        </details>
+        <details id="yctmp-q-HK-12">
+          <summary>
+            HK-12 · Are staff or partners assigned, with written methods, to monitor at the planned
+            frequency?
+            <small class="question-rating">Draft score 1 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD planned at least six months of pre- and post-release monitoring for the Yan Chau
+            Tong fish-restocking trial. It also conducts quarterly water-quality monitoring in
+            marine parks.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_wat.html">Agriculture,
+          Fisheries and Conservation Department. Water Quality Monitoring in Marine Parks and Marine
+          Reserve (quarterly monitoring and site results).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a>
+        </details>
+        <details id="yctmp-q-16">
+          <summary>
+            Q16 · Can staff (i.e. those with responsibility for managing the site) enforce protected
+            area legislation and regulation?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD has statutory enforcement powers and reports marine-park patrols to monitor vessel
+            speed and illegal fishing or collection. Site-specific enforcement staffing, equipment
+            and case outcomes are not reported.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-17">
+          <summary>
+            Q17 · Are systems (e.g. patrols, permits, intelligence gathering etc) in place to
+            control access/resource use in the protected area?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            The system includes fishing permits and restrictions, vessel-speed controls, zoning,
+            markers and patrols. These provide a substantial access-control framework, although
+            public site-level enforcement outcome data are limited.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_pla/cou_vis_mar_pla_mpmp.html">Agriculture,
+          Fisheries and Conservation Department. Marine Parks Management — zoning, facilities and
+          links to site management plans.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-19">
+          <summary>
+            Q19 · Is there a programme of management-orientated survey and research work?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD commissioned quarterly fisheries-resource surveys in marine parks, including Yan
+            Chau Tong, from 2021 to 2023. It also commissioned a study of enhancement options and
+            carried out a 2024 restocking trial with planned before-and-after monitoring.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_11_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Proposed Marine Resources Enhancement Measures in Specified Marine Parks,
+          WP/CMPB/11/2024.</a>
+        </details>
+        <details id="yctmp-q-20">
+          <summary>
+            Q20 · Are management activities regularly monitored, evaluated and adapted?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            For the 2024 restocking trial, AFCD planned at least six months of monitoring before and
+            after release and said it would review the outcome before deciding on further
+            arrangements. This is a defined evaluation step, though a broader routine
+            adaptive-management cycle is not documented.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a>
+        </details>
+        <details id="yctmp-q-21">
+          <summary>Q21 · Is active resource management being undertaken?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD reports the 2024 release of about 36,000 native fish fingerlings in two exercises,
+            including at Yan Chau Tong, and notes that commercial fishing is prohibited there.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a>
+        </details>
+        <details id="yctmp-q-22">
+          <summary>
+            Q22 · Is the protected area consciously managed to adapt to climate change?
+            <small class="question-rating">Draft score 0 / 3 · Data confidence Low</small>
+          </summary>
+          <p>
+            The reviewed sources describe marine monitoring and fisheries management in Yan Chau
+            Tong but do not identify site-specific climate-adaptation measures. Monitoring alone
+            does not demonstrate climate adaptation.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-24">
+          <summary>Q24 · Does management consider ecosystem service provision?
+            <small class="question-rating">Draft score 1 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD describes the nursery, shelter and coastal-soil functions of the park’s seagrass
+            and mangroves, but unsure how management decisions explicitly account for ecosystem
+            services.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a>
+        </details>
+        <details id="yctmp-q-25">
+          <summary>
+            Q25 · Is there a planned education programme linked to the management needs?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD lists school education on Yan Chau Tong and mangrove ecology, with content
+            introducing the park and conservation work. Public evidence of measured learning
+            outcomes or links to management priorities was not located.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_edu/cou_vis_mar_edu_sep.html">Agriculture,
+          Fisheries and Conservation Department. Education and Publicity — school activities,
+          including Mangrove Ecology in Yan Chau Tong Marine Park.</a>
+        </details>
+        <details id="yctmp-q-HK-13">
+          <summary>
+            HK-13 · Does management track participation by activity, site and target audience?
+            <small class="question-rating">Draft score 0 / 1 · Data confidence Low</small>
+          </summary>
+          <p>
+            AFCD documents public participation in 2024–2025 restocking and education activities,
+            but does not report a site-by-site breakdown of participation by activity and target
+            group.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_edu/cou_vis_mar_edu_sep.html">Agriculture,
+          Fisheries and Conservation Department. Education and Publicity — school activities,
+          including Mangrove Ecology in Yan Chau Tong Marine Park.</a>
+        </details>
+        <details id="yctmp-q-26">
+          <summary>
+            Q26 · Is there co-operation with neighbouring land/sea State and commercial users?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD consulted fishermen’s organisations and religious groups about public participation
+            in restocking, and reports coordination across Mirs Bay with other government and
+            mainland bodies. This demonstrates some cooperation, but not a standing site-level
+            partnership arrangement.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_11_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Proposed Marine Resources Enhancement Measures in Specified Marine Parks,
+          WP/CMPB/11/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-28">
+          <summary>
+            Q28 · If fees (i.e. entry fees or fines) are applied, do they help protected area
+            management?
+            <small class="question-rating">Draft score 0 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            No Yan Chau Tong entry fee or public revenue stream for park management was identified.
+            Fishing permits and restrictions are described in AFCD’s fisheries-management
+            information.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a>
+        </details>
+        <details id="yctmp-q-HK-14">
+          <summary>
+            HK-14 · Are visitor or recreational-use limits set to manage pressure on natural values,
+            and is use monitored against them?
+            <small class="question-rating">Draft score 0 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            Fishing and vessel activities are regulated, but no site-specific ecological
+            carrying-capacity limit for general visitor or recreational use, with monitoring against
+            it, was identified.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_pla/cou_vis_mar_pla_mpmp.html">Agriculture,
+          Fisheries and Conservation Department. Marine Parks Management — zoning, facilities and
+          links to site management plans.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a>
+        </details>
+        <details id="yctmp-q-31">
+          <summary>
+            Q31 · Do local communities living in or near the protected area have input to management
+            decisions?
+            <small class="question-rating">Draft score 1 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD consulted fishermen’s organisations and religious groups about public participation
+            in fish restocking at Yan Chau Tong. This is evidence of some input on a specific
+            activity, not a continuing community role in park governance.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a>
+        </details>
+        <details id="yctmp-q-31a">
+          <summary>Q31a · Communication and trust
+            <small class="question-rating">Draft score 0 / 1 · Data confidence Low</small>
+          </summary>
+          <p>
+            The restocking paper records consultation with fishermen’s organisations and religious
+            groups, but does not assess ongoing communication quality or trust.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a>
+        </details>
+        <details id="yctmp-q-31b">
+          <summary>Q31b · Community programmes
+            <small class="question-rating">Draft score 0 / 1 · Data confidence Low</small>
+          </summary>
+          <p>
+            AFCD documents a public restocking event and education activities, but ongoing community
+            programme linked to shared management is not identified.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_edu/cou_vis_mar_edu_sep.html">Agriculture,
+          Fisheries and Conservation Department. Education and Publicity — school activities,
+          including Mangrove Ecology in Yan Chau Tong Marine Park.</a>
+        </details>
+        <details id="yctmp-q-32">
+          <summary>
+            Q32 · Is the protected area providing sustained livelihood benefits to local communities
+            and/or Indigenous people, e.g. income, employment, payment for ecosystem services?
+            <small class="question-rating">Draft score 0 / 3 · Data confidence Low</small>
+          </summary>
+          <p>
+            Public participation in restocking and fisheries activity are documented, but no benefit
+            is demonstrated.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a> ·
+          <a href="https://cco.gov.hk/en/project-sites/lai-chi-wo">Countryside Conservation Office.
+          Lai Chi Wo project site description and conservation activities.</a>
+        </details>
+        <details id="yctmp-q-33">
+          <summary>
+            Q33 · Are the threats to the main values of the protected area being effectively
+            addressed?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Medium</small>
+          </summary>
+          <p>
+            Commercial fishing has been prohibited since 2022, AFCD conducts patrols, and fisheries
+            enhancement and monitoring have been undertaken. There is evidence that shows action on
+            fisheries pressure, but does not establish that all major threats are effectively
+            controlled.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-34">
+          <summary>
+            Q34 · Have the requirements for functional connectivity have been assessed and
+            implemented?
+            <small class="question-rating">Draft score 0 / 3 · Data confidence Low</small>
+          </summary>
+          <p>
+            The park contains mangrove and seagrass habitats and lies within the wider Mirs Bay
+            landscape, but no assessment of ecological connectivity or management actions to
+            maintain it was identified.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_des/cou_vis_mar_des_yan.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park — designation, boundary,
+          area and site information.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-35">
+          <summary>
+            Q35 · What is the condition of the important natural values of the protected area as
+            compared to when it was first designated?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Low</small>
+          </summary>
+          <p>
+            AFCD’s 2021–2023 fisheries-resource surveys included Yan Chau Tong and compared
+            marine-park results with reference sites. The published summary reports generally higher
+            fish biomass and abundance across eastern Hong Kong parks, but does not establish
+            condition across all key values relative to the park’s 1996 designation. Overall
+            condition against the designation baseline cannot be assessed.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a>
+        </details>
+        <details id="yctmp-q-35a">
+          <summary>Q35a · Monitoring
+            <small class="question-rating">Draft score 1 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD reports quarterly fisheries-resource surveys from 2021 to 2023 and monitoring
+            associated with the 2024 restocking trial. These are documented surveys, although the
+            public material does not demonstrate a long-term monitoring series for all key features.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-35b">
+          <summary>Q35b · Management programmes
+            <small class="question-rating">Draft score 1 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD has undertaken fisheries-resource enhancement, including the Yan Chau Tong
+            restocking trial, and commissioned recommendations for marine-resource enhancement.
+            Evidence of active programmes for other important habitats is limited.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_7_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Fish Restocking in Yan Chau Tong Marine Park, WP/CMPB/7/2024.</a> ·
+          <a href="https://www.afcd.gov.hk/english/fisheries/fish_cap/fish_cap_con/restocking/restocking2024.html">Agriculture,
+          Fisheries and Conservation Department. (2024). Restocking Exercises in Northeast Waters of
+          Hong Kong.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP_CMPB_11_2024_Eng.pdf">Agriculture,
+          Fisheries and Conservation Department. (2024). Summary Report of the Marine Parks
+          Committee: Proposed Marine Resources Enhancement Measures in Specified Marine Parks,
+          WP/CMPB/11/2024.</a>
+        </details>
+        <details id="yctmp-q-35c">
+          <summary>Q35c · Routine management
+            <small class="question-rating">Draft score 1 / 1 · Data confidence Medium</small>
+          </summary>
+          <p>
+            AFCD reports patrols, quarterly water-quality monitoring and fisheries controls. Public
+            evidence of routine management actions for all key habitats is limited.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_pla/cou_vis_mar_pla_mpmp.html">Agriculture,
+          Fisheries and Conservation Department. Marine Parks Management — zoning, facilities and
+          links to site management plans.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mpp/fisheries_management.html">Agriculture,
+          Fisheries and Conservation Department. Fisheries Management in Marine Parks and Marine
+          Reserve.</a> ·
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_wat.html">Agriculture,
+          Fisheries and Conservation Department. Water Quality Monitoring in Marine Parks and Marine
+          Reserve (quarterly monitoring and site results).</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+        <details id="yctmp-q-37">
+          <summary>
+            Q37 · Has the status of key indicator species changed over the last 5 years?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Low</small>
+          </summary>
+          <p>
+            AFCD published fisheries-resource survey results for Yan Chau Tong based on quarterly
+            work from 2021 to 2023, but the public summary does not establish a five-year trend in
+            key indicator species.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/files/AFCD-FishStory2025-ENG.pdf">Agriculture,
+          Fisheries and Conservation Department. (2025). Fisheries resources surveys at Marine Parks
+          and the Marine Reserve (surveys conducted 2021–2023).</a>
+        </details>
+        <details id="yctmp-q-38">
+          <summary>Q38 · Has the status of habitats changed over the last 5 years?
+            <small class="question-rating">Draft score 2 / 3 · Data confidence Low</small>
+          </summary>
+          <p>
+            AFCD describes Yan Chau Tong’s mangrove and seagrass habitats, but there is no five-year
+            trends in habitat extent or condition.
+          </p>
+          <a href="https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar_mon/cou_vis_mar_mon_eco_yct.html">Agriculture,
+          Fisheries and Conservation Department. Yan Chau Tong Marine Park ecology — seagrass and
+          mangrove habitats.</a> ·
+          <a href="https://www.afcd.gov.hk/english/aboutus/abt_adv/files/WP-CMPB-1-2026%28Eng%29.pdf">Agriculture,
+          Fisheries and Conservation Department. (2026). Mirs Bay in Hong Kong Selected as
+          “Outstanding Example of Beautiful Bays”, WP/CMPB/1/2026.</a>
+        </details>
+      </section>
+    </main>
+    <script>
+      (function () {
+        var all = function () { return document.querySelectorAll('details'); };
+        var btn = document.getElementById('toggle-all');
+        function openTarget() {
+          var e = location.hash ? document.getElementById(location.hash.slice(1)) : null;
+          for (; e; e = e.parentElement) if (e.tagName === 'DETAILS') e.open = true;
+        }
+        addEventListener('hashchange', openTarget);
+        openTarget();
+        document.getElementById('export-pdf').addEventListener('click', function () { window.print(); });
+        btn.addEventListener('click', function () {
+          var open = btn.textContent === 'Expand all';
+          all().forEach(function (d) { d.open = open; });
+          btn.textContent = open ? 'Collapse all' : 'Expand all';
+        });
+        addEventListener('beforeprint', function () { all().forEach(function (d) { d.open = true; }); });
+      })();
+    </script>
+  </body>
+</html>
