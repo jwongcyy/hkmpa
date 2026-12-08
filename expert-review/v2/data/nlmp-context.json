@@ -1,0 +1,53 @@
+{
+  "attributes": [
+    {
+      "field": "Name of protected area",
+      "value": "North Lantau Marine Park",
+      "notes": "",
+      "references": "1"
+    },
+    {
+      "field": "Designation",
+      "value": "Marine park",
+      "notes": "",
+      "references": "1"
+    },
+    {
+      "field": "Date of designation",
+      "value": "November 2024",
+      "notes": "As stated on the AFCD site.",
+      "references": "1"
+    },
+    {
+      "field": "Area",
+      "value": "About 2,400 hectares",
+      "notes": "Approximate area; check the gazette map and explanatory material for the legal boundary.",
+      "references": "1"
+    },
+    {
+      "field": "Management authority",
+      "value": "Agriculture, Fisheries and Conservation Department (AFCD)",
+      "notes": "The Director of Agriculture, Fisheries and Conservation is the statutory Country and Marine Parks Authority.",
+      "references": "2"
+    },
+    {
+      "field": "Ecological setting and conservation values",
+      "value": "Chinese white dolphin habitat and nursery grounds for fish and shellfish in western waters affected by Pearl River runoff.",
+      "notes": "Official summary; values do not imply a quantified condition trend.",
+      "references": "4"
+    },
+    {
+      "field": "Fisheries / activity controls",
+      "value": "Eligible registered local fishing vessels may apply for permits.",
+      "notes": "Summarizes the general fisheries system and site-specific zoning available in AFCD sources.",
+      "references": "2,3"
+    },
+    {
+      "field": "Spatial context",
+      "value": "Links with Sha Chau and Lung Kwu Chau and The Brothers Marine Parks to form an approximately 4,570-hectare MPA matrix; contiguous with the Guangdong Pearl River Estuary Chinese White Dolphin National Nature Reserve.",
+      "notes": "Site context only; not an effectiveness score or threat rating.",
+      "references": "1,2"
+    }
+  ],
+  "threats": []
+}

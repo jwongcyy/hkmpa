@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d493f"><title>Version 2 &middot; HKMPA · External review</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="header-main"><div class="brand"><span class="brand-mark">MPA</span><div><strong>Hong Kong Marine Protected Areas Management Effectiveness Assessment</strong><small>External scoring review</small></div></div><div class="top-actions"><button id="compareBtn" class="button button-light">Compare reviews <span id="peerCount">0</span></button><button id="exportTop" class="button button-light">Export review</button></div></div></header>
+<main>
+<section class="intro"><p class="eyebrow">REVIEW WORKSPACE</p><h1>Version 2 &middot; Review each question.<br><em>Compare the evidence.</em></h1><ul class="lede">
+<li>Record an independent score, flag wording or scoring concerns, and suggest changes.</li>
+<li>The draft score and evidence are available for comparison inside each question.</li>
+<li>You can track your progress by switching between “Reviewed” and “Not Reviewed” statuses.</li>
+<li>When you finish, click “Export review” to download responses from every site you reviewed, then email the file to the assessment coordinator.</li>
+</ul>
+<div class="reviewer-card"><label><span>Reviewer name <span class="required-mark" aria-hidden="true">*</span></span><input id="reviewerName" placeholder=" " required aria-required="true"></label><label>Affiliation <input id="reviewerAffiliation" placeholder=" "></label><span class="save-state" id="saveState">Saved in this browser</span></div>
+</section>
+<div class="view-tabs-strip"><div class="view-tabs" role="tablist" aria-label="Review view"><button class="view-tab active" type="button" role="tab" data-view="questions" aria-selected="true" aria-controls="questionWorkspace">Questions</button><button class="view-tab" type="button" role="tab" data-view="summary" aria-selected="false" aria-controls="scoreSummaryPanel">Summary</button></div></div>
+<div class="site-tab-strip"><nav class="site-tabs" role="tablist" aria-label="Protected area review sites">
+<button class="site-tab active" type="button" role="tab" data-site="MPNR" data-name="Mai Po Nature Reserve" aria-label="Mai Po Nature Reserve" aria-selected="true" aria-controls="siteContent"><span class="site-code">MPNR</span><span class="site-name">Mai Po Nature Reserve</span></button>
+<button class="site-tab" type="button" role="tab" data-site="CDMR" data-name="Cape d'Aguilar Marine Reserve" aria-label="Cape d'Aguilar Marine Reserve" aria-selected="false" aria-controls="siteContent">CDMR</button>
+<button class="site-tab" type="button" role="tab" data-site="HHWMP" data-name="Hoi Hai Wan Marine Park" aria-label="Hoi Hai Wan Marine Park" aria-selected="false" aria-controls="siteContent">HHWMP</button>
+<button class="site-tab" type="button" role="tab" data-site="YCTMP" data-name="Yan Chau Tong Marine Park" aria-label="Yan Chau Tong Marine Park" aria-selected="false" aria-controls="siteContent">YCTMP</button>
+<button class="site-tab" type="button" role="tab" data-site="TPCMP" data-name="Tung Ping Chau Marine Park" aria-label="Tung Ping Chau Marine Park" aria-selected="false" aria-controls="siteContent">TPCMP</button>
+<button class="site-tab" type="button" role="tab" data-site="SCLKCMP" data-name="Sha Chau &amp; Lung Kwu Chau Marine Park" aria-label="Sha Chau and Lung Kwu Chau Marine Park" aria-selected="false" aria-controls="siteContent">SCLKCMP</button>
+<button class="site-tab" type="button" role="tab" data-site="BMP" data-name="The Brothers Marine Park" aria-label="The Brothers Marine Park" aria-selected="false" aria-controls="siteContent">BMP</button>
+<button class="site-tab" type="button" role="tab" data-site="SWLMP" data-name="Southwest Lantau Marine Park" aria-label="Southwest Lantau Marine Park" aria-selected="false" aria-controls="siteContent">SWLMP</button>
+<button class="site-tab" type="button" role="tab" data-site="SLMP" data-name="South Lantau Marine Park" aria-label="South Lantau Marine Park" aria-selected="false" aria-controls="siteContent">SLMP</button>
+<button class="site-tab" type="button" role="tab" data-site="NLMP" data-name="North Lantau Marine Park" aria-label="North Lantau Marine Park" aria-selected="false" aria-controls="siteContent">NLMP</button>
+ </nav></div>
+<section id="sitePlaceholder" class="site-placeholder hidden" role="status" aria-live="polite"></section>
+<div id="siteContent">
+<div class="summary-strip"><div><b id="reviewedCount">0</b><span>reviewed</span></div><div><b>57</b><span>active questions</span></div><div><b id="flaggedCount">0</b><span>flagged</span></div><div><b id="changedCount">0</b><span>score differences</span></div></div>
+<section class="toolbar"><div id="questionWorkspace"><div class="filters" role="tablist" aria-label="Question groups, context and information sources"><button class="filter active" data-group="All">All <span>57 active</span></button><button class="filter" data-group="Core">Core <span>38</span></button><button class="filter" data-group="Additional point">Additional <span>12</span></button><button class="filter" data-group="Hong Kong add-on">HK add-ons <span>7 active</span></button><button class="filter" data-group="Context" aria-controls="contextPanel">Context</button><button class="filter" data-group="References" aria-controls="referencePanel">Information sources <span id="referenceCount">0</span></button></div>
+<div class="search-row"><input id="search" type="search" placeholder="Search question, evidence or ID…" aria-label="Search"><select id="statusFilter" aria-label="Filter by review status"><option value="all">All review statuses</option><option value="unreviewed">Not reviewed</option><option value="flagged">Flagged</option><option value="changed">Score differs</option><option value="reviewed">Reviewed</option></select></div></div></section>
+<section id="referencePanel" class="reference-panel hidden" aria-live="polite"><h2>Information sources</h2><div id="referenceList"></div></section>
+<section id="contextPanel" class="context-panel hidden" aria-live="polite"><div class="context-heading"><div><p class="eyebrow">SITE INFORMATION</p><h2>Context</h2></div><div class="context-sheets" role="tablist" aria-label="Context sheets"><button class="context-sheet-tab active" type="button" role="tab" data-sheet="attributes" aria-selected="true">MPA attributes</button><button class="context-sheet-tab" type="button" role="tab" data-sheet="threats" aria-selected="false">Detailed assessment of threats</button></div></div><div id="contextContent"></div></section>
+<section id="scoreSummaryPanel" class="score-summary-panel hidden" aria-live="polite"><div class="score-summary-heading"><div class="summary-title-row"><div><p class="eyebrow">ASSESSMENT OVERVIEW</p><h2>Summary by WCPA element</h2></div><button type="button" id="exportSiteComparison" class="button button-outline" disabled>Export site comparison (.xlsx)</button></div><p>Each axis shows points earned as a percentage of the points available on scored questions. Your saved scores in this browser take precedence over the current draft. Recorded zeros count. Retired items, blanks and “Can’t assess” responses are excluded. Mai Po provides the dashed benchmark.</p><p class="summary-note"><strong>Note:</strong> Adapted from Hockings et al. (2006). Context establishes the baseline status of the site through a primarily descriptive characterization of conservation values and a qualitative or semi-quantitative assessment of threats and pressures.</p></div><div class="score-summary-legend"><span><i class="summary-swatch" style="--swatch:#0072B2"></i>MPNR</span><span><i class="summary-swatch" style="--swatch:#D55E00"></i>CDMR</span><span><i class="summary-swatch" style="--swatch:#E69F00"></i>Eastern marine parks</span><span><i class="summary-swatch" style="--swatch:#CC79A7"></i>Western marine parks</span><span><i class="summary-dash"></i>MPNR benchmark</span><span>Scale: 0–100%, rings every 25%</span></div><div id="scoreSummaryContent" class="score-summary-content"><div class="compare-empty">Choose “Summary” to load current draft scores.</div></div></section>
+<section id="comparePanel" class="compare-panel hidden"><div class="compare-heading"><div><p class="eyebrow">FACILITATOR VIEW</p><h2>Compare imported reviews · <span id="compareSite">MPNR</span></h2><p>Review score differences, issue flags, and comments across the files you imported into this browser.</p></div><button id="closeCompare" class="button button-outline">Close</button></div><fieldset id="reviewControls"><legend>Manage imported reviews</legend><div id="reviewChoices"></div><button id="selectImports" type="button" class="button button-outline">Select all for this site</button> <button id="clearSelected" type="button" class="button button-outline" disabled>Clear selected</button></fieldset><div id="compareContent"></div></section>
+<section id="questionList" class="question-list" aria-live="polite"></section>
+<div id="empty" class="empty hidden">No questions match. Clear the search or choose another group.</div>
+<footer><span>Reviewer responses are saved in this browser only.</span><div><button id="importBtn" class="button button-outline">Import review file</button><button id="exportBottom" class="button button-primary">Download review</button><input id="importFile" type="file" accept=".json,application/json" hidden></div></footer>
+</div>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="vendor/jszip.min.js"></script>
+<script src="comparison-export.js"></script>
+<script src="app.js?v=hk01-target-1"></script>
+</body></html>

@@ -1,0 +1,53 @@
+{
+  "attributes": [
+    {
+      "field": "Name of protected area",
+      "value": "Sha Chau and Lung Kwu Chau Marine Park",
+      "notes": "",
+      "references": "13"
+    },
+    {
+      "field": "Designation",
+      "value": "Marine park",
+      "notes": "",
+      "references": "13"
+    },
+    {
+      "field": "Date of designation",
+      "value": "November 1996",
+      "notes": "As stated on the AFCD site.",
+      "references": "13"
+    },
+    {
+      "field": "Area",
+      "value": "About 1,200 hectares",
+      "notes": "Approximate area; check the gazette map and explanatory material for the legal boundary.",
+      "references": "13"
+    },
+    {
+      "field": "Management authority",
+      "value": "Agriculture, Fisheries and Conservation Department (AFCD)",
+      "notes": "The Director of Agriculture, Fisheries and Conservation is the statutory Country and Marine Parks Authority.",
+      "references": "11"
+    },
+    {
+      "field": "Ecological setting and conservation values",
+      "value": "Western waters influenced by Pearl River freshwater runoff, organic matter and sediment. Important habitat and feeding ground for Chinese white dolphins; Pak Chau (Tree Island) is a wintering cormorant roost.",
+      "notes": "Official summary; values do not imply a quantified condition trend.",
+      "references": "13"
+    },
+    {
+      "field": "Fisheries / activity controls",
+      "value": "Commercial fishing is banned.",
+      "notes": "Summarizes the general fisheries system and site-specific zoning available in AFCD sources.",
+      "references": "11,12"
+    },
+    {
+      "field": "Spatial context",
+      "value": "Lung Kwu Chau, Tree Island and Sha Chau are also designated as an SSSI (since 1979).",
+      "notes": "Site context only; not an effectiveness score or threat rating.",
+      "references": "13,11"
+    }
+  ],
+  "threats": []
+}

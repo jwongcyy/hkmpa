@@ -1,0 +1,366 @@
+{
+  "attributes": [
+    {
+      "field": "Country",
+      "value": "Hong Kong SAR, China",
+      "notes": "",
+      "references": ""
+    },
+    {
+      "field": "Location",
+      "value": "Northwest New Territories, on the southern shore of Deep Bay, within the Pearl River estuary.",
+      "notes": "",
+      "references": "5,19"
+    },
+    {
+      "field": "Name of protected area",
+      "value": "Mai Po Nature Reserve (MPNR)",
+      "notes": "",
+      "references": "5"
+    },
+    {
+      "field": "WDPA site code",
+      "value": "145523",
+      "notes": "Protected Planet ID for the wider Mai Po Marshes & Inner Deep Bay Ramsar site.",
+      "references": "19"
+    },
+    {
+      "field": "Date of establishment",
+      "value": "1983",
+      "notes": "WWF-Hong Kong began developing and managing the reserve in 1983 (Note: This is different from the SSSI and Ramsar designation dates).",
+      "references": "3,5"
+    },
+    {
+      "field": "National designations",
+      "value": "Mai Po Marshes Site of Special Scientific Interest (SSSI); Mai Po Marshes Restricted Area.",
+      "notes": "SSSI designated 15 September 1976. Restricted access is governed under the Wild Animals Protection Ordinance (Cap. 170).",
+      "references": "4,15"
+    },
+    {
+      "field": "IUCN protected area category",
+      "value": "Not reported",
+      "notes": "",
+      "references": ""
+    },
+    {
+      "field": "International designations",
+      "value": "Mai Po Inner Deep Bay Ramsar Site (Site No. 750), designated 4 September 1995.",
+      "notes": "The Ramsar site is the wider wetland complex (approximately 1,540 ha), not MPNR alone.",
+      "references": "19"
+    },
+    {
+      "field": "Biodiversity importance",
+      "value": "Internationally important wetland on the East Asian–Australasian Flyway; 2024–2029 plan identifies nine conservation targets. The plan reports 466 bird species, 322 plant species, 25 indigenous mammal species, 22 indigenous reptiles, 70 fish species and more than 1,000 invertebrates recorded in MPNR and/or the Deep Bay area.",
+      "notes": "The species counts refer to the reserve and/or wider Deep Bay area as stated; they are not all MPNR-only totals.",
+      "references": "5,19"
+    },
+    {
+      "field": "Governance details",
+      "value": "Shared public and NGO delivery: AFCD has statutory responsibility for the Ramsar site; WWF-Hong Kong manages MPNR operations.",
+      "notes": "",
+      "references": "5,19"
+    },
+    {
+      "field": "Management authority",
+      "value": "Agriculture, Fisheries and Conservation Department (AFCD); day-to-day reserve management by WWF-Hong Kong.",
+      "notes": "",
+      "references": "5,19"
+    },
+    {
+      "field": "Size of protected area",
+      "value": "380 ha (3.8 km²)",
+      "notes": "MPNR is organized into seven Biodiversity Management Zones (BMZs) with controlled hydrological regimes. WWF-Hong Kong also manages an adjacent 45 ha mudflat area under an annual government land application; that mudflat is separate from the 380 ha reserve.",
+      "references": "5,19"
+    },
+    {
+      "field": "Staffing",
+      "value": "2024–2029 plan: total cadre of 19 MPNR staff, including 11 field staff in the habitat and infrastructure team.",
+      "notes": "A Wetlands Research team (Manager, two Senior Conservation Officers and one Conservation Officer). Some project-based staffing depends on specific needs and periodic funding. The 2006–2010 plan described a Reserve Manager, two Reserve Officers, two Assistant Reserve Officers, eight full-time Field Assistants and up to one part-time Field Assistant, plus visitor, training and administration roles. These descriptions use different structures and should not be treated as directly comparable headcounts.",
+      "references": "3,5"
+    },
+    {
+      "field": "Available annual budget",
+      "value": "No consolidated site-level annual operating budget reported.",
+      "notes": "The 2006–2010 plan gives historic capital costs: HK$2.9 million for the Wildlife Education Centre, HK$4.9 million for the Peter Scott Field Studies Centre, and HK$403,000 for the waterfowl collection. These are capital project costs, not annual operating budgets. The 2024–2029 plan describes a proposed smart sluice-gate system to be submitted to potential sponsors, with construction dependent on funding being secured.",
+      "references": "3,5"
+    },
+    {
+      "field": "Annual visitor numbers",
+      "value": "Approximately 32,000 (2023 estimate)",
+      "notes": "",
+      "references": "11"
+    },
+    {
+      "field": "Main value 1",
+      "value": "Migratory and wintering waterbirds, including Black-faced Spoonbill, shorebird and duck assemblages, ardeids, reedbed-associated birds, Collared Crow, and wintering eagles.",
+      "notes": "The 2024–2029 plan identifies nine conservation targets; this entry groups several of them.",
+      "references": "2,5,14,19"
+    },
+    {
+      "field": "Main value 2",
+      "value": "Intertidal mudflats and their benthic food web, including high-tide roosting and feeding areas for shorebirds.",
+      "notes": "The adjacent 45 ha mudflat area managed by WWF-Hong Kong is outside MPNR’s 380 ha boundary.",
+      "references": "5,13,14,19"
+    },
+    {
+      "field": "Main value 3",
+      "value": "The gei wai system and traditional tidal shrimp-pond management.",
+      "notes": "Gei wai as a traditional practice of wetland wise use and a distinctive reserve feature.",
+      "references": "1,3,5"
+    },
+    {
+      "field": "Main value 4",
+      "value": "Wetland habitat mosaic: mangroves, reedbeds, freshwater ponds and marshes, open water and rain-fed ponds.",
+      "notes": "Seven BMZs are managed under different hydrological regimes.",
+      "references": "1,5,19"
+    },
+    {
+      "field": "Main value 5",
+      "value": "Threatened indigenous wetland biodiversity, including Eurasian Otter and the endemic Mai Po box jellyfish.",
+      "notes": "The 2024–2029 plan includes both as conservation targets.",
+      "references": "5"
+    },
+    {
+      "field": "Ecosystem service 1",
+      "value": "Habitat and food resources for wetland wildlife",
+      "notes": "",
+      "references": "5,19"
+    },
+    {
+      "field": "Ecosystem service 2",
+      "value": "Coastal and flood regulation, including shoreline stabilization by mangroves",
+      "notes": "",
+      "references": "19"
+    },
+    {
+      "field": "Ecosystem service 3",
+      "value": "Nature education, research and guided visits",
+      "notes": "",
+      "references": "5,7"
+    },
+    {
+      "field": "Management objective 1",
+      "value": "Maintain or increase populations of priority species by managing habitat diversity and integrating climate-adaptation strategies.",
+      "notes": "From the 2024–2029 plan.",
+      "references": "5"
+    },
+    {
+      "field": "Management objective 2",
+      "value": "Raise public awareness and educate citizens about wetland conservation, including universal visitor access; share wetland-management knowledge along the East Asian–Australasian Flyway; and develop MPNR as a regional centre for wetland research and monitoring.",
+      "notes": "Condenses Objectives 2–4 of the 2024–2029 plan; sustain traditional gei wai operation as wise use of wetlands.",
+      "references": "5"
+    },
+    {
+      "field": "Management zones",
+      "value": "Seven Biodiversity Management Zones (BMZs) with controlled hydrological regimes, including shallow/deep open water, reedbed-dominated ponds, rain-fed ponds and traditionally operated gei wai.",
+      "notes": "Zone boundaries and management intentions are planned to be modified over the 2024–2029 plan period.",
+      "references": "5"
+    },
+    {
+      "field": "2024–2029 conservation targets",
+      "value": "Black-faced Spoonbill; shorebird assemblage; duck assemblage; ardeids; reedbed-associated birds; Collared Crow; Eastern Imperial Eagle and Greater Spotted Eagle; Eurasian Otter; Mai Po box jellyfish.",
+      "notes": "Nine targets with management actions and monitoring indicators.",
+      "references": "5"
+    },
+    {
+      "field": "Previous plan implementation (2019–2023)",
+      "value": "The 2024–2029 plan reports that 95% of scheduled recurrent work was implemented; 12 of 14 major habitat-management activities were completed; and the five-year monitoring plan was completed on schedule.",
+      "notes": "Of 12 scheduled research projects, 8 were completed, 2 partly conducted and 2 not done due to lack of resources, funding or approval.",
+      "references": "5"
+    }
+  ],
+  "threats": [
+    {
+      "category": "1. Residential and commercial development",
+      "threat": "Urban development in the surrounding Deep Bay landscape",
+      "description": "Potential loss or change of fishpond and wetland habitat in the surrounding Wetland Conservation and Wetland Buffer Areas; high-rise development may block bird flight paths and increase collision risk.",
+      "values": "Surrounding wetlands, migratory waterbirds and wetland connectivity",
+      "scope": "Very High",
+      "planSeverity": "Data Deficient",
+      "irreversibility": "Very High",
+      "sources": "5",
+      "managementResponse": "Coordinate with planning and environmental authorities; document external development proposals and assess cumulative effects.",
+      "notes": "External driver; no direct site-level mitigation budget."
+    },
+    {
+      "category": "5. Biological resource use and harm",
+      "threat": "Illegal fishing in MPNR",
+      "description": "Illegal fishing cages or nets have occasionally been detected in gei wai within MPNR.",
+      "values": "Aquatic resources and prey supporting wetland wildlife",
+      "scope": "Data Deficient",
+      "planSeverity": "Data Deficient",
+      "irreversibility": "Low",
+      "sources": "5",
+      "managementResponse": "Maintain access controls, patrols and enforcement; record locations and outcomes of incidents.",
+      "notes": ""
+    },
+    {
+      "category": "5. Biological resource use and harm",
+      "threat": "Illegal fishing on the intertidal mudflat",
+      "description": "Illegal fishing is reported more frequently on the mudflats in the Ramsar Site Core Zone.",
+      "values": "Mudflat food web and waterbird feeding habitat",
+      "scope": "Very High",
+      "planSeverity": "Medium",
+      "irreversibility": "Low",
+      "sources": "5",
+      "managementResponse": "Maintain patrols and enforcement coordination across the Ramsar Site Core Zone; record incidents and follow-up.",
+      "notes": ""
+    },
+    {
+      "category": "6. Human intrusions and disturbance",
+      "threat": "Unauthorized bicycle riding and drone flying",
+      "description": "Occasional unauthorized bicycle riding and drone flying inside MPNR have been reported.",
+      "values": "Waterbirds and visitor-sensitive areas",
+      "scope": "Low",
+      "planSeverity": "Low",
+      "irreversibility": "Low",
+      "sources": "5",
+      "managementResponse": "Enforce access rules and designated routes; respond to unauthorized use.",
+      "notes": ""
+    },
+    {
+      "category": "7. Natural system modifications",
+      "threat": "Salinity changes in Deep Bay",
+      "description": "Deep Bay salinity declined between 1986 and 2022, due to freshwater dilution from surrounding land runoff. Heavy rainfall may produce larger freshwater pulses.",
+      "values": "Brackish gei wai, mudflats and wetland-dependent species",
+      "scope": "Very High",
+      "planSeverity": "Data Deficient",
+      "irreversibility": "Very High",
+      "sources": "5",
+      "managementResponse": "Monitor water quality and salinity; manage water exchange and water levels within MPNR; coordinate on catchment-scale drivers.",
+      "notes": "A large-scale threat beyond the reserve."
+    },
+    {
+      "category": "7. Natural system modifications",
+      "threat": "Encroachment of mangroves and grasses onto mudflat",
+      "description": "Mangroves, grasses and sedges are expanding seaward onto open intertidal mudflat, reducing waterbird foraging habitat.",
+      "values": "Tidal mudflat and shorebird feeding habitat",
+      "scope": "Very High",
+      "planSeverity": "High",
+      "irreversibility": "Low",
+      "sources": "5",
+      "managementResponse": "Control mangrove seedlings, grasses and sedges in the adjacent 45 ha mudflat area; monitor vegetation and mudflat extent.",
+      "notes": ""
+    },
+    {
+      "category": "7. Natural system modifications",
+      "threat": "Succession in freshwater wetlands",
+      "description": "Silt and biomass accumulation can drive ponds and wetlands toward grassland and drier terrestrial habitat.",
+      "values": "Rain-fed ponds, freshwater marshes and wetland-dependent birds",
+      "scope": "Very High",
+      "planSeverity": "High",
+      "irreversibility": "Low",
+      "sources": "5",
+      "managementResponse": "Desilt channels and ponds, restore open water, manage water levels and vegetation, and maintain freshwater habitats.",
+      "notes": ""
+    },
+    {
+      "category": "7. Natural system modifications",
+      "threat": "Tree growth and succession on bunds",
+      "description": "Tree growth can close open landscapes preferred by waterbirds and reduce open water and roosting habitat.",
+      "values": "Open water, gei wai and waterbird roosting habitat",
+      "scope": "Medium",
+      "planSeverity": "Medium",
+      "irreversibility": "Low",
+      "sources": "5",
+      "managementResponse": "Manage trees and vegetation on bunds to maintain open habitat.",
+      "notes": ""
+    },
+    {
+      "category": "8. Invasive and other problematic species and genes",
+      "threat": "Exotic invasive species",
+      "description": "Golden Apple Snail, Typha, Mikania, Red Imported Fire Ant, Sonneratia and Red-eared Slider. These can alter vegetation, impede water exchange, affect native species or create hazards.",
+      "values": "Wetland vegetation, aquatic fauna, waterbirds, staff and visitors",
+      "scope": "Very High",
+      "planSeverity": "Data Deficient",
+      "irreversibility": "Data Deficient",
+      "sources": "5",
+      "managementResponse": "Contain spread and limit impacts; target Mikania, Sonneratia, Leucaena, Typha, Golden Apple Snail and Red Imported Fire Ant through monitoring and control.",
+      "notes": "Complete eradication may not be possible because species can spread from surrounding areas."
+    },
+    {
+      "category": "8. Invasive and other problematic species and genes",
+      "threat": "Feral cats and dogs",
+      "description": "Feral dogs roam through MPNR and dog attacks on birds in shallow ponds have occurred. Feral cats may affect birds, but local effects require investigation.",
+      "values": "Birds, especially small passerines and birds using shallow ponds",
+      "scope": "Very High",
+      "planSeverity": "Low",
+      "irreversibility": "Medium",
+      "sources": "5",
+      "managementResponse": "Continue dog control, including trap-neuter-release; investigate local impacts of feral cats and monitor occurrence.",
+      "notes": ""
+    },
+    {
+      "category": "9. Pollution entering or generated",
+      "threat": "Water pollution",
+      "description": "Water pollution is identified as a broad threat to wetland habitats and conservation targets.",
+      "values": "Aquatic habitats, wetland food webs and waterbirds",
+      "scope": "Very High",
+      "planSeverity": "Data Deficient",
+      "irreversibility": "Data Deficient",
+      "sources": "5",
+      "managementResponse": "Monitor water quality in gei wai, freshwater habitats and Deep Bay; coordinate on external pollution sources.",
+      "notes": "Severity and irreversibility ratings are Data Deficient."
+    },
+    {
+      "category": "9. Pollution entering or generated",
+      "threat": "Light pollution",
+      "description": "Artificial lighting from neighbouring development may disorient migratory birds, increase collision risk and disrupt feeding and roosting.",
+      "values": "Migratory waterbirds and nearby roosting/feeding areas",
+      "scope": "Medium",
+      "planSeverity": "Data Deficient",
+      "irreversibility": "High",
+      "sources": "5",
+      "managementResponse": "Raise lighting impacts through planning coordination; no direct MPNR control measure.",
+      "notes": "External driver."
+    },
+    {
+      "category": "10. Geological events",
+      "threat": "Siltation from surface runoff",
+      "description": "Fine sediment carried by runoff can accumulate in ponds, channels and wetlands.",
+      "values": "Freshwater and brackish wetlands, open water and waterbirds",
+      "scope": "Very High",
+      "planSeverity": "Medium",
+      "irreversibility": "Medium",
+      "sources": "5",
+      "managementResponse": "Desilt channels and ponds, restore open water, and monitor sediment and habitat change.",
+      "notes": ""
+    },
+    {
+      "category": "10. Geological events",
+      "threat": "Siltation in Deep Bay",
+      "description": "Tidal deposition of fine sediments affects the intertidal mudflat and adjacent mangroves; regional sources extend beyond MPNR.",
+      "values": "Intertidal mudflat, mangroves and waterbird feeding habitat",
+      "scope": "Very High",
+      "planSeverity": "Medium",
+      "irreversibility": "Very High",
+      "sources": "5",
+      "managementResponse": "Monitor mudflat and mangrove extent; manage the 45 ha adjacent mudflat and build resilience through local habitat management.",
+      "notes": "Regional driver difficult to reverse from within MPNR."
+    },
+    {
+      "category": "11. Climate change and severe weather",
+      "threat": "Severe weather events",
+      "description": "Severe weather, floods, typhoons, strong waves and tidal surges can damage habitats and infrastructure; intense rainfall can deliver silt-laden freshwater pulses into Deep Bay.",
+      "values": "All habitat zones, infrastructure and conservation targets",
+      "scope": "Very High",
+      "planSeverity": "High",
+      "irreversibility": "Very High",
+      "sources": "5",
+      "managementResponse": "Integrate climate adaptation into habitat and infrastructure management; monitor impacts and maintain adaptive water-level management.",
+      "notes": ""
+    },
+    {
+      "category": "11. Climate change and severe weather",
+      "threat": "Sea-level rise",
+      "description": "Sea-level rise, higher tides and salinity intrusion may shift mangroves inland and reduce rain-fed ponds, reedbeds and freshwater habitats where hard infrastructure constrains landward movement.",
+      "values": "Mangroves, freshwater ponds, reedbeds and coastal wetland habitats",
+      "scope": "Very High",
+      "planSeverity": "Low",
+      "irreversibility": "Very High",
+      "sources": "5",
+      "managementResponse": "Maintain climate-resilient habitat diversity and hydrological management; plan for landward habitat shifts and constraints.",
+      "notes": ""
+    }
+  ]
+}

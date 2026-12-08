@@ -1,0 +1,230 @@
+{
+  "1": [
+    "The protected area is not gazetted or has not been established through \"other effective means\"",
+    "There is agreement that the protected area should be established but the process has not yet begun",
+    "The protected area  is in the process of being established but the process is still incomplete (includes sites designated under international conventions, such as Ramsar, or local/traditional law such as community conserved areas, which do not yet have national legal status)",
+    "The protected area has been formally gazetted or established through \"other effective means\""
+  ],
+  "2": [
+    "No firm objectives have been agreed for the protected area",
+    "The protected area has agreed objectives, but is not managed to achieve these objectives",
+    "The protected area has agreed objectives, but is only partially managed to achieve these objectives",
+    "The protected area has agreed objectives and is managed to achieve these objectives"
+  ],
+  "3": [
+    "There are no regulations/controls for managing land/sea use and activities in the protected area",
+    "Some regulations/controls for managing land/sea use and activities in the protected area exist but these are major weaknesses",
+    "Regulations/control for managing land/sea use and activities in the protected area exist but there are some weaknesses or gaps",
+    "Regulations/controlling for managing inappropriate land/sea use and activities in the protected area exist and provide an excellent basis for management"
+  ],
+  "4": [
+    "Adjacent land/sea use planning does not take the existence of the protected area into account and activities/policies have a negative impact on the objectives of the protected area",
+    "Adjacent land/sea use planning does not take the existence of the protected area into account, but activities are not detrimental to protected area objectives",
+    "Adjacent land/sea use planning has some regard to the existence of the protected area and partially supports protected area objectives",
+    "Adjacent land/sea use planning fully recognises the existence of the protected area and seeks to support protected area objectives"
+  ],
+  "5": [
+    "Inadequacies in protected area design mean achieving the major objectives of the protected area is very difficult",
+    "Inadequacies in protected area design mean that achievement of major objectives is difficult, but some mitigating actions are being taken (e.g. agreements with adjacent land/sea managers for wildlife corridors or introduction of appropriate catchment management)",
+    "Protected area design is not significantly constraining achievement of objectives, but could be improved (e.g. with respect to larger scale ecological processes)",
+    "Protected area design helps achievement of objectives; it is appropriate for species and habitat conservation; and maintains ecological processes such as surface and groundwater flows at a catchment scale, natural disturbance patterns etc"
+  ],
+  "6": [
+    "The boundary of the protected area is not known by the management authority or local residents/neighbouring land/sea users",
+    "The boundary of the protected area is known by the management authority but is not known by local residents/neighbouring land/sea users",
+    "The boundary of the protected area is known by both the management authority and local residents/neighbouring land/sea users but is not appropriately demarcated",
+    "The boundary of the protected area is known by the management authority and local residents/neighbouring land/sea users and is appropriately demarcated"
+  ],
+  "7": [
+    "No management planning has been undertaken",
+    "A management plan/equivalent is being prepared or has been prepared but is not being implemented",
+    "A management plan/equivalent exists but it is only being partially implemented because of funding constraints or other problems",
+    "A management plan/equivalent exists and is being implemented"
+  ],
+  "8": [
+    "No regular work plan exists",
+    "A regular work plan exists but few of the activities are implemented",
+    "A regular work plan exists, and many activities are implemented",
+    "A regular work plan exists, and all activities are implemented"
+  ],
+  "9": [
+    "There is little or no information available on the critical habitats, species, ecological processes and cultural values of the protected area",
+    "Information on the critical habitats, species, ecological processes and cultural values of the protected area is not sufficient to support planning and decision making",
+    "Information on the critical habitats, species, ecological processes and cultural values of the protected area is sufficient for most key areas of planning and decision making",
+    "Information on the critical habitats, species, ecological processes and cultural values  of the protected area is sufficient to support all areas of planning and decision making"
+  ],
+  "10": [
+    "There are no people managing the protected area but they are required",
+    "The number of people managing the protected area is inadequate to meet management needs",
+    "The number of people managing the protected area is below what is required to fully meet management needs",
+    "The number of people managing the protected area is adequate to fully meet management needs"
+  ],
+  "11": [
+    "Knowledge and skills needed to manage the protected area are completely inadequate",
+    "Knowledge and skills are low relative to the needs of the protected area",
+    "Knowledge and skills are adequate, but could be further improved to fully meet management needs",
+    "Knowledge and skills are aligned with the management needs of the protected area"
+  ],
+  "12": [
+    "There is no available budget for management",
+    "The available budget is inadequate for basic management",
+    "The available budget is acceptable but could be increased to fully meet management needs",
+    "The available budget is sufficient and meets the full management needs of the protected area"
+  ],
+  "13": [
+    "There is no secure budget for the protected area and management is wholly reliant on outside or highly variable funding",
+    "There is very little secure budget and the protected area could not meet its management needs without outside funding",
+    "There is a reasonably secure core budget for the management needs of the protected area, but many innovations and initiatives are reliant on outside funding",
+    "There is a secure budget for the protected area and its management needs"
+  ],
+  "14": [
+    "Budget management is very poor and significantly undermines management",
+    "Budget management is poor and constrains management",
+    "Budget management is adequate but could be improved",
+    "Budget management is excellent"
+  ],
+  "15": [
+    "There are little or no equipment and facilities for management needs",
+    "There are some equipment and facilities, but these are inadequate for most management needs",
+    "There are equipment and facilities, but still some gaps that constrain management",
+    "There are adequate equipment and facilities"
+  ],
+  "16": [
+    "Staff have no effective capacity/resources/authority to enforce protected area legislation and regulations",
+    "There are major deficiencies in staff capacity/resources/ authority to enforce protected area legislation and regulations",
+    "The staff have acceptable capacity/resources/ authority to enforce protected area legislation and regulations, but some deficiencies remain",
+    "The staff have excellent capacity/resources/ authority to enforce protected area legislation and regulations"
+  ],
+  "17": [
+    "Protection systems do not exist or are not effective in controlling access/resource use, but they are required",
+    "Protection systems are only partially effective in controlling access/resource use",
+    "Protection systems are moderately effective in controlling access/resource use",
+    "Protection systems are largely or wholly effective in controlling access/resource use"
+  ],
+  "18": [
+    "Staff safety is seriously compromised due to lack of effective measures to mitigate threats and provide a safe working environment",
+    "Staff safety is poor due to lack of effective measures to mitigate threats and/or lack of support to provide a safe working environment",
+    "Staff safety is an important consideration for protected area managers and steps are taken to mitigate threats and provide a safe working environment, but improvements could be made",
+    "Staff safety is an important consideration for protected area managers and all reasonable steps are taken to mitigate threats and provide support to minimise impacts"
+  ],
+  "19": [
+    "There is no survey or research work taking place in the protected area",
+    "There is a small amount of survey and research work, but it is not directed towards the needs of protected area management",
+    "There is considerable survey and research work, but it is only partially directed towards the needs of protected area management",
+    "There is a comprehensive, integrated programme of survey and research work, which is relevant to management needs"
+  ],
+  "20": [
+    "There is no monitoring and evaluation in the protected area",
+    "There is some ad hoc monitoring and evaluation of the performance of management activities, but no system and/or regular collection of results",
+    "There is an agreed and implemented monitoring and evaluation system of the performance of management activities, but results do not feed back into management",
+    "A good monitoring and evaluation system exists of the performance of management activities, is well implemented, and results are regularly used to adapt and improve management activities"
+  ],
+  "21": [
+    "Active resource management of critical habitats, species, ecological processes and cultural values is not being undertaken, but is required",
+    "Very few of the requirements for active management of critical habitats, species, ecological processes and cultural values are being implemented",
+    "Many of the requirements for active management of critical habitats, species, ecological processes and cultural values are being implemented but some key issues are not being addressed",
+    "Requirements for active management of critical habitats, species, ecological processes and cultural values are being substantially or fully implemented"
+  ],
+  "22": [
+    "There have been no efforts to consider adaptation to climate change in management",
+    "Some initial thought has taken place about likely impacts of climate change, but this has yet to be translated into management plans",
+    "Limited plans have been drawn up about how to adapt management to predicted climate change, which may or may not be implemented",
+    "Detailed plans have been drawn up about how to adapt management to predicted climate change, and these are already being implemented"
+  ],
+  "23": [
+    "Carbon storage and carbon dioxide capture have not been considered in management of the protected area",
+    "Carbon storage and carbon dioxide capture have been considered in general terms, but has not yet been significantly reflected in management",
+    "There are active measures in place to reduce carbon loss from the protected area, but no conscious measures to increase carbon dioxide capture",
+    "There are active measures in place both to reduce carbon loss from the protected area and to increase carbon dioxide capture"
+  ],
+  "24": [
+    "The ecosystem services delivered by the protected area are not understood",
+    "The ecosystem services delivered by the protected area are understood but no management actions required to ensure their continued delivery have been taken",
+    "The ecosystem services delivered by the protected area are understood and some management actions required to ensure their continued delivery have been taken",
+    "The ecosystem services delivered by the protected area are understood and all management actions required to ensure their continued delivery have been taken"
+  ],
+  "25": [
+    "There is no education and awareness programme",
+    "There is a limited and ad hoc education and awareness programme",
+    "There is an education and awareness programme, but it only partly meets management needs and could be improved",
+    "There is an appropriate and effective education and awareness programme"
+  ],
+  "26": [
+    "There is contact between managers and neighbouring State and commercial land/sea users but little or no cooperation",
+    "There is contact between managers and neighbouring State and commercial land/sea users, but only some co-operation",
+    "There is regular contact between managers and neighbouring State and commercial land/sea users, but only some co-operation on management",
+    "There is regular contact between managers and neighbouring State and commercial land/sea users, and substantial co-operation on management"
+  ],
+  "27": [
+    "There is little or no contact between managers and tourism operators using the protected area",
+    "There is contact between managers and tourism operators, but this is largely confined to administrative or regulatory matters",
+    "There is limited co-operation between managers and tourism operators to enhance visitor experiences and maintain protected area values",
+    "There is good co-operation between managers and tourism operators to enhance visitor experiences and maintain protected area values"
+  ],
+  "28": [
+    "Although fees are theoretically applied, they are not collected",
+    "Fees are collected, but make no contribution to the protected area or its environs",
+    "Fees are collected, and make some contribution to the protected area and its environs",
+    "Fees are collected and make a substantial contribution to the protected area and its environs"
+  ],
+  "29": [
+    "There are no visitor facilities and services despite an identified need",
+    "Visitor facilities and services are inappropriate for current levels of visitation",
+    "Visitor facilities and services are adequate for current levels of visitation but could be improved",
+    "Visitor facilities and services are excellent for current levels of visitation"
+  ],
+  "30": [
+    "Indigenous people are not involved in management decisions?",
+    "Indigenous people have some input into discussions relating to management but no direct role in management",
+    "Indigenous people directly contribute to some relevant decisions relating to management, but their involvement could be improved",
+    "Indigenous people directly participate in all relevant decisions relating to management, e.g. co-management"
+  ],
+  "31": [
+    "Local communities have no input into decisions relating to the management of the protected area",
+    "Local communities have some input into discussions relating to management but no direct role in management",
+    "Local communities directly contribute to some relevant  decisions relating to management, but their involvement could be improved",
+    "Local communities directly participate in all relevant decisions relating to management, e.g. co-management"
+  ],
+  "32": [
+    "The protected area does not deliver any livelihood benefits to local communities/ Indigenous people",
+    "Benefits to local communties/Indigenous people from the protected area exist but are not significant contributors to livelihoods",
+    "Benefits to local communities/Indigenous people from the protected area make a moderate contribution to livelihoods",
+    "There is major flow of sustained livelihood benefits from the protected area to local communities/Indigenous people"
+  ],
+  "33": [
+    "The threats to the main values are not being addressed by management",
+    "Management of threats to the main values is only being conducted at a minimal level",
+    "Most of the significant threats to the main values are being substantially addressed by management",
+    "The threats to the main values hare being comprehensively addressed by management"
+  ],
+  "34": [
+    "The requirements for functional connectivity have not been assessed or considered",
+    "The requirements for functional connectivity have been assessed but necessary actions have not been taken",
+    "The requirements for functional connectivity have been assessed and some actions have been taken but not sufficient to achieve functional connectivity",
+    "The requirements for functional connectivity have been assessed and necessary actions have been taken to achieve functional connectivity"
+  ],
+  "35": [
+    "Many important natural values are being severely degraded",
+    "Some natural values are being severely degraded",
+    "Some natural values are being partially degraded, but the most important values have not been significantly impacted",
+    "Natural values are predominantly intact"
+  ],
+  "36": [
+    "Many important cultural values are being severely degraded",
+    "Some cultural values are being severely degraded",
+    "Some cultural values are being partially degraded, but the most important values have not been significantly impacted",
+    "Cultural values are predominantly intact"
+  ],
+  "37": [
+    "The conservation status of key indicator species is undesirable and has worsened over the last five years",
+    "The conservation status of key indicator species is undesirable and has remained unchanged over the last five years",
+    "The conservation status of key indicator species is undesirable but has improved over the last five years",
+    "The conservation status of key indicator species is desirable or has significantly improved over the last five years"
+  ],
+  "38": [
+    "The conservation status of habitats is undesirable and has worsened over the last five years",
+    "The conservation status of habitats is undesirable and has remained unchanged over the last five years",
+    "The conservation status of habitats is undesirable but has improved over the last five years",
+    "The conservation status of habitats is desirable or has significantly improved over the last five years"
+  ]
+}
