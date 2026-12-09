@@ -50,9 +50,9 @@
     "question": "Does land and sea use planning outside of the protected area recognise the protected area and contribute to the achievement of management objectives?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "L",
-    "evidence": "North Lantau Marine Park was designated in November 2024. No published planning framework shows how adjacent land or sea-use decisions account for the park’s conservation objectives.",
+    "draftScore": 2,
+    "confidence": "M",
+    "evidence": "Boundary kept >600 m from the principal fairways (Urmston Road, Castle Peak). SkyPier high-speed ferries diverted north of SCLKCMP since 28 Dec 2015 and do not use NLMP waters as the main route. ~16 Hong Kong–Zhuhai voyages a day use the fairways and waterway within the park, subject to speed limits.",
     "references": "1,2"
   },
   {
