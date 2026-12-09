@@ -25,34 +25,14 @@
   {
     "id": "HK-01",
     "group": "Hong Kong add-on",
-    "question": "Has the site manager adopted a measurable target, with an indicator and a timeframe, for at least one named priority feature?",
+    "question": "Are objectives well-defined with measurable targets?",
     "element": "Planning",
     "max": 1,
-    "draftScore": null,
-    "confidence": null,
-    "evidence": "",
-    "references": "",
-    "previousAssessment": {
-      "question": "Are management actions undertaken to support an identified conservation goal of the protected area?",
-      "max": 1,
-      "draftScore": 1,
-      "draftAnswer": "Yes. North Lantau Marine Park applies a 10-knot vessel-speed limit to reduce vessel pressure in Chinese white dolphin habitat.",
-      "evidence": "North Lantau Marine Park applies a 10-knot vessel-speed limit to reduce vessel pressure in Chinese white dolphin habitat.",
-      "references": "1,2,7",
-      "confidence": "M"
-    },
-    "parentQuestion": "Q2+",
-    "guidance": "Identify the priority feature, the target level or change, the indicator and the timeframe. Cite the site manager’s adoption record. Award 1 for documented adoption, 0 for confirmed absence, and record insufficient evidence as unknown. Score Q2 independently.",
-    "earlierAssessment": {
-      "question": "Is the site managed in practice to support an identified conservation goal?",
-      "max": 1,
-      "draftScore": 1,
-      "evidence": "North Lantau Marine Park applies a 10-knot vessel-speed limit to reduce vessel pressure in Chinese white dolphin habitat.",
-      "references": "1,2,7",
-      "confidence": "M",
-      "draftAnswer": "Yes. North Lantau Marine Park applies a 10-knot vessel-speed limit to reduce vessel pressure in Chinese white dolphin habitat."
-    },
-    "reviewStatus": "Pending reassessment"
+    "draftScore": 1,
+    "confidence": "M",
+    "evidence": "There are indicator (CWD abundance and density in NEL/NWL), baseline (2014–16), window (first six years after designation, 2025–2030, in two 3-year blocks). Other output target with deadline includes artificial reef deployment and fish restocking by end of year 2 after designation (~Nov 2026), subject to pilot tests; AAHK reports 500 further reef units completed by Aug 2026. Numeric threshold and baseline for the dolphin is missing or near zero; EM&A aim is to detect 'any rebound'. UNVERIFIED: 'SMART goals have been developed' (PAC 2/2019, ACE Paper 8/2020).",
+    "references": "1,2,7,8,10",
+    "draftAnswer": "No. Conservation aims, measures and monitoring are documented, but measurable site-level targets are not."
   },
   {
     "id": "3",
@@ -71,9 +51,9 @@
     "question": "Does land and sea use planning outside of the protected area recognise the protected area and contribute to the achievement of management objectives?",
     "element": "Planning",
     "max": 3,
-    "draftScore": 1,
-    "confidence": "L",
-    "evidence": "North Lantau Marine Park was designated in November 2024. No published planning framework shows how adjacent land or sea-use decisions account for the park’s conservation objectives.",
+    "draftScore": 2,
+    "confidence": "M",
+    "evidence": "Boundary kept >600 m from the principal fairways (Urmston Road, Castle Peak). SkyPier high-speed ferries diverted north of SCLKCMP since 28 Dec 2015 and do not use NLMP waters as the main route. ~16 Hong Kong–Zhuhai voyages a day use the fairways and waterway within the park, subject to speed limits.",
     "references": "1,2"
   },
   {
