@@ -27,9 +27,9 @@
     "question": "Are objectives well-defined with measurable targets?",
     "element": "Planning",
     "max": 1,
-    "draftScore": 0,
+    "draftScore": 1,
     "confidence": "M",
-    "evidence": "AFCD documents Chinese white dolphin habitat conservation and connectivity as park aims, alongside management measures and monitoring. The available materials do not set measurable site-level targets with indicators and timeframes.",
+    "evidence": "There are indicator (CWD abundance and density in NEL/NWL), baseline (2014–16), window (first six years after designation, 2025–2030, in two 3-year blocks). Other output target with deadline includes artificial reef deployment and fish restocking by end of year 2 after designation (~Nov 2026), subject to pilot tests; AAHK reports 500 further reef units completed by Aug 2026. Numeric threshold and baseline for the dolphin is missing or near zero; EM&A aim is to detect 'any rebound'. UNVERIFIED: 'SMART goals have been developed' (PAC 2/2019, ACE Paper 8/2020).",
     "references": "1,2,7,8,10",
     "draftAnswer": "No. Conservation aims, measures and monitoring are documented, but measurable site-level targets are not."
   },
