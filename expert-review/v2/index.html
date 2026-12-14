@@ -4,6 +4,16 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0d493f"><title>HKMPA · External review</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .view-tabs-strip{display:flex;align-items:center;gap:8px}
+    .view-tabs-strip .view-tabs{margin:0}
+    .eco-link{background:#176d58;color:white;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:650;text-decoration:none;white-space:nowrap}
+    .eco-link:hover,.eco-link:focus-visible{background:#0d493f;color:white}
+    @media(max-width:440px){
+      .view-tabs-strip{gap:4px;padding-inline:6px}
+      .view-tabs-strip .view-tab,.eco-link{font-size:12px;padding-inline:5px}
+    }
+  </style>
 </head>
 <body>
 <header class="topbar"><div class="header-main"><div class="brand"><span class="brand-mark">MPA</span><div><strong>Hong Kong Marine Protected Areas Management Effectiveness Assessment</strong><small>External scoring review</small></div></div><div class="top-actions"><button id="compareBtn" class="button button-light">Compare reviews <span id="peerCount">0</span></button><button id="exportTop" class="button button-light">Export review</button></div></div></header>
@@ -16,7 +26,7 @@
 </ul>
 <div class="reviewer-card"><label><span>Reviewer name <span class="required-mark" aria-hidden="true">*</span></span><input id="reviewerName" placeholder=" " required aria-required="true"></label><label>Affiliation <input id="reviewerAffiliation" placeholder=" "></label><span class="save-state" id="saveState">Saved in this browser</span></div>
 </section>
-<div class="view-tabs-strip"><div class="view-tabs" role="tablist" aria-label="Review view"><button class="view-tab active" type="button" role="tab" data-view="questions" aria-selected="true" aria-controls="questionWorkspace">Questions</button><button class="view-tab" type="button" role="tab" data-view="summary" aria-selected="false" aria-controls="scoreSummaryPanel">Summary</button></div></div>
+<div class="view-tabs-strip"><div class="view-tabs" role="tablist" aria-label="Review view"><button class="view-tab active" type="button" role="tab" data-view="questions" aria-selected="true" aria-controls="questionWorkspace">Questions</button><button class="view-tab" type="button" role="tab" data-view="summary" aria-selected="false" aria-controls="scoreSummaryPanel">Summary</button></div><a class="eco-link" href="../../ecological-module/" target="_blank" rel="noopener">Ecological Module</a></div>
 <div class="site-tab-strip"><nav class="site-tabs" role="tablist" aria-label="Protected area review sites">
 <button class="site-tab active" type="button" role="tab" data-site="MPNR" data-name="Mai Po Nature Reserve" aria-label="Mai Po Nature Reserve" aria-selected="true" aria-controls="siteContent"><span class="site-code">MPNR</span><span class="site-name">Mai Po Nature Reserve</span></button>
 <button class="site-tab" type="button" role="tab" data-site="CDMR" data-name="Cape d'Aguilar Marine Reserve" aria-label="Cape d'Aguilar Marine Reserve" aria-selected="false" aria-controls="siteContent">CDMR</button>
